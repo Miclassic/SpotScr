@@ -1,15 +1,17 @@
-// SpotScr cloud scanner: Bybit 1h, пробой 20, BTC-бык, зелёные выходы. Алерты в TG.
+// SpotScr cloud scanner v2: ротация хостов Bybit + запасной Binance + TG-алерты
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const TG_TOKEN = process.env.TG_TOKEN || '9111785505:AAE-UO8eTMHSBe7GKmJZeupi7ahMdWaCJKs';
 const TG_CHAT = process.env.TG_CHAT || '960378369';
-const API = 'https://api.bybit.com';
+const HOSTS = ['https://api.bybit.com', 'https://api.bytick.com'];
+const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36', Accept: 'application/json' };
 const STATE_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'state.json');
 
 const CFG = {
   tf: '60',
+  binTf: '1h',
   // ЗАМОРОЖЕНЫЙ список монет. Менять только осознанно, вместе с перепроверкой в лаборатории.
   coins: ['SENTUSDT','PNUTUSDT','XANUSDT','BLENDUSDT','ROBOUSDT','TRUMPUSDT','CAPUSDT','WLFIUSDT','BASEDUSDT','VANAUSDT','DBRUSDT','ICNTUSDT','NIGHTUSDT','PYBOBUSDT'],
   stopAtr: 1.25,
@@ -21,27 +23,44 @@ const CFG = {
   feePct: 0.1
 };
 
-let state = { pos: [], last: '', started: false };
+let state = { pos: [], last: '', started: false, btcWarned: false };
 try { state = Object.assign(state, JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))); } catch (e) {}
 if (!Array.isArray(state.pos)) state.pos = [];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function gj(url, tries = 3) {
-  for (let a = 0; a < tries; a++) {
-    try {
-      const r = await fetch(url, { headers: { Accept: 'application/json' } });
-      if (r.status === 429 || r.status === 403) { await sleep(1200 * (a + 1)); continue; }
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      const j = await r.json();
-      if (j.retCode !== 0) throw new Error(j.retMsg);
-      return j.result;
-    } catch (e) { if (a === tries - 1) throw e; await sleep(900 * (a + 1)); }
+
+async function bybit(q) {
+  let lastErr = null;
+  for (let h = 0; h < HOSTS.length; h++) {
+    for (let a = 0; a < 3; a++) {
+      try {
+        const r = await fetch(HOSTS[h] + q, { headers: UA });
+        if (r.status === 429 || r.status === 403) { lastErr = new Error('HTTP ' + r.status + ' на ' + HOSTS[h]); await sleep(1000 * (a + 1)); continue; }
+        if (!r.ok) { lastErr = new Error('HTTP ' + r.status + ' на ' + HOSTS[h]); await sleep(700 * (a + 1)); continue; }
+        const j = await r.json();
+        if (j.retCode !== 0) { lastErr = new Error(j.retMsg); continue; }
+        return j.result;
+      } catch (e) { lastErr = e; await sleep(800 * (a + 1)); }
+    }
   }
+  throw lastErr || new Error('Bybit недоступен');
+}
+async function binanceKline(sym, limit) {
+  const r = await fetch('https://api.binance.com/api/v3/klines?symbol=' + sym + '&interval=' + CFG.binTf + '&limit=' + limit, { headers: UA });
+  if (!r.ok) throw new Error('Binance HTTP ' + r.status + ' для ' + sym);
+  const j = await r.json();
+  if (!Array.isArray(j)) throw new Error('Binance плохой ответ для ' + sym);
+  return j.map(a => ({ t: +a[0], o: +a[1], h: +a[2], l: +a[3], c: +a[4] })); // по возрастанию, последняя = текущая
 }
 async function klineClosed(sym, limit) {
-  const r = await gj(API + '/v5/market/kline?category=spot&symbol=' + sym + '&interval=' + CFG.tf + '&limit=' + limit);
-  const cs = r.list.map(a => ({ t: +a[0], o: +a[1], h: +a[2], l: +a[3], c: +a[4] })).reverse();
-  return cs.slice(0, -1); // только закрытые свечи
+  try {
+    const res = await bybit('/v5/market/kline?category=spot&symbol=' + sym + '&interval=' + CFG.tf + '&limit=' + limit);
+    if (!res || !Array.isArray(res.list)) throw new Error('Bybit пустой ответ для ' + sym);
+    return res.list.map(a => ({ t: +a[0], o: +a[1], h: +a[2], l: +a[3], c: +a[4] })).reverse().slice(0, -1);
+  } catch (e) {
+    console.log('Bybit не дал ' + sym + ' (' + e.message + '), пробую Binance…');
+    return (await binanceKline(sym, limit)).slice(0, -1);
+  }
 }
 function atr(cs, i) {
   let s = 0, n = 0;
@@ -99,7 +118,12 @@ async function tg(text) {
   } catch (e) { console.log('TG err:', e.message); }
 }
 async function main() {
-  const bull = CFG.bullOnly ? await btcBull() : true;
+  let bull = false, bullOk = false;
+  try { bull = CFG.bullOnly ? await btcBull() : true; bullOk = true; }
+  catch (e) { console.log('BTC data unavailable:', e.message); bull = false; }
+  if (!bullOk && !state.btcWarned) { state.btcWarned = true; await tg('⚠️ Нет данных BTC ни с одного источника. Новые входы пропущены, открытые позиции ведутся.'); }
+  if (bullOk && state.btcWarned) { state.btcWarned = false; await tg('✅ Данные BTC восстановлены, скан работает штатно.'); }
+
   const cache = {};
   const candles = async (sym, limit) => { if (!cache[sym]) cache[sym] = await klineClosed(sym, limit || 150); return cache[sym]; };
   const events = [];
@@ -109,7 +133,7 @@ async function main() {
       const cs = await candles(p.sym, 200);
       const exit = stepPos(p, cs);
       if (exit) {
-        state.pos = state.pos.filter(x => x.sym !== p.sym || x.tEntry !== p.tEntry);
+        state.pos = state.pos.filter(x => !(x.sym === p.sym && x.tEntry === p.tEntry));
         events.push('🔴 ВЫХОД <b>' + p.sym + '</b> · ' + exit.kind + '\nвход ' + fP(p.entry) + ' → выход ' + fP(exit.price) + '\nR ' + (exit.r >= 0 ? '+' : '') + exit.r.toFixed(2) + ' · свечей ' + exit.bars + '\nоткрытых осталось ' + state.pos.length);
       }
     } catch (e) { console.log('pos err', p.sym, e.message); }
@@ -128,7 +152,7 @@ async function main() {
       } catch (e) { console.log('sig err', sym, e.message); }
     }
   } else {
-    console.log('BTC не в быке — новые входы запрещены, только ведём открытые.');
+    console.log('BTC не в быке (или нет данных) — новые входы запрещены, только ведём открытые.');
   }
 
   if (!state.started) {
@@ -139,6 +163,6 @@ async function main() {
 
   state.last = new Date().toISOString();
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1));
-  console.log('done. bull=' + bull + ' pos=' + state.pos.length + ' events=' + events.length);
+  console.log('done. bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' events=' + events.length);
 }
 main().catch(e => { console.error('FATAL', e); process.exit(1); });
