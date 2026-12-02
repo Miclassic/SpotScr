@@ -1,4 +1,4 @@
-// SpotScr cloud scanner v3: цепочка источников (Bybit→Binance→MEXC→CryptoCompare→Kraken→Coinbase)
+// SpotScr cloud scanner v4: журнал закрытых сделок + недельная сводка в TG
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,9 +14,10 @@ const CFG = {
   stopAtr: 1.25, trailAtr: 5.25, hold: 48, riskPct: 0.25, bullOnly: true, maxPos: 6, feePct: 0.1
 };
 
-let state = { pos: [], last: '', started: false, btcWarned: false, src: '' };
+let state = { pos: [], journal: [], last: '', started: false, btcWarned: false, src: '', lastDigest: 0 };
 try { state = Object.assign(state, JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))); } catch (e) {}
 if (!Array.isArray(state.pos)) state.pos = [];
+if (!Array.isArray(state.journal)) state.journal = [];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 class Down extends Error { constructor(m){ super(m); this.down = true; } }
@@ -165,7 +166,9 @@ async function main() {
       const exit = stepPos(p, cs);
       if (exit) {
         state.pos = state.pos.filter(x => !(x.sym === p.sym && x.tEntry === p.tEntry));
-        events.push('🔴 ВЫХОД <b>' + p.sym + '</b> · ' + exit.kind + '\nвход ' + fP(p.entry) + ' → выход ' + fP(exit.price) + '\nR ' + (exit.r >= 0 ? '+' : '') + exit.r.toFixed(2) + ' · свечей ' + exit.bars + '\nоткрытых осталось ' + state.pos.length);
+        state.journal.push({ sym: p.sym, tE: p.tEntry, tX: exit.t, e: p.entry, x: exit.price, r: +exit.r.toFixed(4), kind: exit.kind, bars: exit.bars });
+        if (state.journal.length > 600) state.journal = state.journal.slice(-600);
+        events.push('🔴 ВЫХОД <b>' + p.sym + '</b> · ' + exit.kind + '\nвход ' + fP(p.entry) + ' → выход ' + fP(exit.price) + '\nR ' + (exit.r >= 0 ? '+' : '') + exit.r.toFixed(2) + ' · свечей ' + exit.bars + '\nоткрытых осталось ' + state.pos.length + ' · в журнале ' + state.journal.length);
       }
     } catch (e) { console.log('pos err', p.sym, e.message); }
   }
@@ -188,12 +191,24 @@ async function main() {
 
   if (!state.started) {
     state.started = true;
-    events.unshift('☁️ SpotScr cloud онлайн.\nмонет ' + CFG.coins.length + ' · ТФ 1ч · источник: ' + (usedSrc || '—') + '\nбык-фильтр ' + (bull ? 'да' : 'нет') + ' · стоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать только входы и выходы.');
+    events.unshift('☁️ SpotScr cloud онлайн.\nмонет ' + CFG.coins.length + ' · ТФ 1ч · источник: ' + (usedSrc || '—') + '\nбык-фильтр ' + (bull ? 'да' : 'нет') + ' · стоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать входы/выходы и сводку раз в 7 дней.');
   }
   for (const t of events) await tg(t);
 
+  if (!state.lastDigest || Date.now() - state.lastDigest > 7 * 86400e3) {
+    state.lastDigest = Date.now();
+    const j = state.journal;
+    if (j.length) {
+      const n = j.length, w = j.filter(t => t.r > 0).length, sum = j.reduce((a, t) => a + t.r, 0);
+      const byC = {};
+      for (const t of j) byC[t.sym] = (byC[t.sym] || 0) + t.r;
+      const top = Object.entries(byC).sort((a, b) => b[1] - a[1]);
+      await tg('📊 Сводка за 7 дней (cloud)\nзакрыто ' + n + ' · win ' + Math.round(w / n * 100) + '% · ΣR ' + sum.toFixed(1) + ' · сред ' + (sum / n).toFixed(2) + 'R\nоткрыто ' + state.pos.length + ' · источник ' + (usedSrc || '—') + '\nтоп: ' + (top[0] ? top[0][0] + ' ' + top[0][1].toFixed(1) + 'R' : '—') + '\nхудшая: ' + (top.length ? top[top.length - 1][0] + ' ' + top[top.length - 1][1].toFixed(1) + 'R' : '—') + '\nЖурнал: cloud/state.json в репозитории.');
+    }
+  }
+
   state.last = new Date().toISOString();
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1));
-  console.log('done. src=' + (usedSrc || 'none') + ' dead=[' + [...dead].join(',') + '] bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' events=' + events.length);
+  console.log('done. src=' + (usedSrc || 'none') + ' dead=[' + [...dead].join(',') + '] bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' journal=' + state.journal.length + ' events=' + events.length);
 }
 main().catch(e => { console.error('FATAL', e); process.exit(1); });
