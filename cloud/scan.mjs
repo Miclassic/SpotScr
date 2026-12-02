@@ -1,72 +1,103 @@
-// SpotScr cloud scanner v2: ротация хостов Bybit + запасной Binance + TG-алерты
+// SpotScr cloud scanner v3: цепочка источников (Bybit→Binance→MEXC→CryptoCompare→Kraken→Coinbase)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const TG_TOKEN = process.env.TG_TOKEN || '9111785505:AAE-UO8eTMHSBe7GKmJZeupi7ahMdWaCJKs';
 const TG_CHAT = process.env.TG_CHAT || '960378369';
-const HOSTS = ['https://api.bybit.com', 'https://api.bytick.com'];
 const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36', Accept: 'application/json' };
 const STATE_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'state.json');
 
 const CFG = {
   tf: '60',
-  binTf: '1h',
-  // ЗАМОРОЖЕНЫЙ список монет. Менять только осознанно, вместе с перепроверкой в лаборатории.
   coins: ['SENTUSDT','PNUTUSDT','XANUSDT','BLENDUSDT','ROBOUSDT','TRUMPUSDT','CAPUSDT','WLFIUSDT','BASEDUSDT','VANAUSDT','DBRUSDT','ICNTUSDT','NIGHTUSDT','PYBOBUSDT'],
-  stopAtr: 1.25,
-  trailAtr: 5.25,
-  hold: 48,
-  riskPct: 0.25,
-  bullOnly: true,
-  maxPos: 6,
-  feePct: 0.1
+  stopAtr: 1.25, trailAtr: 5.25, hold: 48, riskPct: 0.25, bullOnly: true, maxPos: 6, feePct: 0.1
 };
 
-let state = { pos: [], last: '', started: false, btcWarned: false };
+let state = { pos: [], last: '', started: false, btcWarned: false, src: '' };
 try { state = Object.assign(state, JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))); } catch (e) {}
 if (!Array.isArray(state.pos)) state.pos = [];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+class Down extends Error { constructor(m){ super(m); this.down = true; } }
+let dead = new Set(), usedSrc = '';
 
-async function bybit(q) {
+async function fetchJ(url, ms = 9000) {
+  const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(ms) });
+  if (r.status === 429 || r.status === 403 || r.status === 451 || r.status >= 500) throw new Down('HTTP ' + r.status);
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return await r.json();
+}
+const baseOf = sym => sym.replace(/USDT$/, '');
+const K = (t, o, h, l, c) => ({ t: +t, o: +o, h: +h, l: +l, c: +c });
+
+async function fromBybit(sym, limit) {
+  let err = null;
+  for (const h of ['https://api.bybit.com', 'https://api.bytick.com']) {
+    try {
+      const j = await fetchJ(h + '/v5/market/kline?category=spot&symbol=' + sym + '&interval=60&limit=' + limit);
+      if (j.retCode !== 0) throw new Error(j.retMsg);
+      return j.result.list.map(a => K(a[0], a[1], a[2], a[3], a[4])).reverse().slice(0, -1);
+    } catch (e) { err = e; }
+  }
+  throw err || new Error('bybit');
+}
+async function fromBinance(sym, limit) {
+  let err = null;
+  for (const h of ['https://api.binance.com', 'https://data-api.binance.vision']) {
+    try {
+      const j = await fetchJ(h + '/api/v3/klines?symbol=' + sym + '&interval=1h&limit=' + limit);
+      return j.map(a => K(a[0], a[1], a[2], a[3], a[4])).slice(0, -1);
+    } catch (e) { err = e; }
+  }
+  throw err || new Error('binance');
+}
+async function fromMexc(sym, limit) {
+  const j = await fetchJ('https://api.mexc.com/api/v3/klines?symbol=' + sym + '&interval=1h&limit=' + limit);
+  return j.map(a => K(a[0], a[1], a[2], a[3], a[4])).slice(0, -1);
+}
+async function fromCC(sym, limit) {
+  const j = await fetchJ('https://min-api.cryptocompare.com/data/v2/histohour?fsym=' + baseOf(sym) + '&tsym=USD&limit=' + limit);
+  if (j.Response !== 'Success' || !j.Data || !Array.isArray(j.Data.Data)) throw new Error('cc пусто для ' + sym);
+  return j.Data.Data.map(a => K(a.time * 1000, a.open, a.high, a.low, a.close)).slice(0, -1);
+}
+async function fromKraken(sym, limit) {
+  const m = { BTC: 'XBT', ETH: 'ETH', SOL: 'SOL' }; const b = m[baseOf(sym)];
+  if (!b) throw new Error('kraken: пары нет');
+  const j = await fetchJ('https://api.kraken.com/0/public/OHLC?pair=' + b + 'USD&interval=60');
+  const key = Object.keys(j.result).find(k => k !== 'last');
+  if (!key) throw new Error('kraken пусто');
+  return j.result[key].map(a => K(a[0] * 1000, a[1], a[2], a[3], a[4])).slice(0, -1);
+}
+async function fromCoinbase(sym, limit) {
+  const j = await fetchJ('https://api.exchange.coinbase.com/products/' + baseOf(sym) + '-USD/candles?granularity=3600');
+  if (!Array.isArray(j) || !j.length) throw new Error('coinbase пусто');
+  return j.map(a => K(a[0] * 1000, a[3], a[2], a[1], a[4])).reverse().slice(0, -1);
+}
+const FROM = { bybit: fromBybit, binance: fromBinance, mexc: fromMexc, cc: fromCC, kraken: fromKraken, coinbase: fromCoinbase };
+const SRC = Object.keys(FROM);
+
+async function klineClosed(sym, limit) {
   let lastErr = null;
-  for (let h = 0; h < HOSTS.length; h++) {
-    for (let a = 0; a < 3; a++) {
-      try {
-        const r = await fetch(HOSTS[h] + q, { headers: UA });
-        if (r.status === 429 || r.status === 403) { lastErr = new Error('HTTP ' + r.status + ' на ' + HOSTS[h]); await sleep(1000 * (a + 1)); continue; }
-        if (!r.ok) { lastErr = new Error('HTTP ' + r.status + ' на ' + HOSTS[h]); await sleep(700 * (a + 1)); continue; }
-        const j = await r.json();
-        if (j.retCode !== 0) { lastErr = new Error(j.retMsg); continue; }
-        return j.result;
-      } catch (e) { lastErr = e; await sleep(800 * (a + 1)); }
+  for (const s of SRC) {
+    if (dead.has(s)) continue;
+    try {
+      const cs = await FROM[s](sym, limit);
+      if (!cs || cs.length < 40) throw new Error('короткая история');
+      usedSrc = s;
+      return cs;
+    } catch (e) {
+      const isDown = e.down || /fetch failed|ETIMEDOUT|ECONNRESET|abort|network/i.test(e.message || '');
+      if (isDown) { dead.add(s); console.log('источник ' + s + ' недоступен (гео/блок), пропускаю на этот прогон'); }
+      else console.log('источник ' + s + ' не дал ' + sym + ': ' + e.message);
+      lastErr = e;
     }
   }
-  throw lastErr || new Error('Bybit недоступен');
-}
-async function binanceKline(sym, limit) {
-  const r = await fetch('https://api.binance.com/api/v3/klines?symbol=' + sym + '&interval=' + CFG.binTf + '&limit=' + limit, { headers: UA });
-  if (!r.ok) throw new Error('Binance HTTP ' + r.status + ' для ' + sym);
-  const j = await r.json();
-  if (!Array.isArray(j)) throw new Error('Binance плохой ответ для ' + sym);
-  return j.map(a => ({ t: +a[0], o: +a[1], h: +a[2], l: +a[3], c: +a[4] })); // по возрастанию, последняя = текущая
-}
-async function klineClosed(sym, limit) {
-  try {
-    const res = await bybit('/v5/market/kline?category=spot&symbol=' + sym + '&interval=' + CFG.tf + '&limit=' + limit);
-    if (!res || !Array.isArray(res.list)) throw new Error('Bybit пустой ответ для ' + sym);
-    return res.list.map(a => ({ t: +a[0], o: +a[1], h: +a[2], l: +a[3], c: +a[4] })).reverse().slice(0, -1);
-  } catch (e) {
-    console.log('Bybit не дал ' + sym + ' (' + e.message + '), пробую Binance…');
-    return (await binanceKline(sym, limit)).slice(0, -1);
-  }
+  throw lastErr || new Error('нет источника для ' + sym);
 }
 function atr(cs, i) {
   let s = 0, n = 0;
-  for (let k = Math.max(1, i - 13); k <= i; k++) {
-    s += Math.max(cs[k].h - cs[k].l, Math.abs(cs[k].h - cs[k - 1].c), Math.abs(cs[k].l - cs[k - 1].c)); n++;
-  }
+  for (let k = Math.max(1, i - 13); k <= i; k++) { s += Math.max(cs[k].h - cs[k].l, Math.abs(cs[k].h - cs[k - 1].c), Math.abs(cs[k].l - cs[k - 1].c)); n++; }
   return n ? s / n : 0;
 }
 function emaLast(cl, n) { const k = 2 / (n + 1); let e = cl[0]; for (let i = 1; i < cl.length; i++) e = cl[i] * k + e * (1 - k); return e; }
@@ -119,10 +150,10 @@ async function tg(text) {
 }
 async function main() {
   let bull = false, bullOk = false;
-  try { bull = CFG.bullOnly ? await btcBull() : true; bullOk = true; }
+  try { bull = CFG.bullOnly ? await btcBull() : true; bullOk = true; state.src = usedSrc; }
   catch (e) { console.log('BTC data unavailable:', e.message); bull = false; }
   if (!bullOk && !state.btcWarned) { state.btcWarned = true; await tg('⚠️ Нет данных BTC ни с одного источника. Новые входы пропущены, открытые позиции ведутся.'); }
-  if (bullOk && state.btcWarned) { state.btcWarned = false; await tg('✅ Данные BTC восстановлены, скан работает штатно.'); }
+  if (bullOk && state.btcWarned) { state.btcWarned = false; await tg('✅ Данные BTC восстановлены (источник: ' + usedSrc + '). Скан работает штатно.'); }
 
   const cache = {};
   const candles = async (sym, limit) => { if (!cache[sym]) cache[sym] = await klineClosed(sym, limit || 150); return cache[sym]; };
@@ -157,12 +188,12 @@ async function main() {
 
   if (!state.started) {
     state.started = true;
-    events.unshift('☁️ SpotScr cloud онлайн.\nмонет ' + CFG.coins.length + ' · ТФ 1ч · бык-фильтр ' + (bull ? 'да' : 'нет') + '\nстоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать только входы и выходы.');
+    events.unshift('☁️ SpotScr cloud онлайн.\nмонет ' + CFG.coins.length + ' · ТФ 1ч · источник: ' + (usedSrc || '—') + '\nбык-фильтр ' + (bull ? 'да' : 'нет') + ' · стоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать только входы и выходы.');
   }
   for (const t of events) await tg(t);
 
   state.last = new Date().toISOString();
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1));
-  console.log('done. bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' events=' + events.length);
+  console.log('done. src=' + (usedSrc || 'none') + ' dead=[' + [...dead].join(',') + '] bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' events=' + events.length);
 }
 main().catch(e => { console.error('FATAL', e); process.exit(1); });
