@@ -101,7 +101,7 @@
    "bars": 1
   }
  ],
- "last": "2026-12-03T16:35:43.020Z",
+ "last": "2026-12-03T16:40:49.810Z",
  "started": true,
  "src": "binance",
  "watchAlert": {
@@ -130,7 +130,7 @@
   "SNDKBUSDT": 1796310068358,
   "SNXXBUSDT": 1796310068358
  },
- "lastBeat": 1796312133499,
+ "lastBeat": 1796316041011,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
  "btcWarned": false
