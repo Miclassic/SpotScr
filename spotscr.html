@@ -10177,5 +10177,44 @@ syncRail();render();
 toast('v59','Криптоакции с «x» (NVDAx, MSTRx, TSLAx, TQQQx…) добавлены в сканер отдельным потоком: свой порог оборота, метка xStock, вид «Акции x». Пробой и сессии работают по ним как обычно; в бэктест попадают только ликвидные.','ok');
 })();
 </script>
+<script>
+/* ===== v60: TG-уведомления терминала — каждое действие + BTC + активные сессии ===== */
+(function V60(){
+'use strict';
+const D=S.cfg;
+const TG=Object.assign({token:'9111785505:AAE-UO8eTMHSBe7GKmJZeupi7ahMdWaCJKs',chat:'960378369',on:true},LS.get('sc5_tg60',{}));
+if(!TG.on)return;
+const escH=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+async function send(t){try{await fetch('https://api.telegram.org/bot'+TG.token+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:TG.chat,text:t,parse_mode:'HTML',disable_web_page_preview:true})});}catch(e){}}
+function btcLine(){const cs=S.btcCs,p=cs&&cs.length?cs[cs.length-1].c:null,c=S.data&&isFinite(S.data.btcChg)?S.data.btcChg:null;
+return p?'₿ BTC $'+(p>=1000?p.toFixed(0):p.toFixed(2))+(c!==null?' ('+(c>=0?'+':'')+c.toFixed(2)+'% 24ч)':''):'₿ BTC н/д';}
+function posLines(){const o=S.sess.filter(s=>s.status!=='closed');
+if(!o.length)return 'Открытых сессий нет.';
+return 'Открыто '+o.length+':\n'+o.map(s=>{const r=sessLiveR(s),last=s.lastPrice||s.entry;
+const dStop=(last-s.stop)/last*100,act=s.src==='brk'?s.entry+s.risk:((s.tps&&s.tps[0])||s.entry+s.risk),dAct=(act-last)/last*100;
+return '• '+s.sym+' '+(r>=0?'+':'')+r.toFixed(2)+'R · цена '+fP(last)+' · до стопа −'+Math.abs(dStop).toFixed(2)+'% · до цели '+(dAct>=0?'+':'')+dAct.toFixed(2)+'% · '+s.bars+' св';}).join('\n');}
+const pack=t=>btcLine()+'\n'+t+'\n\n'+posLines();
+const _os=openSession;
+openSession=function(r,src,manual){const b=S.sess[0];_os(r,src,manual);const s=S.sess[0];
+if(s&&s!==b&&s.sym===r.symbol)send(pack('🟢 ВХОД <b>'+escH(s.sym)+'</b> · '+escH(s.src)+'\nцена '+fP(s.entry)+'\nстоп '+fP(s.stop)+' (−'+(s.risk/s.entry*100).toFixed(2)+'%)\nриск '+D.riskPct+'% · трейл '+s.trailAtr+' ATR'));};
+const _sc=sessClose;
+sessClose=function(s,k,p){const w=s.status;_sc(s,k,p);
+if(w!=='closed'&&s.status==='closed')send(pack('🔴 ВЫХОД <b>'+escH(s.sym)+'</b> · '+escH(k)+'\nвход '+fP(s.entry)+' → выход '+fP(p||s.lastPrice)+'\nR '+((s.rFinal||0)>=0?'+':'')+(s.rFinal||0).toFixed(2)+' · свечей '+s.bars));};
+const cool=LS.get('sc5_tgwatch60',{});
+function watch(){if(S.tab!=='scan'||!S.data)return;const now=Date.now();
+for(const r of S.data.results){const cs=r.candles;if(!cs||cs.length<210)continue;
+const cl=cs.map(c=>c.c),e5=C.ema(cl,50),e2=C.ema(cl,200),i=cl.length-1;
+if(!(cl[i]>e5[i]&&e5[i]>e2[i]))continue;
+let hh=-Infinity;for(let k=i-20;k<i;k++)if(cs[k].h>hh)hh=cs[k].h;
+let s=0,n=0;for(let k=Math.max(1,i-13);k<=i;k++){s+=Math.max(cs[k].h-cs[k].l,Math.abs(cs[k].h-cs[k-1].c),Math.abs(cs[k].l-cs[k-1].c));n++;}
+const A=n?s/n:0;if(!(A>0))continue;const dA=(hh-cl[i])/A;if(dA>1||dA<-0.2)continue;
+if(cool[r.symbol]&&now-cool[r.symbol]<6*3600e3)continue;cool[r.symbol]=now;LS.set('sc5_tgwatch60',cool);
+send(pack('🎯 ГОТОВ К ПРОБОЮ <b>'+escH(r.symbol)+'</b>\nдо входа '+dA.toFixed(1)+' ATR / '+((hh-cl[i])/cl[i]*100).toFixed(1)+'%\nвход '+fP(hh)+' · свой тренд ✔'));}}
+const _r=render;render=function(){_r();try{watch();}catch(e){}};
+setInterval(()=>{send(pack('🕐 SpotScr терминал · часовой отчёт\nоткрытых сессий '+S.sess.filter(s=>s.status!=='closed').length+'\nмонет в скане '+(S.data?S.data.results.length:0)));},3600e3);
+const boot=LS.get('sc5_tgboot60',0);
+if(Date.now()-boot>6*3600e3){LS.set('sc5_tgboot60',Date.now());send(pack('☁️ SpotScr терминал онлайн\nпишу входы/выходы, готовые пробои и часовой отчёт с BTC и позициями'));}
+})();
+</script>
 </body>
 </html>
