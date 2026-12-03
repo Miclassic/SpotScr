@@ -1,4 +1,4 @@
-// SpotScr cloud scanner v4: журнал закрытых сделок + недельная сводка в TG
+// SpotScr cloud scanner v5: цепочка источников, динамическая вселенная, журнал сделок, сводка в TG
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,10 +9,18 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (
 const STATE_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'state.json');
 
 const CFG = {
-  tf: '60',
-  coins: ['SENTUSDT','PNUTUSDT','XANUSDT','BLENDUSDT','ROBOUSDT','TRUMPUSDT','CAPUSDT','WLFIUSDT','BASEDUSDT','VANAUSDT','DBRUSDT','ICNTUSDT','NIGHTUSDT','PYBOBUSDT'],
-  stopAtr: 1.25, trailAtr: 5.25, hold: 48, riskPct: 0.25, bullOnly: true, maxPos: 6, feePct: 0.1
+  maxCoins: 40,      // сколько монет брать во вселенную по обороту
+  minTurn: 300000,   // порог оборота за 24ч, $
+  stopAtr: 1.25,     // стоп, ×ATR
+  trailAtr: 5.25,    // трейл, ×ATR (включается после +1R)
+  hold: 48,          // максимум свечей в позиции
+  riskPct: 0.25,     // риск на сделку, %
+  bullOnly: true,    // входы только при BTC в полном быке
+  maxPos: 6,         // максимум одновременных позиций
+  feePct: 0.1        // комиссия за сторону, %
 };
+
+const EXC = new Set(['BTC','ETH','BNB','SOL','XRP','DOGE','ADA','TRX','TON','LINK','AVAX','LTC','BCH','DOT','SHIB','XLM','HBAR','SUI','USDC','USDE','FDUSD','DAI','TUSD','WBTC','WETH','STETH','EUR','GBP','USD1','USDP','PYUSD','USDS','BUSD','GUSD','USDD','FRAX','LUSD','MIM','USTC','OUSD','HUSD','USDT']);
 
 let state = { pos: [], journal: [], last: '', started: false, btcWarned: false, src: '', lastDigest: 0 };
 try { state = Object.assign(state, JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))); } catch (e) {}
@@ -20,7 +28,7 @@ if (!Array.isArray(state.pos)) state.pos = [];
 if (!Array.isArray(state.journal)) state.journal = [];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-class Down extends Error { constructor(m){ super(m); this.down = true; } }
+class Down extends Error { constructor(m) { super(m); this.down = true; } }
 let dead = new Set(), usedSrc = '';
 
 async function fetchJ(url, ms = 9000) {
@@ -31,7 +39,9 @@ async function fetchJ(url, ms = 9000) {
 }
 const baseOf = sym => sym.replace(/USDT$/, '');
 const K = (t, o, h, l, c) => ({ t: +t, o: +o, h: +h, l: +l, c: +c });
+const clean = (sym, turn, price) => sym.endsWith('USDT') && !EXC.has(sym.slice(0, -4)) && !/(UP|DOWN)USDT$/.test(sym) && !/\d[LS]$/.test(sym) && +price > 0 && +turn >= CFG.minTurn;
 
+/* ---------- источники свечей ---------- */
 async function fromBybit(sym, limit) {
   let err = null;
   for (const h of ['https://api.bybit.com', 'https://api.bytick.com']) {
@@ -96,6 +106,46 @@ async function klineClosed(sym, limit) {
   }
   throw lastErr || new Error('нет источника для ' + sym);
 }
+
+/* ---------- динамическая вселенная (без фикс-пака) ---------- */
+async function uniBinance() {
+  const j = await fetchJ('https://data-api.binance.vision/api/v3/ticker/24hr');
+  return j.filter(t => clean(t.symbol, t.quoteVolume, t.lastPrice))
+    .sort((a, b) => +b.quoteVolume - +a.quoteVolume)
+    .slice(0, CFG.maxCoins).map(t => t.symbol);
+}
+async function uniMexc() {
+  const j = await fetchJ('https://api.mexc.com/api/v3/ticker/24hr');
+  return j.filter(t => clean(t.symbol, t.quoteVolume, t.lastPrice))
+    .sort((a, b) => +b.quoteVolume - +a.quoteVolume)
+    .slice(0, CFG.maxCoins).map(t => t.symbol);
+}
+async function uniBybit() {
+  let err = null;
+  for (const h of ['https://api.bybit.com', 'https://api.bytick.com']) {
+    try {
+      const j = await fetchJ(h + '/v5/market/tickers?category=spot');
+      return j.list.filter(t => clean(t.symbol, t.turnover24h, t.lastPrice))
+        .sort((a, b) => +b.turnover24h - +a.turnover24h)
+        .slice(0, CFG.maxCoins).map(t => t.symbol);
+    } catch (e) { err = e; }
+  }
+  throw err || new Error('bybit tickers');
+}
+async function universe() {
+  const chain = [['binance', uniBinance], ['mexc', uniMexc], ['bybit', uniBybit]];
+  let lastErr = null;
+  for (const [name, fn] of chain) {
+    try {
+      const list = await fn();
+      if (list.length >= 5) { console.log('вселенная из ' + name + ': ' + list.length + ' монет'); return list; }
+      throw new Error('короткий список');
+    } catch (e) { lastErr = e; console.log('вселенная ' + name + ' не получилась: ' + e.message); }
+  }
+  throw lastErr || new Error('нет вселенной');
+}
+
+/* ---------- индикаторы и логика ---------- */
 function atr(cs, i) {
   let s = 0, n = 0;
   for (let k = Math.max(1, i - 13); k <= i; k++) { s += Math.max(cs[k].h - cs[k].l, Math.abs(cs[k].h - cs[k - 1].c), Math.abs(cs[k].l - cs[k - 1].c)); n++; }
@@ -149,6 +199,8 @@ async function tg(text) {
     if (!j.ok) console.log('TG fail:', j.description);
   } catch (e) { console.log('TG err:', e.message); }
 }
+
+/* ---------- главный проход ---------- */
 async function main() {
   let bull = false, bullOk = false;
   try { bull = CFG.bullOnly ? await btcBull() : true; bullOk = true; state.src = usedSrc; }
@@ -173,25 +225,25 @@ async function main() {
     } catch (e) { console.log('pos err', p.sym, e.message); }
   }
 
-  if (bull) {
-    for (const sym of CFG.coins) {
-      if (state.pos.length >= CFG.maxPos) break;
-      if (state.pos.some(p => p.sym === sym)) continue;
-      try {
-        const cs = await candles(sym);
-        const s = signal(cs);
-        if (!s) continue;
-        state.pos.push({ sym, entry: s.entry, stop: s.stop, stop0: s.stop, risk: s.risk, A: s.A, peak: s.entry, bars: 0, lastT: s.t, tEntry: s.t });
-        events.push('🟢 ВХОД <b>' + sym + '</b>\nцена ' + fP(s.entry) + '\nстоп ' + fP(s.stop) + ' (−' + (s.risk / s.entry * 100).toFixed(2) + '%)\nриск ' + CFG.riskPct + '% · держим ≤' + CFG.hold + ' св · трейл ' + CFG.trailAtr + ' ATR\nпозиций ' + state.pos.length + '/' + CFG.maxPos);
-      } catch (e) { console.log('sig err', sym, e.message); }
-    }
-  } else {
-    console.log('BTC не в быке (или нет данных) — новые входы запрещены, только ведём открытые.');
+  let uni = [];
+  if (bull) { try { uni = await universe(); } catch (e) { console.log('вселенная недоступна:', e.message); } }
+  for (const sym of uni) {
+    if (state.pos.length >= CFG.maxPos) break;
+    if (state.pos.some(p => p.sym === sym)) continue;
+    try {
+      const cs = await candles(sym);
+      const s = signal(cs);
+      if (!s) continue;
+      state.pos.push({ sym, entry: s.entry, stop: s.stop, stop0: s.stop, risk: s.risk, A: s.A, peak: s.entry, bars: 0, lastT: s.t, tEntry: s.t });
+      events.push('🟢 ВХОД <b>' + sym + '</b>\nцена ' + fP(s.entry) + '\nстоп ' + fP(s.stop) + ' (−' + (s.risk / s.entry * 100).toFixed(2) + '%)\nриск ' + CFG.riskPct + '% · держим ≤' + CFG.hold + ' св · трейл ' + CFG.trailAtr + ' ATR\nпозиций ' + state.pos.length + '/' + CFG.maxPos);
+    } catch (e) { console.log('sig err', sym, e.message); }
   }
+  if (bull) console.log('вселенная проверена: ' + uni.length + ' монет');
+  else console.log('BTC не в быке (или нет данных) — новые входы запрещены, только ведём открытые.');
 
   if (!state.started) {
     state.started = true;
-    events.unshift('☁️ SpotScr cloud онлайн.\nмонет ' + CFG.coins.length + ' · ТФ 1ч · источник: ' + (usedSrc || '—') + '\nбык-фильтр ' + (bull ? 'да' : 'нет') + ' · стоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать входы/выходы и сводку раз в 7 дней.');
+    events.unshift('☁️ SpotScr cloud онлайн.\nвселенная: top-' + CFG.maxCoins + ' по обороту (динамически) · ТФ 1ч · источник: ' + (usedSrc || '—') + '\nбык-фильтр ' + (bull ? 'да' : 'нет') + ' · стоп ' + CFG.stopAtr + ' ATR · трейл ' + CFG.trailAtr + ' ATR · держим ' + CFG.hold + ' св\nБуду писать входы/выходы и сводку раз в 7 дней.');
   }
   for (const t of events) await tg(t);
 
@@ -209,6 +261,6 @@ async function main() {
 
   state.last = new Date().toISOString();
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1));
-  console.log('done. src=' + (usedSrc || 'none') + ' dead=[' + [...dead].join(',') + '] bull=' + bull + ' bullOk=' + bullOk + ' pos=' + state.pos.length + ' journal=' + state.journal.length + ' events=' + events.length);
+  console.log('done. src=' + (usedSrc || 'none') + ' dead=[' + [...dead].join(',') + '] bull=' + bull + ' bullOk=' + bullOk + ' uni=' + uni.length + ' pos=' + state.pos.length + ' journal=' + state.journal.length + ' events=' + events.length);
 }
 main().catch(e => { console.error('FATAL', e); process.exit(1); });
