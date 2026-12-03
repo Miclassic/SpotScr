@@ -39,7 +39,7 @@
    "bars": 1
   }
  ],
- "last": "2026-12-03T14:01:21.277Z",
+ "last": "2026-12-03T14:35:25.887Z",
  "started": true,
  "src": "binance",
  "watchAlert": {
@@ -50,6 +50,8 @@
   "MUBUSDT": 1796306476944,
   "SNDKBUSDT": 1796306479019
  },
+ "cool": {},
+ "lastBeat": 1796308517243,
  "lastDigest": 1796260285820,
  "btcWarned": false
 }
