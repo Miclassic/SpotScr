@@ -132,10 +132,10 @@
   "ETHFIUSDT": 1796325641811
  },
  "tgOffset": 0,
- "lastBeat": 1796323540538,
+ "lastBeat": 1796327157436,
  "started": true,
  "src": "binance",
- "last": "2026-12-03T19:40:56.961Z",
+ "last": "2026-12-03T19:45:57.779Z",
  "terminalActive": 0,
  "lastDigest": 1796260285820,
  "btcWarned": false
