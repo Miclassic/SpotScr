@@ -1,4 +1,4 @@
-// SpotScr cloud v73: схема B + фото графика + читаемые сообщения.
+// SpotScr cloud v74: схема B + фото графика + читаемые сообщения. БЕЗ краш-паузы.
 // Все строки короткие: перенос при копипасте не ломает синтаксис.
 // Проверка перед пушем: node --check cloud/scan.mjs
 import fs from 'node:fs';
@@ -11,14 +11,14 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/126.0 Safari/
 const STATE_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'state.json');
 const WALT_URL = 'https://t.me/wallet';
 const CFG = { sizeUsd: 60, maxPos: 6, stopAtr: 1.25, trailAtr: 5.25, hold: 48, coolH: 2,
-offerTtlMin: 90, sellWinH: 6, beatH: 1, feePct: 0.1, crashPct: -8,
+offerTtlMin: 90, sellWinH: 6, beatH: 1, feePct: 0.1,
 minTurnCrypto: 300000, minTurnStock: 100000,
 bleedDays: 10, bleedSlope: 2, bleedFrac: 0.7,
 watchAtr: 2.5, readyAtr: 1, watchCoolH: 6 };
 const WALT_CRYPTO = ['GRAM','BTC','XAUT','ETH','TRX','SOL','LIT','ADI','TAC','MON','XRP','XLM','DOGE','NOT','LTC','DOGS','PEPE','HYPE','HMSTR','PUMP','EVAA','SHIB','SUI','ADA','TRUMP','MAJOR','ZEC','XMR','CATI','ONDO','PI','LINK','WLD','FLR','BCH','POL','NEAR','WLFI','HBAR','BABYDOGE','AVAX','ARB','UNI','FF','ZRO','MANTRA','APT','FET','SATS','AAVE','JTO','DOT','ASTER','INJ','LDO','ICP','MNT','TAO','ATOM','BONK','FLOKI','RENDER','ETC','MOVE','BTT','KAS','DASH','USDT','BNB','QNT','JST','SKY','MORPHO','ALGO','JUP','XDC','STX','ETHFI','FIL','PYTH','RAY','TIA','SEI','PENGU','CRV','SPX','XTZ','VIRTUAL','PENDLE','BEAM','COMP','IMX','RUNE','GRT','KAITO','NFT','CFX','OP','ZBCN','IOTA','JASMY','AR','WIF','ENS','THETA','TWT','BAT','CVX','AXS','MANA','NEO','EIGEN','A','SAND','CHZ','GLM','GMX','GRASS','1INCH','ZK','RSR','DEEP','GALA','QTUM','ATH','EGLD','ZRX','SAFE','GAS','LPT','W','DYDX','YFI','ORDI','APE','MINA','SNX','ZETA','KSM','SUSHI','T','VELO','TURBO','ASTR','BIO','ENJ','ACH','BOME','SSV','CELO','ONT','MEME','SC','ID','MOG','KAVA','RPL','PNUT','BERA','LSK','MEW','MASK','PHA','FLOW','ME','FRAX','IOST','UMA','NEIRO','YGG','ZIL','SKL','ILV','ARKM','WOO','GMT','WAXP','ONE','AEVO','AIXBT','BIGTIME','ANIME','BLUR','CORE','BICO','TNSR','X','LOOP','BAL','ACT','STORJ','SCR'];
 const WALT_STOCKS = ['NVDA','AAPL','TSLA','GOOGL','SPCX','AMD','MSFT','INTC','KO','NFLX','MSTR','MRVL','AMZN','CRCL','MCD','TON','HOOD','AVGO','ORCL','COIN','PFE','GME','LLY','IBM','APP','CVX','CSCO','XOM','JNJ','UNH','NVO','DFDV','JPM','CRM','V','GS','PG','PEP','ABBV','CRWD','BAC','AMBR','MRK','CMCSA','ACN','DHR','ABT','PM','AZN','TMO','LIN','HON','OPEN','MDT','BSP','SKHY','ANT','BMNR','BTBT','STRC','BTGO','TSM','SNDK'];
 let state = { pos: [], journal: [], offers: [], cool: {}, watchAlert: {},
-tgOffset: 0, lastBeat: 0, crashTold: 0, started: false, src: '', last: '' };
+tgOffset: 0, lastBeat: 0, started: false, src: '', last: '' };
 try { state = Object.assign(state, JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))); } catch (e) {}
 ['pos','journal','offers'].forEach(k => { if (!Array.isArray(state[k])) state[k] = []; });
 ['cool','watchAlert'].forEach(k => { if (!state[k] || typeof state[k] !== 'object') state[k] = {}; });
@@ -38,9 +38,9 @@ async function tgApi(method, body) {
     return await r.json().catch(() => ({}));
   } catch (e) { console.log('TG err', method, e.message); return {}; }
 }
-async function tg(text, kb) {
+async function tg(text, kbRows) {
   const body = { chat_id: TG_CHAT, text: text, parse_mode: 'HTML', disable_web_page_preview: true };
-  if (kb) body.reply_markup = { inline_keyboard: kb };
+  if (kbRows) body.reply_markup = { inline_keyboard: kbRows };
   const j = await tgApi('sendMessage', body);
   if (!j.ok) console.log('TG fail:', j.description);
   return j.result || null;
@@ -601,7 +601,7 @@ async function expireOffers() {
   state.offers = state.offers.filter(o => o.status === 'open' || now - o.t < 24 * 3600e3);
 }
 /* ---------- сигналы ---------- */
-async function scanSignals(uni, crash) {
+async function scanSignals(uni) {
   const cache = {};
   const candles = async sym => {
     if (!cache[sym]) cache[sym] = await klineClosed(sym, 300);
@@ -648,7 +648,6 @@ async function scanSignals(uni, crash) {
       const openOff = state.offers.filter(o => o.status === 'open').length;
       if (state.pos.length + openOff >= CFG.maxPos) continue;
       if (!own || bl) { gated++; continue; }
-      if (crash) { gated++; continue; }
       const cool = state.cool[u.sym];
       if (cool && now - cool < CFG.coolH * 3600e3) continue;
       if (!(d.A > 0) || !(d.price > d.hh)) continue;
@@ -697,27 +696,12 @@ async function scanSignals(uni, crash) {
 async function main() {
   await tgApi('deleteWebhook', { drop_pending_updates: false });
   await btcPrice();
-  const crash = BTC && BTC.c <= CFG.crashPct;
-  if (crash && !state.crashTold) {
-    state.crashTold = 1;
-    let t = btcHead() + '\n⏸ <b>КРАШ-ПАУЗА</b>\n';
-    t += 'BTC ' + BTC.c.toFixed(1) + '% за 24ч ≤ ' + CFG.crashPct + '%.\n';
-    t += 'Новые ордера не шлю; открытые позиции веду';
-    t += ' по стопам/трейлу как обычно; «готов»-алерты идут.';
-    await tg(t);
-  }
-  if (!crash && state.crashTold) {
-    state.crashTold = 0;
-    let t = btcHead() + '\n▶ <b>Краш-пауза снята</b>\n';
-    t += 'BTC ' + (BTC ? BTC.c.toFixed(1) : '—') + '% за 24ч. Ордера снова возможны.';
-    await tg(t);
-  }
   await pollCallbacks();
   const evPos = await managePositions();
   await expireOffers();
   let uni = [];
   try { uni = await universe(); } catch (e) { console.log('uni:', e.message); }
-  const res = await scanSignals(uni, crash);
+  const res = await scanSignals(uni);
   const all = evPos.concat(res.events);
   for (const t of all) {
     const skip = t.startsWith('sell:') || t.startsWith('auto-close:');
@@ -744,12 +728,11 @@ async function main() {
     t += '🔔 Событий за прогон: ' + all.length;
     t += '  ·  журнал: ' + state.journal.length;
     t += '  ·  размер сделки $' + CFG.sizeUsd;
-    if (crash) t += '\n⏸ краш-пауза: новые ордера выключены';
     await tg(t);
   }
   if (!state.started) {
     state.started = true;
-    let t = '☁️ <b>SpotScr cloud v73 онлайн</b>  ·  схема B\n';
+    let t = '☁️ <b>SpotScr cloud v74 онлайн</b>  ·  схема B\n';
     t += btcHead() + '\n\n';
     t += '<b>Как это работает</b>\n';
     t += '1️⃣ Слежу за активами Walt (крипта + акции x)\n';
