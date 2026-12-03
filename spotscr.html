@@ -10443,5 +10443,106 @@ sync63(true).then(()=>render());
 toast('v63','Ссылка и токен теперь вставляются (текстовые поля в ⚙ и в блоке «Единая книга»). refs/heads нормализуется. Вставь и нажми «Сохранить и синхронизировать».','ok');
 })();
 </script>
+<script>
+/* ===== v64: терминал торгует свои пробои + пишет единую книгу в cloud/state.json =====
+   Было: зеркало (v61/v63) запрещало локальные пробои → монеты в пробое есть, сделок нет.
+   Стало: терминал открывает пробои сам (лимиты v46 сохранены), помечает их _cloudManual
+   (зеркало их не удаляет), и пишет книгу в GitHub. Облако ведёт выходы/уведомления по книге
+   и открывает новые только когда терминал закрыт >20 мин. Книга одна, расхождений нет.
+   ================================================================================== */
+(function V64(){
+'use strict';
+const D=S.cfg,V=S.v46||{};
+const escH=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+async function tgSend(t){try{await fetch('https://api.telegram.org/bot'+(D.cloudTgToken||'9111785505:AAE-UO8eTMHSBe7GKmJZeupi7ahMdWaCJKs')+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:(D.cloudTgChat||'960378369'),text:t,parse_mode:'HTML',disable_web_page_preview:true})});}catch(e){}}
+function btcLine(){const cs=S.btcCs,p=cs&&cs.length?cs[cs.length-1].c:null,c=S.data&&isFinite(S.data.btcChg)?S.data.btcChg:null;
+return p?'₿ BTC $'+(p>=1000?p.toFixed(0):p.toFixed(2))+(c!==null?' ('+(c>=0?'+':'')+c.toFixed(2)+'% 24ч)':''):'₿ BTC н/д';}
+function posLines(){const o=S.sess.filter(s=>s.status!=='closed');if(!o.length)return 'Открытых сессий нет.';
+return 'Открыто '+o.length+':\n'+o.map(s=>{const r=sessLiveR(s),last=s.lastPrice||s.entry,dS=(last-s.stop)/last*100,act=s.src==='brk'?s.entry+s.risk:((s.tps&&s.tps[0])||s.entry+s.risk),dA=(act-last)/last*100;
+return '• '+s.sym+' '+(r>=0?'+':'')+r.toFixed(2)+'R · цена '+fP(last)+' · до стопа −'+Math.abs(dS).toFixed(2)+'% · до цели '+(dA>=0?'+':'')+dA.toFixed(2)+'% · '+s.bars+' св';}).join('\n');}
+const pack=t=>btcLine()+'\n'+t+'\n\n'+posLines();
+/* --- чистый openSession: локальные пробои разрешены, лимиты сохранены --- */
+openSession=function(r,src,manual){
+if(S.lock38){if(manual)toast('Модель в стоке','Входы заблокированы.','err');return;}
+if(S.pf&&S.pf.pause&&!manual)return;
+if(!manual&&!D.sessAuto)return;
+if(!manual&&(r.bleed||r.coinOff))return;
+if(S.sess.some(s=>s.sym===r.symbol&&s.status!=='closed'))return;
+if(sessOpenCount()>=(D.sessCap||8)){if(manual)toast('Лимит сессий','Активных максимум '+(D.sessCap||8)+'.','err');return;}
+const p=src==='graal'?(r.graal&&r.graal.plan):r.plan;
+if(!p||!p.valid)return;
+let costPct=0;
+if(src==='brk'){
+if(!V.on)return;
+const open=S.sess.filter(s=>s.status!=='closed'),brk=open.filter(s=>s.src==='brk');
+if(brk.length>=(V.maxPos||6)){if(manual)toast('Лимит','Максимум '+(V.maxPos||6)+' пробоев.','');return;}
+if(brk.some(s=>s.sym===r.symbol))return;
+if(open.filter(s=>s.sym===r.symbol).length>=(V.perCoin||2))return;
+costPct=(V.risk||.25)/((p.risk/p.entry)*100||2);
+const used=open.reduce((a,s)=>a+(s.costPct||0),0);
+if(used+costPct>(V.maxExp||100)){if(manual)toast('Лимит','Экспозиция упёрлась в '+(V.maxExp||100)+'%.','');return;}
+}
+const sz=C.sizePlan(D,p),costR=((D.feePct*2+D.slipPct)/100*p.entry)/p.risk,market=p.entryType==='по рынку';
+const s={id:Date.now()+Math.random(),sym:r.symbol,base:r.base,src:src,mode:S.mode,tf:D.tf,opened:Date.now(),lastT:0,
+entry:p.entry,entryType:p.entryType,stop0:p.stop,stop:p.stop,risk:p.risk,A:p.A,tps:p.tps.slice(),parts:p.parts.slice(),trailAtr:p.trailAtr,
+cost:sz.cost,riskAmt:sz.riskAmt,costR,status:market?'live':'wait',filledAt:market?Date.now():0,pos:1,realR:0,be:false,tr:false,t1:false,t2:false,
+peak:p.entry,bars:0,waitBars:0,mfe:0,mae:0,lastPrice:r.price,events:[],rFinal:null,pctFinal:null,exitKind:null,closedAt:0,
+_cloudManual:1,costPct:costPct,_Z:null};
+s.events.push({t:Date.now(),txt:market?'вход по рынку '+fP(p.entry):'заявка: '+p.entryType+' '+fP(p.entry)});
+S.sess.unshift(s);LS.set('sc5_sess',S.sess);
+toast('Сессия открыта',r.base+' · '+src+' · вход '+fP(p.entry),'ok');sfx.tick();
+tgSend(pack('🟢 ВХОД <b>'+escH(s.sym)+'</b> · '+escH(src)+'\nцена '+fP(s.entry)+'\nстоп '+fP(s.stop)+' (−'+(s.risk/s.entry*100).toFixed(2)+'%)\nриск '+(V.risk||D.riskPct)+'% · трейл '+s.trailAtr+' ATR'));
+queueBook();};
+/* --- закрытие: книга + TG (TG выхода уже шлёт v60) --- */
+const _sc=sessClose;
+sessClose=function(s,k,p){const was=s.status;_sc(s,k,p);
+if(was!=='closed'&&s.status==='closed'&&s._cloudManual)queueBook();};
+/* --- запись книги в GitHub --- */
+let bookT=null,lastActiveWrite=0,pushing=false;
+function queueBook(){clearTimeout(bookT);bookT=setTimeout(pushBook,2500);}
+function parseUrl(){const m=String(D.cloudUrl||'').match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);return m?{o:m[1],r:m[2],b:m[3],p:m[4].replace(/\?.*$/,'')}:null;}
+async function pushBook(){
+const u=parseUrl(),tok=String(D.cloudTok||'').trim();
+if(!u||!tok||pushing)return;pushing=true;
+try{
+const api='https://api.github.com/repos/'+u.o+'/'+u.r+'/contents/'+u.p+'?ref='+u.b;
+const gr=await fetch(api,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}});
+if(!gr.ok)throw new Error('GET '+gr.status);
+const gj=await gr.json();
+const bin=atob(String(gj.content||'').replace(/\s/g,''));
+const cur=JSON.parse(new TextDecoder().decode(Uint8Array.from(bin,c=>c.charCodeAt(0))));
+const mine=S.sess.filter(s=>s.src==='brk'&&s.status!=='closed'&&s._cloudManual);
+const mineKeys=new Set(mine.map(s=>s.sym+'|'+s.opened));
+const cloudPos=(cur.pos||[]).filter(p=>!mineKeys.has(p.sym+'|'+p.tEntry));
+const myPos=mine.map(s=>({sym:s.sym,entry:s.entry,stop:s.stop,stop0:s.stop0,risk:s.risk,A:s.A,peak:s.peak,bars:s.bars,lastT:s.lastT,tEntry:s.opened,lastPx:s.lastPrice}));
+const journal=Array.isArray(cur.journal)?cur.journal:[];
+S.sess.filter(s=>s.src==='brk'&&s.status==='closed'&&s._cloudManual&&!s._pushed).forEach(s=>{s._pushed=1;
+journal.push({sym:s.sym,tE:s.opened,tX:s.closedAt,e:s.entry,x:s.exitPx||s.lastPrice,r:+(s.rFinal||0).toFixed(4),kind:s.exitKind,bars:s.bars});});
+while(journal.length>600)journal.shift();
+const next=Object.assign({},cur,{pos:myPos.concat(cloudPos),journal:journal,terminalActive:Date.now()});
+const txt=JSON.stringify(next,null,1);
+const b64=btoa(String.fromCharCode.apply(null,Array.from(new TextEncoder().encode(txt))));
+const pr=await fetch(api,{method:'PUT',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'},
+body:JSON.stringify({message:'book: terminal '+new Date().toISOString(),content:b64,sha:gj.sha,branch:u.b})});
+if(!pr.ok)throw new Error('PUT '+pr.status);
+lastActiveWrite=Date.now();
+}catch(e){console.warn('v64 book:',e.message);}
+finally{pushing=false;}}
+/* --- активность терминала для fallback-облака --- */
+const _rs=runScan;
+runScan=async function(){await _rs();
+try{if(Date.now()-lastActiveWrite>10*60e3)queueBook();}catch(e){}};
+/* --- пояснение в блоке Единая книга --- */
+const _r=render;
+render=function(){_r();
+try{if(S.tab!=='sess')return;
+document.querySelectorAll('#view .box').forEach(b=>{const h=b.querySelector('h4');
+if(!h||!/Единая книга/.test(h.textContent||''))return;
+if(b.querySelector('.v64note'))return;
+b.insertAdjacentHTML('beforeend','<div class="vsub up v64note">v64: терминал снова открывает свои пробои (лимиты сохранены) и пишет книгу в облако. Облако ведёт выходы/уведомления по этой же книге; новые входы облака — только если терминал закрыт &gt;20 мин. Книга одна.</div>');});}catch(e){}};
+queueBook();
+toast('v64','Пробои сканера снова становятся сделками: терминал торгует сам и пишет единую книгу в cloud/state.json; облако ведёт выходы и уведомления, fallback-входы только при закрытом терминале. Токену нужен Contents: Read and write.','ok');
+})();
+</script>
 </body>
 </html>
