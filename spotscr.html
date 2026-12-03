@@ -8429,6 +8429,202 @@ if(V.on)applyExits();
 paint46();});
 toast('v46','Одна кнопка «Включить пробой»: сама применяет выходы твоих ползунков, морозит список монет, сеет минус-монеты и торгует с лимитами позиций/экспозиции. Бумага сама сравнивает факт с бэктестом после 20 сделок.','ok');
 })();
+/* ===== v47: устойчивый fetch — битый JSON по мобильной сети больше не роняет бэктест ===== */
+(function V47(){
+'use strict';
+const _f = window.fetch ? window.fetch.bind(window) : null;
+if(!_f) return;
+window.fetch = async function(input, init){
+  const method = String((init && init.method) || (typeof input === 'object' && input && input.method) || 'GET').toUpperCase();
+  if(method !== 'GET') return _f(input, init);
+  let badTxt = null, lastStatus = 0, lastStatusText = '';
+  for(let a = 0; a < 3; a++){
+    const r = await _f(input, init);
+    lastStatus = r.status; lastStatusText = r.statusText || '';
+    const ct = (r.headers && (r.headers.get('content-type') || '')) || '';
+    if(!r.ok || r.status === 429 || r.status === 403 || !/json/i.test(ct)) return r;
+    const txt = await r.text();
+    try {
+      JSON.parse(txt);
+      return new Response(txt, {status: r.status, statusText: lastStatusText, headers: {'Content-Type': 'application/json'}});
+    } catch(e){
+      badTxt = txt;
+      console.warn('v47: битый JSON от сервера, повтор ' + (a+1) + '/3 (' + e.message + ')');
+      await new Promise(res => setTimeout(res, 600 * (a + 1)));
+    }
+  }
+  return new Response(badTxt || '', {status: lastStatus || 200, statusText: lastStatusText, headers: {'Content-Type': 'application/json'}});
+};
+toast('v47', 'Фетч теперь повторяет запрос, если биржа прислала битый пакет. Нажми «Бэктест» ещё раз.', 'ok');
+})();
+/* ===== v48: фикс конфликта «зелёный режим × роутер фаз» + потолок PF ===== */
+(function V48(){
+'use strict';
+const D=S.cfg;
+function fixRouter(quiet){
+const m=S.mem40;
+if(D.regStrict===1&&m&&m.router&&m.router.bull==='skip'){
+m.router.bull='base';
+try{LS.set('sc5_learn40',m);}catch(e){}
+if(!quiet)toast('v48','Конфликт убран: зелёный режим торгует только бык, а роутер бык пропускал — бэктест схлопывался до 3 сделок. Теперь в быке применяется лучший выход, а не пропуск.','ok');
+return true;}
+return false;}
+fixRouter(false);
+function capPf(b){
+if(!b)return;
+const cap=s=>{if(s&&typeof s.pf==='number'&&s.pf>999)s.pf=999;};
+if(b.strat){cap(b.strat.sig);cap(b.strat.scOk);}
+if(b.byType)Object.values(b.byType).forEach(cap);
+if(b.byBucket)Object.values(b.byBucket).forEach(cap);
+if(b.byCoin)b.byCoin.forEach(cap);
+if(b.verdict&&b.verdict.ev)Object.values(b.verdict.ev).forEach(cap);}
+const _rb=renderBt;renderBt=function(){capPf(S.bt);return _rb();};
+const _vp=verdictPanel;verdictPanel=function(b){capPf(b);return _vp(b);};
+const _r=render;render=function(){fixRouter(true);_r();};
+})();
+/* ===== v49: карточка монеты в бэктесте показывает ВСЕ её сделки (фикс «Сделок нет») ===== */
+(function V49(){
+'use strict';
+const base='https://api.bybit.com';
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function load(sym,tf,total,end){
+const r=await fetch(base+'/v5/market/kline?category=spot&symbol='+sym+'&interval='+tf+'&limit='+Math.min(1000,total)+(end?'&end='+end:''));
+if(!r.ok)throw new Error('HTTP '+r.status);
+const j=await r.json();if(j.retCode!==0)throw new Error(j.retMsg);
+return j.result.list.map(a=>({t:+a[0],o:+a[1],h:+a[2],l:+a[3],c:+a[4],v:+a[5],q:+a[6]})).reverse();}
+const _ob=openBtCoin;
+openBtCoin=async function(sym){
+try{
+const raw=(S.bt&&S.bt.tradesBySym&&S.bt.tradesBySym[sym])||[];
+let cs=(S.p40&&S.p40.snap&&S.p40.snap.coins[sym])
+||(S.p38&&S.p38.snap&&S.p38.snap.coins[sym])
+||(S.p39&&S.p39.snap&&S.p39.snap.coins[sym])||null;
+if(!cs&&raw.length){
+const minT=Math.min.apply(null,raw.map(t=>t.tE));
+cs=await load(sym,S.cfg.tf,S.cfg.btBars);
+let guard=0;
+while(cs.length&&cs[0].t>minT&&guard<40){
+const more=await load(sym,S.cfg.tf,1000,cs[0].t-1);
+if(!more.length)break;
+cs=more.concat(cs);guard++;await sleep(60);}
+}
+if(cs&&cs.length)S.btCache[sym]=cs;
+}catch(e){console.warn('v49:',e.message);}
+return _ob(sym);};
+toast('v49','Карточка монеты в бэктесте теперь берёт свечи из снимка прогона (или докачивает до первой сделки): список сделок больше не пустеет из-за окна графика.','ok');
+})();
+/* ===== v50: динамическая вселенная (без фикс-пака) + пробой видит все монеты скана ===== */
+(function V50(){
+'use strict';
+const D=S.cfg,CL=C.clamp,V=S.v46;
+if(!V)return;
+const st=document.createElement('style');st.textContent='#v46{display:none!important}';document.head.appendChild(st);
+function atr14(cs,i){let s=0,n=0;for(let k=Math.max(1,i-13);k<=i;k++){s+=Math.max(cs[k].h-cs[k].l,Math.abs(cs[k].h-cs[k-1].c),Math.abs(cs[k].l-cs[k-1].c));n++;}return n?s/n:0;}
+const BC=new WeakMap();
+function btcBull(bm){if(!bm||!bm.size)return false;if(BC.has(bm))return BC.get(bm);
+const ts=[...bm.keys()].sort((a,b)=>a-b),cl=ts.map(t=>bm.get(t));
+if(cl.length<210){BC.set(bm,false);return false;}
+const k5=2/51,k2=2/201;let e5=cl[0],e2=cl[0];
+for(let i=0;i<cl.length;i++){e5=i?cl[i]*k5+e5*(1-k5):cl[0];e2=i?cl[i]*k2+e2*(1-k2):cl[0];}
+const b=cl[cl.length-1]>e5&&e5>e2;BC.set(bm,b);return b;}
+function bullNow(){const cs=S.btcCs;if(!cs||cs.length<210)return false;const cl=cs.map(c=>c.c);
+const k5=2/51,k2=2/201;let e5=cl[0],e2=cl[0];
+for(let i=0;i<cl.length;i++){e5=i?cl[i]*k5+e5*(1-k5):cl[0];e2=i?cl[i]*k2+e2*(1-k2):cl[0];}
+return cl[cl.length-1]>e5&&e5>e2;}
+function brkSignal(cs){const i=cs.length-1;if(i<40)return null;
+let hh=-Infinity;for(let k=i-20;k<i;k++)if(cs[k].h>hh)hh=cs[k].h;
+const A=atr14(cs,i);if(!(A>0)||!(cs[i].c>hh))return null;
+const entry=cs[i].c,stop=entry-V.stop*A,risk=entry-stop;
+return risk>0?{entry,stop,risk,A}:null;}
+function mkRow(tk,cs,s){const i=cs.length-1,price=cs[i].c;let hi=-Infinity,lo=Infinity;
+for(let k=Math.max(0,i-24);k<=i;k++){if(cs[k].h>hi)hi=cs[k].h;if(cs[k].l<lo)lo=cs[k].l;}
+return{symbol:tk.symbol,base:tk.symbol.replace(/USDT$/,''),price,chg24:+(+tk.price24hPcnt*100).toFixed(2),turn:+tk.turnover24h,
+hi,lo,rangePos:hi>lo?CL((price-lo)/(hi-lo)*100,0,100):50,corr:null,beta:null,rs:0,rsi:50,vr:1,atrPct:s.A/price*100,
+level:price,dist:0,score:0,grade:'D',comps:{},tags:['пробой 20'],warnings:[],stage:'пробой',
+plan:{valid:true,entry:s.entry,entryType:'по рынку',stop:s.stop,risk:s.risk,A:s.A,tps:[s.entry+1000*s.risk,s.entry+1000*s.risk],parts:[0,0,1],trailAtr:V.trail,riskPct:s.risk/s.entry*100,net:[],src:'brk'},
+brkOk:true,rev:null,graal:null,pump:null,mlP:null,wrN:0,wrAdj:0,scoreWr:0,bleed:false,regimeOff:false,coinOff:false};}
+const _an=C.analyze;
+C.analyze=function(cfg,tk,cs,bm,rej){
+let r=null;try{r=_an(cfg,tk,cs,bm,rej);}catch(e){}
+if(!V.on||!cs||cs.length<210)return r;
+try{
+if(!btcBull(bm))return r;
+const s=brkSignal(cs);if(!s)return r;
+if(!r)r=mkRow(tk,cs,s);
+else{r.brkOk=true;
+r.plan=Object.assign({},r.plan,{valid:true,entry:s.entry,entryType:'по рынку',stop:s.stop,risk:s.risk,A:s.A,tps:[s.entry+1000*s.risk,s.entry+1000*s.risk],parts:[0,0,1],trailAtr:V.trail,riskPct:s.risk/s.entry*100,src:'brk'});
+r.tags=(r.tags||[]);if(r.tags.indexOf('пробой 20')<0)r.tags.push('пробой 20');}
+}catch(e){}
+return r;};
+const _dc=decision;
+decision=function(r){if(r&&r.brkOk)return{level:'buy',title:'ПОКУПАТЬ — ПРОБОЙ',why:'Цена выше максимума 20 свечей при BTC в полном быке. Вход '+fP(r.plan.entry)+', стоп '+fP(r.plan.stop)+' (−'+(r.plan.risk/r.plan.entry*100).toFixed(2)+'%). ДНО-гейты эту монету могли отбросить за памп — пробойной ветке это не мешает.',chips:['пробой 20','BTC бык','трейл '+V.trail+' ATR']};return _dc(r);};
+const _hs=handleSignals;
+handleSignals=function(d){
+try{if(V.on&&D.sessAuto&&d&&d.results)for(const r of d.results){
+if(!r.brkOk)continue;
+if(S.sess.some(s=>s.sym===r.symbol&&s.status!=='closed'))continue;
+openSession(r,'brk',false);}}catch(e){}
+return _hs(d);};
+function applyExits50(){D.part1=0;D.part2=0;D.trailAtr=V.trail;D.beAtR=99;D.lockStartR=99;D.peakOn=0;
+D.btH=V.hold;D.stopBuf=V.stop;D.riskPct=V.risk;D.regStrict=1;LS.set('sc5_cfg',D);syncRail();}
+function setOn50(v){V.on=v;try{LS.set('sc5_v46',V);}catch(e){}
+if(v)applyExits50();
+syncRail();paint50();render();
+toast(v?'Пробой включён':'Пробой выключен',v?'Вселенная = весь live-скан сегодня, без фикс-пака. Вход только при BTC-быке, лимиты '+V.maxPos+' поз / '+V.maxExp+'%.':'Авто-сессии пробоя остановлены, бумага сохранена.',v?'ok':'');}
+function paperStats(){const p=V.paper||[];if(!p.length)return null;
+const n=p.length,w=p.filter(t=>t.r>0).length,sum=p.reduce((a,t)=>a+t.r,0);return{n,win:w/n*100,avg:sum/n,sum};}
+function panel50(){
+const ps=paperStats();
+let h='<div class="box v50" id="v50"><h4>🌐 v50 · ПРОБОЙ ПО ВСЕМУ СКАНУ · БЕЗ ФИКС-ПАКА</h4>';
+h+='<div class="vsub dim">Вселенная = всё, что live-скан пропустил сегодня по ликвидности. Какую монету поймает сигнал — та и торгуется, включая отброшенные ДНО за памп (STRK и подобные): они приходят отдельной строкой «пробой». Вход только при BTC в полном быке.</div>';
+h+='<div class="vrow"><button class="pri" data-act="v50on" style="background:'+(V.on?'linear-gradient(135deg,var(--dn),#b91c3c)':'')+'">'+(V.on?'⏸ Выключить пробой':'▶ Включить пробой')+'</button>'
++'<label class="tgl"><input type="checkbox" data-v50="dnoOn"'+(V.dnoOn?' checked':'')+'><i></i><span>ДНО вторым сигналом</span></label>'
++'<button data-act="v50csv">⬇ CSV бумаги</button></div>';
+h+='<div class="g50">'
++'<div class="c50"><label>Макс позиций</label><input type="number" data-v50="maxPos" value="'+V.maxPos+'" min="1" max="20"></div>'
++'<div class="c50"><label>На монету</label><input type="number" data-v50="perCoin" value="'+V.perCoin+'" min="1" max="6"></div>'
++'<div class="c50"><label>Экспозиция %</label><input type="number" data-v50="maxExp" value="'+V.maxExp+'" min="20" max="100"></div>'
++'<div class="c50"><label>Стоп ATR</label><input type="number" step="0.05" data-v50="stop" value="'+V.stop+'"></div>'
++'<div class="c50"><label>Трейл ATR</label><input type="number" step="0.25" data-v50="trail" value="'+V.trail+'"></div>'
++'<div class="c50"><label>Держим св</label><input type="number" step="4" data-v50="hold" value="'+V.hold+'"></div>'
++'<div class="c50"><label>Риск %</label><input type="number" step="0.05" data-v50="risk" value="'+V.risk+'"></div>'
++'</div>';
+if(ps){
+let verdict='Бумага: '+ps.n+' сделок · win '+ps.win.toFixed(0)+'% · сред '+ps.avg.toFixed(2)+'R · Σ '+ps.sum.toFixed(1)+'R.',vc='dim';
+if(V.btExpect&&V.btExpect.avg>0){const ratio=ps.avg/V.btExpect.avg;
+if(ps.n<20){verdict='Накопление: '+ps.n+'/20 бумажных сделок.';vc='dim';}
+else if(ratio>=0.5){verdict='✔ Край жив: бумага '+ps.avg.toFixed(2)+'R против бэктеста '+V.btExpect.avg.toFixed(2)+'R ('+Math.round(ratio*100)+'%).';vc='up';}
+else if(ratio<0.25){verdict='✘ Край умер: бумага '+ps.avg.toFixed(2)+'R против бэктеста '+V.btExpect.avg.toFixed(2)+'R. Выключай ветку.';vc='dn';}
+else{verdict='⚠ Серая зона: '+Math.round(ratio*100)+'% ожидания. Держи минимальный риск.';vc='';}}
+h+='<div class="grid3">'+kv('Бумага сделок',ps.n)+kv('Win',ps.win.toFixed(0)+'%')+kv('Сред R','<span class="'+cls(ps.avg)+'">'+ps.avg.toFixed(2)+'</span>')+kv('Σ R','<span class="'+cls(ps.sum)+'">'+ps.sum.toFixed(1)+'</span>')+kv('Открыто поз',S.sess.filter(s=>s.src==='brk'&&s.status!=='closed').length)+kv('Ожидание бэктеста',V.btExpect?V.btExpect.avg.toFixed(2)+'R':'—')+'</div>';
+h+='<div class="vsub '+vc+'">'+verdict+'</div>';}
+else h+='<div class="vsub dim">Бумага пуста — жду первых закрытых пробоев. BTC сейчас '+(bullNow()?'в быке: входы возможны':'НЕ в быке: ветка молчит по дизайну')+'.</div>';
+h+='</div>';return h;}
+function paint50(){const a=$('#v50');if(a)a.outerHTML=panel50();}
+const st2=document.createElement('style');
+st2.textContent='.v50{border-color:color-mix(in srgb,var(--blu) 50%,transparent)!important}.v50>h4{color:var(--blu)!important}'
++'.g50{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:8px 0}'
++'.c50{display:flex;flex-direction:column;gap:3px}.c50 label{font:700 9px var(--mono);text-transform:uppercase;color:var(--mut)}'
++'.c50 input{background:var(--bg1);border:1px solid var(--ln);color:var(--ink);border-radius:8px;padding:5px 6px;font:600 11px var(--mono);width:100%}'
++'@media(max-width:760px){.g50{grid-template-columns:repeat(2,1fr)}}';
+document.head.appendChild(st2);
+const RS0=renderScan;renderScan=function(){return panel50()+RS0();};
+const R0=render;render=function(){R0();try{if(S.tab==='scan')paint50();}catch(e){}};
+document.addEventListener('click',e=>{
+const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act;
+if(a==='v50on')setOn50(!V.on);
+else if(a==='v50csv'){const p=V.paper||[];if(!p.length){toast('Пусто','Бумажных сделок пока нет.','err');return;}
+dl('v50_paper_'+Date.now()+'.csv',['sym;entry_t;exit_t;entry;exit;R;kind'].concat(p.map(x=>[x.sym,new Date(x.tE).toISOString(),new Date(x.tX).toISOString(),x.e,x.x,x.r,x.kind].join(';'))).join('\n'));
+toast('CSV бумаги',p.length+' сделок.','ok');}});
+document.addEventListener('change',e=>{
+const k=e.target.dataset&&e.target.dataset.v50;if(!k)return;
+if(k==='dnoOn'){V.dnoOn=e.target.checked;try{LS.set('sc5_v46',V);}catch(er){}return;}
+const v=parseFloat(e.target.value);if(!isFinite(v))return;
+V[k]=v;try{LS.set('sc5_v46',V);}catch(er){}
+if(V.on)applyExits50();
+paint50();});
+toast('v50','Фикс-пак убран: пробой торгует весь live-скан сегодняшнего дня, включая монеты, отброшенные ДНО за памп. Вход только при BTC-быке, лимиты и бумага на месте.','ok');
+})();
 </script>
 </body>
 </html>
