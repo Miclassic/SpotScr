@@ -1,4 +1,4 @@
-// SpotScr cloud v71: схема B + ФОТО графика в каждом сообщении о монете (PNG рисуется самим скриптом).
+// SpotScr cloud v72: схема B + фото графика + ЧИТАЕМЫЕ сообщения (блоки, колонки, шаги).
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -39,7 +39,43 @@ async function tg(text, kb) {
   return j.result || null;
 }
 async function tgEdit(mid, text) { await tgApi('editMessageText', { chat_id: TG_CHAT, message_id: mid, text, parse_mode: 'HTML', disable_web_page_preview: true }); }
-/* ================= PNG без зависимостей ================= */
+/* ================= ВЁРСТКА СООБЩЕНИЙ ================= */
+const padR = (s, n) => { s = String(s); while (s.length < n) s += ' '; return s; };
+const padL = (s, n) => { s = String(s); while (s.length < n) s = ' ' + s; return s; };
+const MON = s => '<pre>' + s + '</pre>';
+const kvBlock = pairs => { const w = Math.max(...pairs.map(p => p[0].length)) + 1; return MON(pairs.map(p => padR(p[0], w) + p[1]).join('\n')); };
+const shortB = x => (x.base || x.sym || '').replace(/USDT$/, '');
+function btcHead() {
+  if (!BTC) return '₿ BTC <code>н/д</code>';
+  const p = BTC.p >= 1000 ? BTC.p.toFixed(0) : BTC.p.toFixed(2);
+  const c = (BTC.c >= 0 ? '+' : '') + BTC.c.toFixed(1) + '%';
+  return '₿ BTC <code>' + p + '   ' + c + ' 24ч</code>  ·  ' + BTC.s;
+}
+function posOneLine() {
+  const live = state.pos.filter(p => p.status === 'live' || p.status === 'sell');
+  if (!live.length) return '💼 Позиций нет';
+  return '💼 Позиции ' + live.length + '/' + CFG.maxPos + ':  ' + live.map(p => {
+    const r = ((p.lastPx || p.entry) - p.entry) / p.risk;
+    return shortB(p) + ' ' + (r >= 0 ? '+' : '') + r.toFixed(2) + 'R';
+  }).join('  ·  ');
+}
+function posBlock() {
+  const live = state.pos.filter(p => p.status === 'live' || p.status === 'sell');
+  if (!live.length) return '💼 <b>Позиции:</b>  нет открытых';
+  const lines = live.map(p => {
+    const last = p.lastPx || p.entry, r = (last - p.entry) / p.risk;
+    const dS = (last - p.stop) / last * 100;
+    const dA = ((p.entry + p.risk) - last) / last * 100;
+    return padR(shortB(p), 8) + padL((r >= 0 ? '+' : '') + r.toFixed(2) + 'R', 7) + '   стоп ' + padL(dS.toFixed(1) + '%', 6) + '   трейл ' + padL((dA >= 0 ? '+' : '') + dA.toFixed(1) + '%', 6) + '   ' + padL(p.bars + '/' + CFG.hold, 5) + (p.status === 'sell' ? '   ⚠ ЖДЁТ ПРОДАЖИ' : '');
+  });
+  return '💼 <b>Позиции ' + live.length + '/' + CFG.maxPos + ':</b>\n' + MON(lines.join('\n'));
+}
+function watchBlock(w) {
+  if (!w.length) return '🎯 <b>Близкие к пробою:</b>  нет';
+  return '🎯 <b>Близкие к пробою:</b>\n' + MON(w.slice(0, 5).map(x =>
+    padR(shortB(x), 8) + padL(x.dA.toFixed(1) + ' ATR', 9) + ' / ' + padL(x.dP.toFixed(1) + '%', 6) + '   ' + (x.ready ? 'ГОТОВ' : 'подход')).join('\n'));
+}
+/* ================= PNG-график (без зависимостей) ================= */
 const CRC_T = (() => { const t = new Int32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1); t[n] = c; } return t; })();
 function crc32(b) { let c = -1; for (let i = 0; i < b.length; i++) c = CRC_T[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; }
 function pchunk(type, data) { const L = Buffer.alloc(4); L.writeUInt32BE(data.length, 0); const td = Buffer.concat([Buffer.from(type, 'ascii'), data]); const C = Buffer.alloc(4); C.writeUInt32BE(crc32(td), 0); return Buffer.concat([L, td, C]); }
@@ -84,9 +120,9 @@ function chartPng(cs, o) {
     return pngEncode(W, H, cv.b);
   } catch (e) { console.log('chart err:', e.message); return null; }
 }
-async function tgPhoto(png, text, kb) {
-  let cap = text, rest = '';
-  if (cap.length > 1000) { const cut = cap.slice(0, 1000); const i = cut.lastIndexOf('\n'); cap = cut.slice(0, i > 200 ? i : 1000); rest = text.slice(cap.length); }
+async function tgPhoto(png, textMsg, kb) {
+  let cap = textMsg, rest = '';
+  if (cap.length > 1000) { const cut = cap.slice(0, 1000); const i = cut.lastIndexOf('\n'); cap = cut.slice(0, i > 200 ? i : 1000); rest = textMsg.slice(cap.length); }
   if (png) {
     try {
       const form = new FormData();
@@ -101,7 +137,7 @@ async function tgPhoto(png, text, kb) {
       console.log('TG photo fail:', j.description);
     } catch (e) { console.log('TG photo err:', e.message); }
   }
-  const m = await tg(text, kb);
+  const m = await tg(textMsg, kb);
   if (rest) await tg(rest);
   return m;
 }
@@ -166,16 +202,6 @@ async function btcPrice() {
   for (const f of tries) { try { const r = await f(); if (r.p > 0) { BTC = r; return r; } } catch (e) {} }
   return BTC;
 }
-const btcLine = () => BTC ? '₿ BTC $' + (BTC.p >= 1000 ? BTC.p.toFixed(0) : BTC.p.toFixed(2)) + ' (' + (BTC.c >= 0 ? '+' : '') + BTC.c.toFixed(2) + '% 24ч) · ' + BTC.s : '₿ BTC н/д';
-function posLines() {
-  const live = state.pos.filter(p => p.status === 'live' || p.status === 'sell');
-  if (!live.length) return 'Открытых позиций Walt: нет.';
-  return 'Открыто ' + live.length + '/' + CFG.maxPos + ':\n' + live.map(p => {
-    const last = p.lastPx || p.entry, r = (last - p.entry) / p.risk;
-    const dS = (last - p.stop) / last * 100, act = p.entry + p.risk, dA = (act - last) / last * 100;
-    return '• ' + p.sym + ' $' + (p.usd || CFG.sizeUsd) + ' ' + (r >= 0 ? '+' : '') + r.toFixed(2) + 'R · цена ' + fP(last) + ' · до стопа −' + Math.abs(dS).toFixed(2) + '% · до трейла ' + (dA >= 0 ? '+' : '') + dA.toFixed(2) + '% · ' + p.bars + '/' + CFG.hold + ' св' + (p.status === 'sell' ? ' · ЖДЁТ ПРОДАЖУ' : '');
-  }).join('\n');
-}
 function closePos(p, price, kind, note) {
   const r = (price - p.entry) / p.risk - (CFG.feePct * 2 / 100) * p.entry / p.risk;
   const pnl = (p.qty || CFG.sizeUsd / p.entry) * (price - p.entry);
@@ -203,17 +229,27 @@ async function pollCallbacks() {
       const stop = px2 - CFG.stopAtr * A, risk = px2 - stop;
       o.status = 'taken';
       state.pos.push({ sym: o.sym, base: o.base, kind: o.kind, src: 'walt', status: 'live', usd: CFG.sizeUsd, qty: CFG.sizeUsd / px2, entry: px2, stop, stop0: stop, risk, A, peak: px2, bars: 0, lastT: cs ? cs[cs.length - 1].t : 0, tEntry: Date.now(), lastPx: px2 });
-      if (mid) await tgEdit(mid, '✅ Принято: куплено по ≈' + fP(px2) + '. Позиция на сопровождении: стоп ' + fP(stop) + ', трейл ' + CFG.trailAtr + '×ATR после +1R, время ' + CFG.hold + ' св. При выходе пришлю кнопку «Продал» и график.');
+      if (mid) await tgEdit(mid, '✅ <b>Принято · ' + o.base + '</b>\n\n' + kvBlock([
+        ['Куплено по', '≈ ' + fP(px2)],
+        ['Стоп', fP(stop) + '  (−' + (risk / px2 * 100).toFixed(2) + '%)'],
+        ['Трейл', CFG.trailAtr + '×ATR после +1R'],
+        ['Время', '≤ ' + CFG.hold + ' св']
+      ]) + '\nДальше веду сам: пришлю «🔴 ПРОДАЖА» с кнопкой в нужный момент.');
     } else if (data.startsWith('bno:')) {
       const o = state.offers.find(x => x.id === id && x.status === 'open');
       if (o) o.status = 'skip';
-      if (mid) await tgEdit(mid, '✖ Пропущено пользователем.');
+      if (mid) await tgEdit(mid, '✖ <b>Пропущено · ' + (o ? o.base : '') + '</b>\nОффер закрыт. Напоминаний по этому пробою не будет.');
     } else if (data.startsWith('sold:')) {
       const p = state.pos.find(x => x.id === id && x.status === 'sell');
       if (!p) { if (mid) await tgEdit(mid, '✅ Уже записано.'); continue; }
       const px2 = await priceOf(p.sym) || p.sellAt;
       const res = closePos(p, px2, p.sellKind, 'подтверждено кнопкой');
-      if (mid) await tgEdit(mid, '✅ Продано по ≈' + fP(px2) + '\nR ' + (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + ' · P&L ≈ ' + (res.pnl >= 0 ? '+' : '') + res.pnl.toFixed(2) + '$\nЗаписано в журнал.');
+      if (mid) await tgEdit(mid, '✅ <b>Записано · ' + p.base + '</b>\n\n' + kvBlock([
+        ['Продано по', '≈ ' + fP(px2)],
+        ['Результат', (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + ' R'],
+        ['P&L', '≈ ' + (res.pnl >= 0 ? '+' : '') + res.pnl.toFixed(2) + ' $'],
+        ['В журнале', state.journal.length + ' сделок']
+      ]));
     }
   }
 }
@@ -228,19 +264,24 @@ async function managePositions() {
         if (exit) {
           if ((p.src || 'walt') === 'walt') {
             p.status = 'sell'; p.sellAt = exit.price; p.sellKind = exit.kind; p.sellT = Date.now(); p.id = p.id || ('p' + Date.now().toString(36));
-            const txt = btcLine() + '\n🔴 ПРОДАЖА <b>' + p.sym + '</b> · ' + exit.kind + '\nсигнал ' + fP(exit.price) + ' · текущая ' + fP(p.lastPx) + '\nR на сигнале ' + (exit.r >= 0 ? '+' : '') + exit.r.toFixed(2) + '\nПродай всё в Walt и нажми кнопку.';
+            const txt = btcHead() + '\n\n🔴 <b>ПРОДАЖА · ' + p.base + '</b>  ·  ' + exit.kind + '\n\n' + kvBlock([
+              ['Сигнал', fP(exit.price)],
+              ['Текущая', fP(p.lastPx)],
+              ['R на сигнале', (exit.r >= 0 ? '+' : '') + exit.r.toFixed(2) + ' R'],
+              ['Держали', p.bars + '/' + CFG.hold + ' св']
+            ]) + '\n<b>Действие:</b> продай весь объём в Walt и нажми кнопку ниже.\nНе нажмёшь за ' + CFG.sellWinH + ' ч — запишу по цене сигнала сам.\n\n' + posOneLine();
             const m = await tgPhoto(chartPng(cs, { entry: p.entry, stop: p.stop, price: p.lastPx }), txt, [[{ text: '✅ Продал по рынку', callback_data: 'sold:' + p.id }], [{ text: '👛 Открыть Walt', url: 'https://t.me/wallet' }]]);
             if (m) p.sellMsg = m.message_id;
             events.push('sell:' + p.sym);
           } else {
             const res = closePos(p, exit.price, exit.kind, 'бумага');
-            events.push('🔴 ВЫХОД (бумага) ' + p.sym + ' ' + exit.kind + ' ' + (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + 'R');
+            events.push('🔴 ВЫХОД (бумага) ' + p.sym + ' · ' + exit.kind + ' · ' + (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + 'R');
           }
         }
       } else if (p.status === 'sell') {
         if (Date.now() - (p.sellT || 0) > CFG.sellWinH * 3600e3) {
           const res = closePos(p, p.sellAt, p.sellKind, 'нет подтверждения — записано по сигналу');
-          if (p.sellMsg) await tgEdit(p.sellMsg, '⚠ Подтверждения не было ' + CFG.sellWinH + 'ч. Записано по цене сигнала ' + fP(p.sellAt) + ': R ' + (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + '.');
+          if (p.sellMsg) await tgEdit(p.sellMsg, '⚠ <b>Без подтверждения · ' + p.base + '</b>\nЗаписал по цене сигнала ' + fP(p.sellAt) + ':  ' + (res.r >= 0 ? '+' : '') + res.r.toFixed(2) + ' R.');
           events.push('auto-close:' + p.sym);
         }
       }
@@ -253,7 +294,7 @@ async function expireOffers() {
   for (const o of state.offers) {
     if (o.status === 'open' && now - o.t > CFG.offerTtlMin * 60e3) {
       o.status = 'expired';
-      if (o.msgId) await tgEdit(o.msgId, '⌛ Оффер протух (' + CFG.offerTtlMin + ' мин): пробой устарел, новый сигнал придёт отдельно.');
+      if (o.msgId) await tgEdit(o.msgId, '⌛ <b>Оффер протух · ' + o.base + '</b>\nПрошло ' + CFG.offerTtlMin + ' мин — пробой устарел.\nНовый сигнал пришлю отдельным сообщением.');
     }
   }
   state.offers = state.offers.filter(o => o.status === 'open' || now - o.t < 24 * 3600e3);
@@ -274,7 +315,12 @@ async function scanSignals(uni) {
         if (own && !bl && dA <= CFG.watchAtr && dA > -1) watch.push({ sym: u.sym, base: u.base, kind: u.kind, dA, dP, hh: d.hh, ready: dA <= CFG.readyAtr });
         if (own && !bl && dA <= CFG.readyAtr && dA > -0.2 && (!state.watchAlert[u.sym] || now - state.watchAlert[u.sym] > CFG.watchCoolH * 3600e3)) {
           state.watchAlert[u.sym] = now;
-          const txt = btcLine() + '\n🎯 ГОТОВ К ПРОБОЮ <b>' + u.sym + '</b>\nдо входа ' + dA.toFixed(1) + ' ATR / ' + dP.toFixed(1) + '% · вход ' + fP(d.hh) + ' · стоп ' + fP(d.hh - CFG.stopAtr * d.A) + ' · свой тренд ✔\n\n' + posLines();
+          const txt = btcHead() + '\n\n🎯 <b>ГОТОВ К ПРОБОЮ · ' + u.base + '</b>\n\n' + kvBlock([
+            ['До входа', dA.toFixed(1) + ' ATR / ' + dP.toFixed(1) + '%'],
+            ['Вход', fP(d.hh) + '  (закрытие выше)'],
+            ['Стоп после входа', fP(d.hh - CFG.stopAtr * d.A)],
+            ['Тренд', 'свой ✔']
+          ]) + '\nСигнал «🟢 ОРДЕР» придёт, когда часовая свеча <b>закроется</b> выше входа.\nПока это наблюдение, не заявка.\n\n' + posOneLine();
           await tgPhoto(chartPng(cs, { entry: d.hh, stop: d.hh - CFG.stopAtr * d.A, price: d.price }), txt);
           events.push('ready-sent:' + u.sym);
         }
@@ -288,7 +334,15 @@ async function scanSignals(uni) {
       const qty = CFG.sizeUsd / entry;
       const id = 'o' + now.toString(36) + Math.floor(Math.random() * 1296).toString(36);
       const o = { id, sym: u.sym, base: u.base, kind: u.kind, entry, stop, risk, A: d.A, qty, t: now, status: 'open', msgId: null };
-      const txt = btcLine() + '\n🟢 ОРДЕР → WALT · <b>' + u.base + '</b> (' + (u.kind === 'stock' ? 'акция x' : 'крипто') + ')\nПокупка market ≈ ' + fP(entry) + '\nСумма <b>$' + CFG.sizeUsd + '</b> · кол-во ≈ ' + qty.toPrecision(4) + '\nСтоп ' + fP(stop) + ' (−' + (risk / entry * 100).toFixed(2) + '%) · риск ≈ $' + (CFG.sizeUsd * risk / entry).toFixed(1) + '\nТрейл ' + CFG.trailAtr + '×ATR после +1R · время ' + CFG.hold + ' св\nНа картинке: розовый пунктир = вход, красный = стоп. Купи в Walt и нажми «Купил».';
+      const txt = btcHead() + '\n\n🟢 <b>ОРДЕР → WALT · ' + u.base + '</b>  <i>' + (u.kind === 'stock' ? 'акция x' : 'крипто') + '</i>\n\n' + kvBlock([
+        ['Сумма', '$' + CFG.sizeUsd],
+        ['Кол-во', '≈ ' + qty.toPrecision(4)],
+        ['Вход', '≈ ' + fP(entry) + '  (market)'],
+        ['Стоп', fP(stop) + '  (−' + (risk / entry * 100).toFixed(2) + '%)'],
+        ['Риск', '≈ $' + (CFG.sizeUsd * risk / entry).toFixed(1)],
+        ['Трейл', CFG.trailAtr + '×ATR после +1R'],
+        ['Время', '≤ ' + CFG.hold + ' св']
+      ]) + '\n<b>Шаги:</b>\n1️⃣ Открой Walt кнопкой ниже\n2️⃣ Купи ' + u.base + ' на $' + CFG.sizeUsd + ' по рынку\n3️⃣ Вернись и нажми «✅ Купил» — возьму на сопровождение\n\n⏳ Оффер живёт ' + CFG.offerTtlMin + ' мин.\nНа картинке: розовый пунктир — вход, красный — стоп.\n\n' + posOneLine();
       const m = await tgPhoto(chartPng(cs, { entry, stop, price: entry }), txt,
         [[{ text: '✅ Купил в Walt', callback_data: 'bok:' + id }, { text: '✖ Пропустить', callback_data: 'bno:' + id }], [{ text: '👛 Открыть Walt', url: 'https://t.me/wallet' }]]);
       if (m) { o.msgId = m.message_id; state.offers.push(o); events.push('offer:' + u.sym); }
@@ -308,20 +362,37 @@ async function main() {
   const all = evPos.concat(events);
   for (const t of all) {
     if (t.startsWith('sell:') || t.startsWith('auto-close:') || t.startsWith('offer:') || t.startsWith('ready-sent:')) continue;
-    await tg(btcLine() + '\n' + t + '\n\n' + posLines());
+    await tg(btcHead() + '\n\n' + t + '\n\n' + posOneLine());
   }
   const now = Date.now();
   if (!state.lastBeat || now - state.lastBeat > CFG.beatH * 3600e3) {
     state.lastBeat = now;
     const openOff = state.offers.filter(o => o.status === 'open');
-    await tg('🕐 SpotScr · часовой отчёт ' + new Date().toISOString().slice(11, 16) + ' UTC\n' + btcLine() + '\nвселенная Walt ' + uni.length + ' · проверено ' + checked + ' · вне тренда/сток ' + gated +
-      '\nждут тапа: ' + (openOff.length ? openOff.map(o => o.base).join(', ') : 'нет') + '\n\n' + posLines() +
-      '\n\nБлизкие к пробою:\n' + (watch.slice(0, 5).length ? watch.slice(0, 5).map(x => '• ' + x.sym + ' ' + x.dA.toFixed(1) + ' ATR / ' + x.dP.toFixed(1) + '% · вход ' + fP(x.hh) + ' · ' + (x.ready ? 'ГОТОВ ≤1 ATR' : 'подход')).join('\n') : 'нет') +
-      '\n\nсобытий за прогон: ' + all.length + ' · журнал ' + state.journal.length + ' · размер сделки $' + CFG.sizeUsd);
+    await tg(
+      '🕐 <b>ЧАСОВОЙ ОТЧЁТ</b>  ' + new Date().toISOString().slice(11, 16) + ' UTC\n' + btcHead() + '\n\n' +
+      posBlock() + '\n\n' +
+      (openOff.length ? '⏳ <b>Ждут твоего тапа:</b>  ' + openOff.map(o => o.base).join(', ') + '\n\n' : '') +
+      watchBlock(watch) + '\n\n' +
+      '📊 Вселенная Walt <b>' + uni.length + '</b>  ·  проверено ' + checked + '  ·  вне тренда/сток ' + gated +
+      '\n🔔 Событий за прогон: ' + all.length + '  ·  журнал: ' + state.journal.length + '  ·  размер сделки $' + CFG.sizeUsd);
   }
   if (!state.started) {
     state.started = true;
-    await tg(btcLine() + '\n☁️ SpotScr cloud v71 онлайн (схема B).\nОрдера, «готов к пробою» и продажи приходят С КАРТИНКОЙ графика: свечи, EMA50, розовый пунктир = вход Дончиана-20, красный = стоп, голубая точка = цена.\nРазмер $' + CFG.sizeUsd + '. Кнопки: «Купил» / «Пропустить» / «Продал».');
+    await tg(
+      '☁️ <b>SpotScr cloud v72 онлайн</b>  ·  схема B\n' + btcHead() + '\n\n' +
+      '<b>Как это работает</b>\n' +
+      '1️⃣ Слежу за активами Walt (крипта + акции x)\n' +
+      '2️⃣ Пробой Дончиана-20 в своём тренде → шлю ОРДЕР с картинкой и кнопками\n' +
+      '3️⃣ Ты покупаешь в Walt одним тапом и жмёшь «✅ Купил»\n' +
+      '4️⃣ Веду позицию: стоп / трейл / время → шлю «🔴 ПРОДАЖА» с кнопкой\n\n' +
+      kvBlock([
+        ['Размер сделки', '$' + CFG.sizeUsd],
+        ['Макс позиций', CFG.maxPos],
+        ['Стоп', CFG.stopAtr + '×ATR'],
+        ['Трейл', CFG.trailAtr + '×ATR после +1R'],
+        ['Время', CFG.hold + ' св'],
+        ['Проверка', 'каждые 5 мин']
+      ]);
   }
   state.last = new Date().toISOString(); state.src = usedSrc;
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1));
