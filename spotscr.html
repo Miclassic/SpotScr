@@ -11295,5 +11295,23 @@ return h;};
 toast('v70','Схема B включена: авто-пробои живёт в облаке и приходит в TG ордерами на $60 с кнопками «Купил/Пропустил» и «Продал». Терминал зеркалит книгу Walt (метка walt) и не открывает свои авто-пробои; ручные сессии остаются локальными.','ok');
 })();
 </script>
+<script>
+/* ===== v71: метки «Телеграм» убраны как лишние ===== */
+(function V71(){
+'use strict';
+const st=document.createElement('style');
+st.textContent='.tg67{display:none!important}';
+document.head.appendChild(st);
+const i=S.views.findIndex(v=>v.id==='walt');
+if(i>=0){S.views.splice(i,1);LS.set('sc5_views',S.views);
+if(S.activeView==='walt')S.activeView='all';}
+const _r=render;
+render=function(){_r();
+try{const sb=$('#statusbar');if(!sb)return;
+sb.querySelectorAll('span').forEach(s=>{if(/в Walt/.test(s.textContent||''))s.remove();});}catch(e){}};
+syncRail();render();
+toast('v71','Метки «Телеграм», вид и счётчик убраны. Информация о монете теперь приходит картинкой графика в TG.','ok');
+})();
+</script>
 </body>
 </html>
