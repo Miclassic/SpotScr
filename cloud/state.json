@@ -101,9 +101,14 @@
    "bars": 1
   }
  ],
- "last": "2026-12-03T19:15:48.932Z",
- "started": true,
- "src": "binance",
+ "offers": [],
+ "cool": {
+  "CKBUSDT": 1796310068358,
+  "ZECUSDT": 1796310068358,
+  "MUBUSDT": 1796310068358,
+  "SNDKBUSDT": 1796310068358,
+  "SNXXBUSDT": 1796310068358
+ },
  "watchAlert": {
   "RWUSDUSDT": 1796306392969,
   "ALGOUSDT": 1796306394782,
@@ -123,16 +128,14 @@
   "OPUSDT": 1796310068358,
   "INTCBUSDT": 1796310068358,
   "HYPEUSDT": 1796320860822,
-  "NBISBUSDT": 1796320860822
+  "NBISBUSDT": 1796320860822,
+  "ETHFIUSDT": 1796325641811
  },
- "cool": {
-  "CKBUSDT": 1796310068358,
-  "ZECUSDT": 1796310068358,
-  "MUBUSDT": 1796310068358,
-  "SNDKBUSDT": 1796310068358,
-  "SNXXBUSDT": 1796310068358
- },
+ "tgOffset": 0,
  "lastBeat": 1796323540538,
+ "started": true,
+ "src": "binance",
+ "last": "2026-12-03T19:20:52.152Z",
  "terminalActive": 0,
  "lastDigest": 1796260285820,
  "btcWarned": false
