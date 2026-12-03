@@ -1,9 +1,9 @@
 {
  "pos": [],
  "journal": [],
- "last": "2026-12-03T09:01:10.840Z",
+ "last": "2026-12-03T10:01:15.199Z",
  "started": true,
- "btcWarned": false,
  "src": "binance",
- "lastDigest": 1796260285820
+ "lastDigest": 1796260285820,
+ "btcWarned": false
 }
