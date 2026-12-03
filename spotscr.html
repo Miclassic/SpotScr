@@ -10216,5 +10216,232 @@ const boot=LS.get('sc5_tgboot60',0);
 if(Date.now()-boot>6*3600e3){LS.set('sc5_tgboot60',Date.now());send(pack('☁️ SpotScr терминал онлайн\nпишу входы/выходы, готовые пробои и часовой отчёт с BTC и позициями'));}
 })();
 </script>
+<script>
+/* ===== v61: ОДНА КНИГА — терминал зеркалит облако, авто-пробои локально выключены =====
+   Было: терминал и облако торговали независимо (разные вселенные/часы) → позиции не сходились.
+   Стало: облако = единственный авто-трейдер; терминал читает cloud/state.json и показывает
+   ровно его позиции (src brk). Локальные авто-пробои не открываются. Ручные = local, помечены.
+   URL состояния задаётся один раз: ⚙ → «Cloud state URL» (raw.githubusercontent.com/.../cloud/state.json).
+   ================================================================================== */
+(function V61(){
+'use strict';
+const D=S.cfg;
+D.cloudUrl=D.cloudUrl||LS.get('sc5_cloudUrl','')||'';
+if(!FIELDS.some(f=>f[0]==='cloudUrl'))FIELDS.push(['cloudUrl','Cloud state URL (raw state.json)']);
+let lastSync=0,cloudPos=[],syncErr='';
+const _os=openSession;
+openSession=function(r,src,manual){
+if(src==='brk'&&!manual)return;           /* авто-пробой теперь только в облаке */
+return _os(r,src,manual);};
+const _ss=sessStep;
+sessStep=function(s,c){if(s&&s._cloud)return;return _ss(s,c);};   /* облако само ведёт свои позиции */
+async function sync(){
+if(!D.cloudUrl)return;
+if(Date.now()-lastSync<60000)return;
+lastSync=Date.now();
+try{
+const r=await fetch(D.cloudUrl+(D.cloudUrl.includes('?')?'&':'?')+'t='+Date.now());
+if(!r.ok)throw new Error('HTTP '+r.status);
+const st=await r.json();
+cloudPos=Array.isArray(st.pos)?st.pos:[];
+syncErr='';
+const want=new Map(cloudPos.map(p=>[p.sym+'|'+p.tEntry,p]));
+/* удалить локальные авто-пробои, которых нет в облаке */
+const before=S.sess.length;
+S.sess=S.sess.filter(s=>{
+if(s.src!=='brk'||s._cloudManual)return true;
+return want.has(s.sym+'|'+s.opened);});
+/* добавить/обновить облачные */
+for(const p of cloudPos){
+let s=S.sess.find(x=>x.src==='brk'&&x.sym===p.sym&&x.opened===p.tEntry);
+if(!s){s={id:'c'+p.tEntry+Math.random(),sym:p.sym,base:p.sym.replace(/USDT$/,''),src:'brk',mode:'live',tf:'60',
+opened:p.tEntry,lastT:p.lastT,entry:p.entry,entryType:'по рынку',stop0:p.stop0,stop:p.stop,risk:p.risk,A:p.A,
+tps:[p.entry+1000*p.risk,p.entry+1000*p.risk],parts:[0,0,1],trailAtr:CFGtrail(),cost:0,riskAmt:0,
+costR:(D.feePct*2/100)*p.entry/p.risk,status:'live',filledAt:p.tEntry,pos:1,realR:0,be:false,tr:false,t1:false,t2:false,
+peak:p.peak,bars:p.bars,waitBars:0,mfe:0,mae:0,lastPrice:p.lastPx||p.entry,events:[],rFinal:null,pctFinal:null,exitKind:null,closedAt:0,_cloud:1};
+S.sess.unshift(s);}
+s.stop=p.stop;s.peak=p.peak;s.bars=p.bars;s.lastT=p.lastT;s._cloud=1;
+const cur=S.data&&S.data.results.find(x=>x.symbol===p.sym);
+if(cur&&cur.candles&&cur.candles.length)s.lastPrice=cur.candles[cur.candles.length-1].c;
+else if(p.lastPx)s.lastPrice=p.lastPx;
+}
+if(S.sess.length!==before)LS.set('sc5_sess',S.sess);
+LS.set('sc5_sess',S.sess);
+}catch(e){syncErr=e.message;}
+}
+function CFGtrail(){const V=S.v46||{};return V.trail||5.25;}
+const _rs=runScan;
+runScan=async function(){await _rs();await sync();render();};
+const _rd=renderSess;
+renderSess=function(){
+let h=_rd();
+const bar='<div class="box" style="border-color:color-mix(in srgb,var(--blu) 45%,transparent)"><h4 style="color:var(--blu)">☁ Единая книга: терминал = зеркало облака</h4>'
++'<div class="vsub dim">Авто-пробои открывает только облако (scan.mjs, раз в час). Терминал показывает его позиции из state.json и не открывает свои. Ручные сессии — локальные, помечены «local».</div>'
++(D.cloudUrl?'<div class="vsub '+(syncErr?'dn':'up')+'">'+(syncErr?'Синхронизация: '+esc(syncErr):'Синхронизировано '+new Date(lastSync).toLocaleTimeString('ru-RU')+' · облачных позиций '+cloudPos.length)+'</div>'
+:'<div class="vrow"><input id="c61url" placeholder="https://raw.githubusercontent.com/USER/REPO/main/cloud/state.json" style="flex:1;min-width:200px;background:var(--bg1);border:1px solid var(--ln);color:var(--ink);border-radius:8px;padding:6px 8px;font:600 11px var(--mono)"><button data-act="c61set">Подключить</button></div>')
++'</div>';
+return bar+h;};
+document.addEventListener('click',e=>{
+const t=e.target.closest('[data-act="c61set"]');if(!t)return;
+const inp=$('#c61url');if(!inp||!inp.value.trim())return;
+D.cloudUrl=inp.value.trim();LS.set('sc5_cloudUrl',D.cloudUrl);LS.set('sc5_cfg',D);
+lastSync=0;sync().then(()=>render());});
+/* пометить ручные */
+const _scard=sessCard;
+sessCard=function(s){let h=_scard(s);if(s.src==='manual')h=h.replace('<span class="tag">manual</span>','<span class="tag warn">local·manual</span>');if(s._cloud)h=h.replace('<span class="tag">live</span>','<span class="tag hot">cloud</span>');return h;};
+sync().then(()=>render());
+toast('v61','Одна книга: авто-пробои теперь только в облаке, терминал зеркалит state.json. Задай Cloud state URL в ⚙ или в блоке «Единая книга» на вкладке Сессии.','ok');
+})();
+</script>
+<script>
+/* ===== v62: единая книга чинится — приватный репо через read-only токен, зеркала, master =====
+   Причина «Failed to fetch»: репо приватный (raw/jsDelivr = 404) либо вставлена blob-ссылка (CORS).
+   Теперь: blob→raw нормализация; при токене читаем через api.github.com (CORS есть);
+   fallback: raw main → raw master → jsDelivr. Статус и источник видны в блоке «Единая книга».
+   Токен: GitHub → Settings → Developer settings → Fine-grained tokens → Repository access:
+   только SpotScr → Permissions: Contents = Read-only. Вставь в ⚙ «Cloud: GitHub token».
+   ================================================================================== */
+(function V62(){
+'use strict';
+const D=S.cfg;
+function norm(u){u=String(u||'').trim();
+const m=u.match(/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw|tree)\/([^/]+)\/(.+)/);
+if(m)return'https://raw.githubusercontent.com/'+m[1]+'/'+m[2]+'/'+m[3]+'/'+m[4].replace(/\?.*$/,'');
+return u.replace(/\?.*$/,'');}
+D.cloudUrl=norm(D.cloudUrl||LS.get('sc5_cloudUrl',''))||'https://raw.githubusercontent.com/Miclassic/SpotScr/main/cloud/state.json';
+D.cloudTok=D.cloudTok||LS.get('sc5_cloudTok','')||'';
+LS.set('sc5_cloudUrl',D.cloudUrl);LS.set('sc5_cfg',D);
+if(!FIELDS.some(f=>f[0]==='cloudTok'))FIELDS.push(['cloudTok','Cloud: GitHub token (Contents read-only)']);
+if(!FIELDS.some(f=>f[0]==='cloudUrl'))FIELDS.push(['cloudUrl','Cloud state URL (raw или blob)']);
+S._c62ok=false;S._c62src='';S._c62err='';S._c62t=0;
+const _f=window.fetch.bind(window);
+window.fetch=function(input,init){
+const url=typeof input==='string'?input:(input&&input.url)||'';
+const m=url.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);
+if(!m)return _f(input,init);
+const owner=m[1],repo=m[2],branch=m[3],path=m[4].replace(/\?.*$/,'');
+const tok=String(D.cloudTok||'').trim();
+const tries=[];
+if(tok)tries.push(['github-api','https://api.github.com/repos/'+owner+'/'+repo+'/contents/'+path+'?ref='+branch,
+{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github.raw+json'}}]);
+tries.push(['raw '+branch,url,init]);
+if(branch!=='master')tries.push(['raw master','https://raw.githubusercontent.com/'+owner+'/'+repo+'/master/'+path,init]);
+tries.push(['jsdelivr','https://cdn.jsdelivr.net/gh/'+owner+'/'+repo+'@'+branch+'/'+path,init]);
+return(async()=>{let last=null;
+for(const t of tries){
+try{const r=await _f(t[1],t[2]||{});
+if(r.ok){S._c62ok=true;S._c62src=t[0];S._c62t=Date.now();S._c62err='';return r;}
+last=new Error('HTTP '+r.status+' ('+t[0]+')');
+}catch(e){last=e;}}
+S._c62ok=false;S._c62err=String(last&&last.message||last);
+throw last;})();};
+/* статус в блоке «Единая книга» вместо голого Failed to fetch */
+const _r=render;
+render=function(){_r();
+try{if(S.tab!=='sess')return;
+const boxes=document.querySelectorAll('#view .box');
+for(const b of boxes){const h=b.querySelector('h4');
+if(!h||!/Единая книга/.test(h.textContent||''))continue;
+const lines=b.querySelectorAll('.vsub');const line=lines[lines.length-1];if(!line)break;
+if(S._c62ok)line.innerHTML='<span class="up">Синхронизировано '+new Date(S._c62t).toLocaleTimeString('ru-RU')+' · источник '+esc(S._c62src)+'</span> <button data-act="c62retry" style="margin-left:6px">⟳ обновить</button>';
+else line.innerHTML='<span class="dn">Синхронизация: '+esc(S._c62err||'нет ответа')+'</span><div class="vsub dim">Репо приватный: вставь read-only токен в ⚙ «Cloud: GitHub token», либо сделай репо публичным (сначала убери TG-токен из scan.mjs в secrets). Blob-ссылки не работают — нужна raw.</div><button data-act="c62retry">⟳ повторить</button>';
+break;}}catch(e){}};
+document.addEventListener('click',e=>{
+const t=e.target.closest('[data-act="c62retry"]');if(!t)return;
+try{runScan();}catch(err){}});
+document.addEventListener('change',e=>{
+const k=e.target.dataset&&e.target.dataset.k35;if(!k)return;
+if(k==='cloudTok'||k==='cloudUrl'){D.cloudTok=String(D.cloudTok||'').trim();D.cloudUrl=norm(D.cloudUrl);
+LS.set('sc5_cloudTok',D.cloudTok);LS.set('sc5_cloudUrl',D.cloudUrl);LS.set('sc5_cfg',D);}});
+toast('v62','Книга: blob-ссылка нормализована в raw; приватный репо читается через read-only токен (⚙ Cloud: GitHub token), иначе зеркала raw/master/jsDelivr. Статус и источник — в блоке «Единая книга».','ok');
+})();
+</script>
+<script>
+/* ===== v63: ссылка и токен вставляются (текстовые поля) + refs/heads + мгновенная синхронизация =====
+   Было: v35 рисовал cloudUrl/cloudTok как <input type=number> → вставить URL/токен невозможно;
+   ссылка вида /refs/heads/main/ не нормализовалась → 404.
+   Стало: текстовые поля в ⚙ и прямо в блоке «Единая книга»; кнопка «Сохранить и синхронизировать»;
+   свой sync с токеном и реконсиляцией книги, не зависящий от v61.
+   ================================================================================== */
+(function V63(){
+'use strict';
+const D=S.cfg;
+const DEF='https://raw.githubusercontent.com/Miclassic/SpotScr/main/cloud/state.json';
+function normRaw(u){u=String(u||'').trim();
+u=u.replace(/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw|tree)\/([^/]+)\/(.+)/,'https://raw.githubusercontent.com/$1/$2/$3/$4');
+u=u.replace(/\/refs\/heads\//,'/').replace(/\/refs\/tags\//,'/');
+return u.replace(/\?.*$/,'');}
+D.cloudUrl=normRaw(D.cloudUrl||LS.get('sc5_cloudUrl',''))||DEF;
+D.cloudTok=String(D.cloudTok||LS.get('sc5_cloudTok','')||'').trim();
+LS.set('sc5_cloudUrl',D.cloudUrl);LS.set('sc5_cloudTok',D.cloudTok);LS.set('sc5_cfg',D);
+/* --- текстовые поля в настройках --- */
+function convert(){
+['cloudUrl','cloudTok'].forEach(k=>{
+const el=document.querySelector('[data-k35="'+k+'"]');if(!el)return;
+el.type='text';el.inputMode=k==='cloudUrl'?'url':'text';el.autocomplete='off';el.spellcheck=false;
+el.value=D[k]||'';el.dataset.k63=k;el.removeAttribute('data-k35');
+el.style.font='600 10px var(--mono)';});}
+const _os=openSettings;
+openSettings=function(){_os();convert();};
+document.addEventListener('input',e=>{
+if(e.target.id==='s35q'){setTimeout(convert,0);return;}
+const k=e.target.dataset&&e.target.dataset.k63;if(!k)return;
+D[k]=k==='cloudUrl'?normRaw(e.target.value):e.target.value.trim();
+LS.set(k==='cloudUrl'?'sc5_cloudUrl':'sc5_cloudTok',D[k]);LS.set('sc5_cfg',D);});
+/* --- поле вставки прямо в «Единой книге» --- */
+function injectBox(){
+if(S.tab!=='sess')return;
+const boxes=document.querySelectorAll('#view .box');
+for(const b of boxes){const h=b.querySelector('h4');
+if(!h||!/Единая книга/.test(h.textContent||''))continue;
+if(b.querySelector('#c63url'))return;
+const d=document.createElement('div');d.className='vrow';d.style.marginTop='6px';
+d.innerHTML='<input id="c63url" type="text" inputmode="url" autocomplete="off" spellcheck="false" style="flex:1;min-width:180px;background:var(--bg1);border:1px solid var(--ln);color:var(--ink);border-radius:8px;padding:6px 8px;font:600 10px var(--mono)" value="'+esc(D.cloudUrl)+'">'
++'<input id="c63tok" type="text" autocomplete="off" spellcheck="false" placeholder="GitHub token (если репо приватный)" style="flex:1;min-width:140px;background:var(--bg1);border:1px solid var(--ln);color:var(--ink);border-radius:8px;padding:6px 8px;font:600 10px var(--mono)" value="'+esc(D.cloudTok)+'">'
++'<button data-act="c63save">💾 Сохранить и синхронизировать</button>';
+b.appendChild(d);return;}}
+document.addEventListener('click',e=>{
+const t=e.target.closest('[data-act="c63save"]');if(!t)return;
+const u=$('#c63url'),k=$('#c63tok');
+if(u)D.cloudUrl=normRaw(u.value)||DEF;
+if(k)D.cloudTok=k.value.trim();
+LS.set('sc5_cloudUrl',D.cloudUrl);LS.set('sc5_cloudTok',D.cloudTok);LS.set('sc5_cfg',D);
+sync63(true).then(()=>render());});
+/* --- свой sync с токеном + реконсиляция книги --- */
+let busy=false,last=0;
+async function sync63(force){
+if(busy)return;if(!force&&Date.now()-last<45000)return;
+last=Date.now();busy=true;
+try{
+const r=await fetch(D.cloudUrl+'?t='+Date.now());
+if(!r.ok)throw new Error('HTTP '+r.status);
+const st=await r.json();
+const pos=Array.isArray(st.pos)?st.pos:[];
+S._c62ok=true;S._c62err='';S._c62t=Date.now();
+const want=new Map(pos.map(p=>[p.sym+'|'+p.tEntry,p]));
+S.sess=S.sess.filter(s=>!(s.src==='brk'&&!s._cloudManual&&!want.has(s.sym+'|'+s.opened)));
+for(const p of pos){
+let s=S.sess.find(x=>x.src==='brk'&&x.sym===p.sym&&x.opened===p.tEntry);
+if(!s){s={id:'c'+p.tEntry+Math.random(),sym:p.sym,base:p.sym.replace(/USDT$/,''),src:'brk',mode:'live',tf:'60',
+opened:p.tEntry,lastT:p.lastT,entry:p.entry,entryType:'по рынку',stop0:p.stop0,stop:p.stop,risk:p.risk,A:p.A,
+tps:[p.entry+1000*p.risk,p.entry+1000*p.risk],parts:[0,0,1],trailAtr:(S.v46&&S.v46.trail)||5.25,
+cost:0,riskAmt:0,costR:((D.feePct*2)/100)*p.entry/p.risk,status:'live',filledAt:p.tEntry,pos:1,realR:0,
+be:false,tr:false,t1:false,t2:false,peak:p.peak,bars:p.bars,waitBars:0,mfe:0,mae:0,
+lastPrice:p.lastPx||p.entry,events:[],rFinal:null,pctFinal:null,exitKind:null,closedAt:0,_cloud:1};
+S.sess.unshift(s);}
+s.stop=p.stop;s.peak=p.peak;s.bars=p.bars;s.lastT=p.lastT;s._cloud=1;
+if(p.lastPx)s.lastPrice=p.lastPx;
+const cur=S.data&&S.data.results.find(x=>x.symbol===p.sym);
+if(cur&&cur.candles&&cur.candles.length)s.lastPrice=cur.candles[cur.candles.length-1].c;}
+LS.set('sc5_sess',S.sess);
+}catch(e){S._c62ok=false;S._c62err=String(e&&e.message||e);}
+finally{busy=false;}}
+setInterval(()=>{sync63().then(()=>{if(S.tab==='sess')render();});},60000);
+const _r=render;
+render=function(){_r();try{injectBox();}catch(e){}};
+sync63(true).then(()=>render());
+toast('v63','Ссылка и токен теперь вставляются (текстовые поля в ⚙ и в блоке «Единая книга»). refs/heads нормализуется. Вставь и нажми «Сохранить и синхронизировать».','ok');
+})();
+</script>
 </body>
 </html>
