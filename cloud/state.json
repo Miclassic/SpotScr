@@ -135,10 +135,10 @@
   "WIFUSDT": 1796338866993
  },
  "tgOffset": 0,
- "lastBeat": 1796341858435,
+ "lastBeat": 1796345753436,
  "started": true,
  "src": "binance",
- "last": "2026-12-04T00:50:55.852Z",
+ "last": "2026-12-04T00:55:53.741Z",
  "crashTold": 1,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
