@@ -136,10 +136,10 @@
   "INJUSDT": 1796349663845
  },
  "tgOffset": 0,
- "lastBeat": 1796360755860,
+ "lastBeat": 1796364654621,
  "started": true,
  "src": "binance",
- "last": "2026-12-04T06:05:47.695Z",
+ "last": "2026-12-04T06:10:55.049Z",
  "crashTold": 1,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
