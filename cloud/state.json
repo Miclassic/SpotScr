@@ -11,7 +11,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3631.57
+   "lastPx": 3633.98
   },
   {
    "sym": "PAXGUSDT",
@@ -24,7 +24,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3633.37
+   "lastPx": 3634.12
   },
   {
    "sym": "ZECUSDT",
@@ -37,7 +37,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 894.59
+   "lastPx": 908.37
   },
   {
    "sym": "MUBUSDT",
@@ -50,7 +50,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 715.9
+   "lastPx": 727.77
   },
   {
    "sym": "SNDKBUSDT",
@@ -63,7 +63,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 94.47
+   "lastPx": 96.33
   },
   {
    "sym": "SNXXBUSDT",
@@ -76,7 +76,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 2.29
+   "lastPx": 2.37
   }
  ],
  "journal": [
@@ -132,14 +132,15 @@
   "ETHFIUSDT": 1796325641811,
   "BOMEUSDT": 1796335269741,
   "NEIROUSDT": 1796335269741,
-  "WIFUSDT": 1796338866993,
-  "INJUSDT": 1796349663845
+  "WIFUSDT": 1796367666389,
+  "INJUSDT": 1796349663845,
+  "DOGSUSDT": 1796367666389
  },
  "tgOffset": 0,
  "lastBeat": 1796364654621,
  "started": true,
  "src": "binance",
- "last": "2026-12-04T06:55:43.438Z",
+ "last": "2026-12-04T07:01:20.149Z",
  "crashTold": 1,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
