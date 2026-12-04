@@ -11,7 +11,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3712.07
+   "lastPx": 3717.38
   },
   {
    "sym": "PAXGUSDT",
@@ -24,7 +24,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3708.11
+   "lastPx": 3713.38
   },
   {
    "sym": "ZECUSDT",
@@ -37,7 +37,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 907.38
+   "lastPx": 894.62
   },
   {
    "sym": "MUBUSDT",
@@ -50,7 +50,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 716.71
+   "lastPx": 714.08
   },
   {
    "sym": "SNDKBUSDT",
@@ -63,7 +63,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 101.64
+   "lastPx": 100.31
   },
   {
    "sym": "SNXXBUSDT",
@@ -76,7 +76,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 2.65
+   "lastPx": 2.59
   }
  ],
  "journal": [
@@ -140,7 +140,7 @@
  "lastBeat": 1796398854596,
  "started": true,
  "src": "binance",
- "last": "2026-12-04T15:55:48.056Z",
+ "last": "2026-12-04T16:01:18.985Z",
  "crashTold": 1,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
