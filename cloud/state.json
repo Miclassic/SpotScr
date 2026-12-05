@@ -140,10 +140,10 @@
   "ACTUSDT": 1796490069116
  },
  "tgOffset": 220602615,
- "lastBeat": 1796500261497,
+ "lastBeat": 1796504147431,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T20:50:56.709Z",
+ "last": "2026-12-05T20:55:47.987Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -167,7 +167,7 @@
    "INITUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T20:50:56.709Z"
+  "updated": "2026-12-05T20:55:47.987Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
