@@ -143,7 +143,7 @@
  "lastBeat": 1796504147431,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T21:15:55.399Z",
+ "last": "2026-12-05T21:20:56.238Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -169,7 +169,7 @@
    "TRUMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T21:15:55.399Z"
+  "updated": "2026-12-05T21:20:56.239Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
