@@ -138,10 +138,10 @@
   "MORPHOUSDT": 1796414468026
  },
  "tgOffset": 220602615,
- "lastBeat": 1796462457129,
+ "lastBeat": 1796466350114,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T10:20:56.777Z",
+ "last": "2026-12-05T10:25:50.558Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -165,7 +165,7 @@
    "INITUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T10:20:56.777Z"
+  "updated": "2026-12-05T10:25:50.558Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
