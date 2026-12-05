@@ -845,3 +845,96 @@ pollCallbacks = async function () {
     }
   } catch (e) {}
 })();
+/* ===== v77: /test и /status отвечают всегда + падения не убивают прогон =====
+1) Единый getUpdates(message+callback_query): offset продвигается ТОЛЬКО после
+   обработки апдейта; message-апдейты больше не съедаются фильтром callback_query.
+2) /test /status /why /help отвечают полной диагностикой (гейт/карантин/halt/BTC).
+3) scanSignals/managePositions/universe обёрнуты: ошибка этапа не убивает прогон,
+   часовой отчёт и ответы на команды живут даже при сбое рынка/сети.
+4) FATAL и unhandledRejection уходят в TG, а не только в лог Actions.
+5) Дубль «v76 активен» погашен: метка пишется в state сразу, до отправки.
+========================================================================= */
+(function V77(){
+'use strict';
+if (state._v77) return; state._v77 = 1;
+const saveNow = () => { try { fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1)); } catch (e) {} };
+const escH = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const tgSafe = async t => { try { await tg(t); } catch (e) {} };
+state.v76note = Date.now(); saveNow();
+process.on('uncaughtException', e => { tgSafe('💥 <b>FATAL cloud</b>\n' + escH(e && e.message || e)); });
+process.on('unhandledRejection', e => { tgSafe('💥 <b>Unhandled cloud</b>\n' + escH(e && e.message || e)); });
+function guards(){
+const c = (typeof V76_CFG !== 'undefined' && V76_CFG) || null;
+return {
+quar: (typeof QUAR !== 'undefined') ? QUAR : (c ? c.quar : new Set()),
+gate: (typeof GATE !== 'undefined') ? GATE : (c ? c.gate : true),
+halt: (typeof HALT !== 'undefined') ? HALT : (c ? c.halt : false),
+from: c ? c.from : 'нет'
+};}
+async function btcAbove(){
+try { const cs = await klineClosed('BTCUSDT', 300), cl = cs.map(x => x.c), e2 = emaArr(cl, 200);
+return cl[cl.length-1] >= e2[e2.length-1]; } catch (e) { return null; } }
+async function handleMsg(m){
+const txt = String(m.text || '').trim().toLowerCase();
+if (!/^\/(test|status|start|why|help)/.test(txt)) return;
+const g = guards(), above = await btcAbove();
+const open = state.offers.filter(o => o.status === 'open');
+let t = '🧪 <b>cloud диагностика</b>  ' + new Date().toISOString().slice(11,16) + ' UTC\n';
+t += 'TG: OK · код v77 · конфиг: ' + g.from + '\n';
+t += 'карантин ' + g.quar.size + ' · гейт ' + (g.gate ? 'вкл' : 'выкл') + ' · halt ' + (g.halt ? 'ДА' : 'нет') + '\n';
+t += 'BTC&gt;EMA200: ' + (above === true ? 'да' : above === false ? 'нет' : 'н/д') + '\n';
+t += 'позиций ' + state.pos.length + ' · офферов ' + open.length + ' · журнал ' + state.journal.length + '\n';
+t += 'последний прогон: ' + (state.last || '—') + ' · свечи: ' + (usedSrc || '—') + '\n';
+t += '\n<b>Почему нет ордеров:</b> ' + (g.halt ? 'halt — сохранение капитала'
+: (g.gate && above !== true ? 'BTC ниже EMA200: гейт закрыл входы'
+: 'ни одна часовая свеча не закрылась выше Дончиана-20 в своём тренде')) + '\n';
+t += '\nОрдер = закрытие выше max(high,20) + свой тренд + без карантина/halt/гейта. «ГОТОВ» — наблюдение, не заявка.';
+await tgSafe(t); }
+async function handleCq(cq){
+await tgApi('answerCallbackQuery', { callback_query_id: cq.id });
+const data = String(cq.data || ''), mid = cq.message && cq.message.message_id, id = data.split(':')[1];
+const g = guards();
+if (data.startsWith('bok:')) {
+const o = state.offers.find(x => x.id === id && x.status === 'open');
+if (!o) { if (mid) await tgEdit(mid, '⌛ Оффер уже неактуален.'); return; }
+if (g.halt || g.quar.has(o.sym) || (g.gate && (await btcAbove()) === false)) {
+o.status = 'skip';
+if (mid) await tgEdit(mid, '✖ <b>Вход запрещён · ' + o.base + '</b>\n' + (g.halt ? 'halt' : g.quar.has(o.sym) ? 'карантин' : 'BTC ниже EMA200'));
+return; }
+const px2 = await priceOf(o.sym) || o.entry;
+let cs = null; try { cs = await klineClosed(o.sym, 240); } catch (e) {}
+const A = cs ? atr(cs, cs.length-1) : o.A, stop = px2 - CFG.stopAtr * A, risk = px2 - stop;
+o.status = 'taken';
+state.pos.push({ sym:o.sym, base:o.base, kind:o.kind, src:'walt', status:'live', usd:CFG.sizeUsd,
+qty:CFG.sizeUsd/px2, entry:px2, stop:stop, stop0:stop, risk:risk, A:A, peak:px2, bars:0,
+lastT: cs ? cs[cs.length-1].t : 0, tEntry:Date.now(), lastPx:px2 });
+if (mid) await tgEdit(mid, '✅ <b>Принято · ' + o.base + '</b>\nКуплено ≈ ' + fP(px2) + '\nСтоп ' + fP(stop) + '\nТрейл ' + CFG.trailAtr + '×ATR после +1R\nВремя ≤ ' + CFG.hold + ' св');
+} else if (data.startsWith('bno:')) {
+const o = state.offers.find(x => x.id === id && x.status === 'open');
+if (o) o.status = 'skip';
+if (mid) await tgEdit(mid, '✖ <b>Пропущено · ' + (o ? o.base : '') + '</b>');
+} else if (data.startsWith('sold:')) {
+const p = state.pos.find(x => x.id === id && x.status === 'sell');
+if (!p) { if (mid) await tgEdit(mid, '✅ Уже записано.'); return; }
+const px2 = await priceOf(p.sym) || p.sellAt, res = closePos(p, px2, p.sellKind, 'подтверждено кнопкой');
+if (mid) await tgEdit(mid, '✅ <b>Записано · ' + p.base + '</b>\nПродано ≈ ' + fP(px2) + '\nR ' + (res.r>=0?'+':'') + res.r.toFixed(2) + '\nP&L ' + (res.pnl>=0?'+':'') + res.pnl.toFixed(2) + ' $');
+} }
+pollCallbacks = async function(){
+let j = null;
+try { j = await tgApi('getUpdates', { offset: state.tgOffset, limit: 100, timeout: 0,
+allowed_updates: ['message','callback_query'] }); } catch (e) { return; }
+if (!j || !j.ok || !Array.isArray(j.result)) return;
+for (const u of j.result) {
+try { if (u.callback_query) await handleCq(u.callback_query);
+else if (u.message && u.message.text) await handleMsg(u.message); } catch (e) {}
+state.tgOffset = u.update_id + 1; saveNow(); } };
+const _ss = scanSignals;
+scanSignals = async function(u){ try { return await _ss(u); }
+catch (e) { await tgSafe('⚠ scanSignals: ' + escH(e.message)); return { events:[], watch:[], checked:0, gated:0, quar:0 }; } };
+const _mp = managePositions;
+managePositions = async function(){ try { return await _mp(); }
+catch (e) { await tgSafe('⚠ managePositions: ' + escH(e.message)); return []; } };
+const _uni = universe;
+universe = async function(){ try { return await _uni(); } catch (e) { return []; } };
+saveNow();
+})();
