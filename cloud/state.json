@@ -137,11 +137,11 @@
   "DOGSUSDT": 1796367666389,
   "MORPHOUSDT": 1796414468026
  },
- "tgOffset": 0,
- "lastBeat": 1796458552375,
+ "tgOffset": 220602615,
+ "lastBeat": 1796462457129,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T09:15:36.510Z",
+ "last": "2026-12-05T09:20:57.568Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -165,7 +165,7 @@
    "INITUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T09:15:36.510Z"
+  "updated": "2026-12-05T09:20:57.568Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
