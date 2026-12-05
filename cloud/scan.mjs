@@ -758,3 +758,90 @@ async function main() {
 }
 main().catch(e => { console.error('FATAL', e); process.exitCode = 1; })
   .finally(() => { try { fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 1)); } catch (e) {} });
+/* ===== v76: ДИАГНОСТИКА УВЕДОМЛЕНИЙ + карантин/гейт/halt поверх любого scan.mjs =====
+Вставить в КОНЕЦ cloud/scan.mjs. Сам читает cloud/config.json (или дефолтный карантин),
+режет карантинные монеты, закрывает ордера при halt / BTC<EMA200, добавляет в часовой
+отчёт строку «почему нет ордеров», раз в сутки шлёт «v76 активен» и понимает /test.
+================================================================================== */
+const V76_QUAR_DEF = ['XDCUSDT','KIIUSDT','TSLAXUSDT','ALGOUSDT','VANAUSDT','PARTIUSDT','MERLUSDT','ELSAUSDT','SOSOUSDT','MMTUSDT','TRUMPUSDT','SKYUSDT','MEGAUSDT','HNTUSDT','INITUSDT','STABLEUSDT'];
+let V76_CFG = null, V76_ABOVE = null, V76_LAST = null;
+const V76_P = (async () => {
+  let c = null;
+  const repo = process.env.GH_REPO || 'Miclassic/SpotScr', br = process.env.GH_BRANCH || 'main';
+  const urls = ['https://raw.githubusercontent.com/' + repo + '/' + br + '/cloud/config.json',
+    'https://cdn.jsdelivr.net/gh/' + repo + '@' + br + '/cloud/config.json'];
+  if (process.env.GH_TOKEN) urls.unshift('https://api.github.com/repos/' + repo + '/contents/cloud/config.json?ref=' + br);
+  for (const u of urls) {
+    try {
+      const h = u.includes('api.github') ? { Authorization: 'Bearer ' + process.env.GH_TOKEN, Accept: 'application/vnd.github.raw+json' } : {};
+      const r = await fetch(u, { headers: h, signal: AbortSignal.timeout(8000) });
+      if (r.ok) { c = await r.json(); break; }
+    } catch (e) {}
+  }
+  const ql = (c && Array.isArray(c.quarantine) && c.quarantine.length) ? c.quarantine : V76_QUAR_DEF;
+  V76_CFG = { quar: new Set(ql.map(s => String(s).toUpperCase())), gate: c ? c.gate !== false : true, halt: c ? !!c.halt : false, from: c ? 'config.json' : 'дефолт v76' };
+  return V76_CFG;
+})();
+async function v76gate() {
+  if (V76_ABOVE !== null) return V76_ABOVE;
+  try {
+    const cs = await klineClosed('BTCUSDT', 300), cl = cs.map(x => x.c), e2 = emaArr(cl, 200);
+    V76_ABOVE = cl[cl.length - 1] >= e2[e2.length - 1];
+  } catch (e) { V76_ABOVE = null; }
+  return V76_ABOVE;
+}
+const _uni76 = universe;
+universe = async function () { const u = await _uni76(); const c = await V76_P; return u.filter(x => !c.quar.has(x.sym)); };
+const _ss76 = scanSignals;
+scanSignals = async function (u) { const r = await _ss76(u); V76_LAST = r; return r; };
+const _photo76 = tgPhoto;
+tgPhoto = async function (png, text, kb) {
+  const c = await V76_P;
+  const isOffer = kb && kb.some(row => row.some(b => String(b.callback_data || '').startsWith('bok:')));
+  if (isOffer) {
+    if (c.halt) return null;
+    if (c.gate) { const a = await v76gate(); if (a !== true) return null; }
+  }
+  return _photo76(png, text, kb);
+};
+const _tg76 = tg;
+tg = async function (text, kb) {
+  if (/ЧАСОВОЙ ОТЧЁТ/.test(text)) {
+    const c = await V76_P, a = await v76gate(), r = V76_LAST || {};
+    text += '\n\n🛡 v76: конфиг ' + c.from + ' · карантин ' + c.quar.size + ' · гейт ' + (c.gate ? (a === true ? 'BTC>EMA200 ✔' : 'BTC<EMA200 ✖ (ордера закрыты)') : 'выкл') + ' · halt ' + (c.halt ? 'ДА' : 'нет');
+    text += '\n📭 Ордеров нет: ' + (c.halt ? 'halt — сохранение капитала' : (c.gate && a !== true ? 'BTC ниже EMA200 (гейт)' : (r.watch && r.watch.length ? 'ни одна свеча не закрылась выше входа; ближайшие: ' + r.watch.slice(0, 3).map(w => w.base + ' ' + w.dA.toFixed(1) + ' ATR').join(', ') : 'кандидатов нет')));
+  }
+  return _tg76(text, kb);
+};
+const _pc76 = pollCallbacks;
+pollCallbacks = async function () {
+  await _pc76();
+  try {
+    const j = await tgApi('getUpdates', { offset: state.tgOffset, limit: 50, timeout: 0, allowed_updates: ['message'] });
+    if (j.ok && Array.isArray(j.result)) {
+      for (const u of j.result) {
+        state.tgOffset = u.update_id + 1;
+        const m = u.message, txt = String((m && m.text) || '').trim().toLowerCase();
+        if (!m) continue;
+        if (txt === '/test' || txt === '/status' || txt === '/start') {
+          const c = await V76_P, a = await v76gate();
+          let t = '🧪 <b>v76 диагностика</b>\nTG: OK\nконфиг: ' + c.from + ' · карантин ' + c.quar.size + ' · гейт ' + (c.gate ? 'вкл' : 'выкл') + ' · halt ' + (c.halt ? 'ДА' : 'нет');
+          t += '\nBTC>EMA200: ' + (a === true ? 'да' : a === false ? 'нет' : 'н/д');
+          t += '\nпозиций: ' + state.pos.length + ' · офферов: ' + state.offers.filter(o => o.status === 'open').length + ' · журнал: ' + state.journal.length;
+          t += '\nисточник свечей: ' + (usedSrc || '—');
+          t += '\n\nОрдер приходит только когда часовая свеча ЗАКРЫЛАСЬ выше Дончиана-20 в своём тренде и без карантина/halt/гейта. «ГОТОВ» — наблюдение, не заявка.';
+          await tg(t);
+        }
+      }
+    }
+  } catch (e) {}
+};
+(async () => {
+  try {
+    const c = await V76_P;
+    if (!state.v76note || Date.now() - state.v76note > 24 * 3600e3) {
+      state.v76note = Date.now();
+      await tg('☁️ <b>cloud v76 активен</b>\nконфиг: ' + c.from + ' · карантин ' + c.quar.size + ' монет · гейт ' + (c.gate ? 'вкл' : 'выкл') + ' · halt ' + (c.halt ? 'ДА' : 'нет') + '\nПришли /test чтобы проверить уведомления и увидеть, почему нет ордеров.');
+    }
+  } catch (e) {}
+})();
