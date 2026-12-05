@@ -142,7 +142,7 @@
  "lastBeat": 1796470274030,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T12:01:20.617Z",
+ "last": "2026-12-05T12:05:48.965Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -166,7 +166,7 @@
    "INITUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T12:01:20.617Z"
+  "updated": "2026-12-05T12:05:48.965Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
