@@ -139,10 +139,10 @@
   "MEMEUSDT": 1796468474889
  },
  "tgOffset": 220602615,
- "lastBeat": 1796474150039,
+ "lastBeat": 1796478054362,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T13:35:47.560Z",
+ "last": "2026-12-05T13:40:54.916Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -166,7 +166,7 @@
    "INITUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T13:35:47.560Z"
+  "updated": "2026-12-05T13:40:54.916Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
