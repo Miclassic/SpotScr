@@ -139,11 +139,11 @@
   "MEMEUSDT": 1796468474889,
   "ACTUSDT": 1796511671462
  },
- "tgOffset": 220602617,
+ "tgOffset": 220602618,
  "lastBeat": 1796511684894,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T23:25:49.330Z",
+ "last": "2026-12-05T23:31:07.663Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -171,7 +171,7 @@
    "WLFIUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T23:25:49.330Z"
+  "updated": "2026-12-05T23:31:07.663Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
