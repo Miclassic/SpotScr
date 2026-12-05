@@ -11,7 +11,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3747.42
+   "lastPx": 3749.89
   },
   {
    "sym": "PAXGUSDT",
@@ -24,7 +24,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3746.02
+   "lastPx": 3754.38
   },
   {
    "sym": "ZECUSDT",
@@ -37,7 +37,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 914.46
+   "lastPx": 913.9
   },
   {
    "sym": "MUBUSDT",
@@ -50,7 +50,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 718.64
+   "lastPx": 713.03
   },
   {
    "sym": "SNDKBUSDT",
@@ -63,7 +63,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 99.68
+   "lastPx": 98.34
   },
   {
    "sym": "SNXXBUSDT",
@@ -76,7 +76,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 2.56
+   "lastPx": 2.48
   }
  ],
  "journal": [
@@ -111,7 +111,7 @@
  },
  "watchAlert": {
   "RWUSDUSDT": 1796306392969,
-  "ALGOUSDT": 1796389269934,
+  "ALGOUSDT": 1796428865729,
   "XAUTUSDT": 1796306395082,
   "PAXGUSDT": 1796306395233,
   "MUBUSDT": 1796306476944,
@@ -141,7 +141,7 @@
  "lastBeat": 1796425280916,
  "started": true,
  "src": "binance",
- "last": "2026-12-04T23:55:46.483Z",
+ "last": "2026-12-05T00:01:17.697Z",
  "crashTold": 1,
  "terminalActive": 0,
  "lastDigest": 1796260285820,
