@@ -1,14 +1,20 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 1,
+ "stopAtr": 2.5,
  "trailAtr": 6,
- "hold": 96,
- "coolH": 4,
+ "hold": 200,
+ "coolH": 12,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
- "quarantine": [],
+ "quarantine": [
+  "ELSAUSDT",
+  "WLFIUSDT",
+  "ICNTUSDT",
+  "APEXUSDT",
+  "TSLAXUSDT"
+ ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T12:48:46.939Z"
+ "updated": "2026-12-06T12:49:33.329Z"
 }
