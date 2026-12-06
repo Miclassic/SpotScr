@@ -6,13 +6,13 @@
  "hold": 200,
  "coolH": 4,
  "feePct": 0.1,
- "gate": true,
+ "gate": false,
  "halt": false,
  "quarantine": [
   "ALGOUSDT",
   "RESOLVUSDT",
   "WLFIUSDT"
  ],
- "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T01:00:54.341Z"
+ "family": "пробой (автономия)",
+ "updated": "2026-12-06T01:01:23.982Z"
 }
