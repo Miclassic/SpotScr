@@ -165,7 +165,7 @@
  "lastBeat": 1796594479299,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T22:40:56.544Z",
+ "last": "2026-12-06T22:42:41.313Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -176,12 +176,19 @@
   "feePct": 0.1,
   "gate": true,
   "halt": false,
+  "vetoAccel": false,
+  "vetoAccelCfg": {
+   "volRatioMin": 1.4,
+   "upShareMin": 0.55,
+   "accelGt": 0,
+   "momGt": 0
+  },
   "quarantine": [
    "COMPUSDT",
    "WLFIUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T22:40:56.544Z"
+  "updated": "2026-12-06T22:42:41.313Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
