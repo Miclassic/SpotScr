@@ -4,17 +4,18 @@
  "stopAtr": 1,
  "trailAtr": 6,
  "hold": 96,
- "coolH": 6,
+ "coolH": 4,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
  "quarantine": [
-  "ICNTUSDT",
   "ELSAUSDT",
   "WLFIUSDT",
   "TRUMPUSDT",
+  "ICNTUSDT",
+  "RESOLVUSDT",
   "APEXUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T12:32:15.942Z"
+ "updated": "2026-12-06T12:37:53.016Z"
 }
