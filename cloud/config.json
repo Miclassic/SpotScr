@@ -1,14 +1,16 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 2,
+ "stopAtr": 2.5,
  "trailAtr": 6,
- "hold": 200,
+ "hold": 48,
  "coolH": 12,
  "feePct": 0.1,
  "gate": false,
  "halt": false,
- "quarantine": [],
+ "quarantine": [
+  "ICNTUSDT"
+ ],
  "family": "пробой (автономия)",
- "updated": "2026-12-06T10:32:51.855Z"
+ "updated": "2026-12-06T10:36:10.903Z"
 }
