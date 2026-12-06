@@ -11,7 +11,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3750.6
+   "lastPx": 3750.76
   },
   {
    "sym": "PAXGUSDT",
@@ -24,7 +24,7 @@
    "bars": 6,
    "lastT": 1796320800000,
    "tEntry": 1796299200000,
-   "lastPx": 3753.16
+   "lastPx": 3753.93
   },
   {
    "sym": "ZECUSDT",
@@ -37,7 +37,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 835.95
+   "lastPx": 827.16
   },
   {
    "sym": "MUBUSDT",
@@ -50,7 +50,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 726.58
+   "lastPx": 724.99
   },
   {
    "sym": "SNDKBUSDT",
@@ -63,7 +63,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 103.9
+   "lastPx": 103.53
   },
   {
    "sym": "SNXXBUSDT",
@@ -76,7 +76,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 2.78
+   "lastPx": 2.76
   }
  ],
  "journal": [
@@ -143,7 +143,7 @@
  "lastBeat": 1796511684894,
  "started": true,
  "src": "binance",
- "last": "2026-12-05T23:55:46.424Z",
+ "last": "2026-12-06T00:01:20.813Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -170,7 +170,7 @@
    "MEMEUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-05T23:55:46.424Z"
+  "updated": "2026-12-06T00:01:20.813Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
