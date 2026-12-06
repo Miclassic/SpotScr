@@ -140,10 +140,10 @@
   "ACTUSDT": 1796511671462
  },
  "tgOffset": 220602618,
- "lastBeat": 1796515549264,
+ "lastBeat": 1796519456218,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T01:05:47.603Z",
+ "last": "2026-12-06T01:10:56.771Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -152,7 +152,7 @@
   "hold": 200,
   "coolH": 4,
   "feePct": 0.1,
-  "gate": true,
+  "gate": false,
   "halt": false,
   "quarantine": [
    "ALGOUSDT",
@@ -160,7 +160,7 @@
    "WLFIUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T01:05:47.603Z"
+  "updated": "2026-12-06T01:10:56.771Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
