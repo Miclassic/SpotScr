@@ -8,11 +8,7 @@
  "feePct": 0.1,
  "gate": true,
  "halt": false,
- "quarantine": [
-  "ELSAUSDT",
-  "COMPUSDT",
-  "RESOLVUSDT"
- ],
+ "quarantine": [],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T13:24:08.246Z"
+ "updated": "2026-12-06T17:21:44.626Z"
 }
