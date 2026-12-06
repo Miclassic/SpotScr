@@ -1,7 +1,7 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 2,
+ "stopAtr": 2.5,
  "trailAtr": 6,
  "hold": 200,
  "coolH": 24,
@@ -18,12 +18,10 @@
   "MEGAUSDT",
   "INITUSDT",
   "ICNTUSDT",
-  "RESOLVUSDT",
   "WLFIUSDT",
   "MEMEUSDT",
-  "ALGOUSDT",
-  "TRUMPUSDT"
+  "ALGOUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T00:33:39.553Z"
+ "updated": "2026-12-06T00:37:57.848Z"
 }
