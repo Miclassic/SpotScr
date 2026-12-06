@@ -2,20 +2,18 @@
  "sizeUsd": 60,
  "maxPos": 6,
  "stopAtr": 2,
- "trailAtr": 99,
- "hold": 144,
+ "trailAtr": 6,
+ "hold": 200,
  "coolH": 12,
  "feePct": 0.1,
  "gate": false,
  "halt": false,
  "quarantine": [
+  "ICNTUSDT",
   "ALGOUSDT",
-  "RESOLVUSDT",
-  "WLFIUSDT",
   "ELSAUSDT",
-  "TRUMPUSDT",
-  "MERLUSDT"
+  "WLFIUSDT"
  ],
  "family": "пробой (автономия)",
- "updated": "2026-12-06T09:52:06.509Z"
+ "updated": "2026-12-06T09:55:48.747Z"
 }
