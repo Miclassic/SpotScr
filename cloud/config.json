@@ -4,11 +4,13 @@
  "stopAtr": 2.5,
  "trailAtr": 1.5,
  "hold": 48,
- "coolH": 24,
+ "coolH": 6,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
- "quarantine": [],
+ "quarantine": [
+  "COMPUSDT"
+ ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T22:53:12.170Z"
+ "updated": "2026-12-06T23:32:11.088Z"
 }
