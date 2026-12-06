@@ -143,7 +143,7 @@
  "lastBeat": 1796519456218,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T01:50:54.447Z",
+ "last": "2026-12-06T01:55:46.937Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -160,7 +160,7 @@
    "WLFIUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T01:50:54.448Z"
+  "updated": "2026-12-06T01:55:46.937Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
