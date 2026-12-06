@@ -143,22 +143,25 @@
  "lastBeat": 1796556674367,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T12:05:48.282Z",
+ "last": "2026-12-06T12:10:57.110Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
-  "stopAtr": 2.5,
+  "stopAtr": 1,
   "trailAtr": 6,
-  "hold": 48,
-  "coolH": 12,
+  "hold": 96,
+  "coolH": 6,
   "feePct": 0.1,
   "gate": true,
   "halt": false,
   "quarantine": [
-   "ICNTUSDT"
+   "ICNTUSDT",
+   "ELSAUSDT",
+   "WLFIUSDT",
+   "TRUMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T12:05:48.282Z"
+  "updated": "2026-12-06T12:10:57.110Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
