@@ -167,7 +167,7 @@
  "lastBeat": 1796575556366,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T17:20:55.490Z",
+ "last": "2026-12-06T17:25:51.028Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -179,12 +179,25 @@
   "gate": true,
   "halt": false,
   "quarantine": [
+   "XDCUSDT",
+   "KIIUSDT",
+   "TSLAXUSDT",
+   "ALGOUSDT",
+   "VANAUSDT",
+   "PARTIUSDT",
+   "MERLUSDT",
    "ELSAUSDT",
-   "COMPUSDT",
-   "RESOLVUSDT"
+   "SOSOUSDT",
+   "MMTUSDT",
+   "TRUMPUSDT",
+   "SKYUSDT",
+   "MEGAUSDT",
+   "HNTUSDT",
+   "INITUSDT",
+   "STABLEUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T17:20:55.490Z"
+  "updated": "2026-12-06T17:25:51.029Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
