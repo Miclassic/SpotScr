@@ -1,16 +1,19 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 2.5,
+ "stopAtr": 1,
  "trailAtr": 6,
- "hold": 48,
- "coolH": 12,
+ "hold": 96,
+ "coolH": 6,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
  "quarantine": [
-  "ICNTUSDT"
+  "ICNTUSDT",
+  "ELSAUSDT",
+  "WLFIUSDT",
+  "TRUMPUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T10:38:12.956Z"
+ "updated": "2026-12-06T12:06:13.560Z"
 }
