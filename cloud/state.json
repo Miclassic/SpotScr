@@ -143,7 +143,7 @@
  "lastBeat": 1796560550842,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T12:40:54.438Z",
+ "last": "2026-12-06T12:45:56.370Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -163,7 +163,7 @@
    "PIEVERSEUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T12:40:54.438Z"
+  "updated": "2026-12-06T12:45:56.370Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
