@@ -2,15 +2,16 @@
  "sizeUsd": 60,
  "maxPos": 6,
  "stopAtr": 2.5,
- "trailAtr": 1.5,
- "hold": 96,
- "coolH": 6,
+ "trailAtr": 6,
+ "hold": 200,
+ "coolH": 24,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
  "quarantine": [
-  "COMPUSDT"
+  "COMPUSDT",
+  "WLFIUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T20:59:49.082Z"
+ "updated": "2026-12-06T21:38:04.046Z"
 }
