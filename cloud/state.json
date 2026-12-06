@@ -134,7 +134,7 @@
  "watchAlert": {
   "RWUSDUSDT": 1796306392969,
   "ALGOUSDT": 1796572868337,
-  "XAUTUSDT": 1796565666344,
+  "XAUTUSDT": 1796587538188,
   "PAXGUSDT": 1796306395233,
   "MUBUSDT": 1796306476944,
   "SNDKBUSDT": 1796306479019,
@@ -165,7 +165,7 @@
  "lastBeat": 1796586949623,
  "started": true,
  "src": "binance",
- "last": "2026-12-06T20:01:18.263Z",
+ "last": "2026-12-06T20:05:52.391Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -180,7 +180,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-06T20:01:18.263Z"
+  "updated": "2026-12-06T20:05:52.392Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
