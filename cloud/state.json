@@ -162,10 +162,10 @@
   "ACTUSDT": 1796572868337
  },
  "tgOffset": 220602619,
- "lastBeat": 1796609454015,
+ "lastBeat": 1796613057266,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T03:05:46.072Z",
+ "last": "2026-12-07T03:10:57.721Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -187,7 +187,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T03:05:46.072Z"
+  "updated": "2026-12-07T03:10:57.721Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
