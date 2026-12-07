@@ -11,7 +11,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 749.42
+   "lastPx": 725.02
   }
  ],
  "journal": [
@@ -159,13 +159,14 @@
   "MEMEUSDT": 1796468474889,
   "ACTUSDT": 1796572868337,
   "PEPEUSDT": 1796626869376,
-  "WOOUSDT": 1796662875320
+  "WOOUSDT": 1796662875320,
+  "ZKUSDT": 1796670072253
  },
  "tgOffset": 220602619,
- "lastBeat": 1796666151882,
+ "lastBeat": 1796670085269,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T18:55:47.989Z",
+ "last": "2026-12-07T19:01:25.755Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -187,7 +188,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T18:55:47.990Z"
+  "updated": "2026-12-07T19:01:25.755Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
