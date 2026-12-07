@@ -11,7 +11,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 803.28
+   "lastPx": 799.46
   },
   {
    "sym": "MUBUSDT",
@@ -24,7 +24,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 716.03
+   "lastPx": 713.47
   }
  ],
  "journal": [
@@ -165,7 +165,7 @@
  "lastBeat": 1796616659751,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T04:55:45.005Z",
+ "last": "2026-12-07T05:01:17.937Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -187,7 +187,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T04:55:45.005Z"
+  "updated": "2026-12-07T05:01:17.937Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
