@@ -11,7 +11,7 @@
    "bars": 4,
    "lastT": 1796320800000,
    "tEntry": 1796306400000,
-   "lastPx": 779.65
+   "lastPx": 766
   }
  ],
  "journal": [
@@ -164,7 +164,7 @@
  "lastBeat": 1796655057825,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T14:55:50.963Z",
+ "last": "2026-12-07T15:01:26.691Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -186,7 +186,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T14:55:50.963Z"
+  "updated": "2026-12-07T15:01:26.691Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
