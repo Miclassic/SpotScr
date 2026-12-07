@@ -165,7 +165,7 @@
  "lastBeat": 1796666151882,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T18:15:59.267Z",
+ "last": "2026-12-07T18:20:59.108Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -187,7 +187,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T18:15:59.267Z"
+  "updated": "2026-12-07T18:20:59.108Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
