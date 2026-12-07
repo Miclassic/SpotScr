@@ -163,10 +163,10 @@
   "ZKUSDT": 1796670072253
  },
  "tgOffset": 220602619,
- "lastBeat": 1796670085269,
+ "lastBeat": 1796673952160,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T20:01:24.149Z",
+ "last": "2026-12-07T20:05:52.655Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -188,7 +188,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T20:01:24.149Z"
+  "updated": "2026-12-07T20:05:52.655Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
