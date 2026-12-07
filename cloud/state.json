@@ -161,10 +161,10 @@
   "PEPEUSDT": 1796626869376
  },
  "tgOffset": 220602619,
- "lastBeat": 1796658661697,
+ "lastBeat": 1796662551574,
  "started": true,
  "src": "binance",
- "last": "2026-12-07T16:50:57.515Z",
+ "last": "2026-12-07T16:55:52.031Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -186,7 +186,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-07T16:50:57.516Z"
+  "updated": "2026-12-07T16:55:52.031Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
