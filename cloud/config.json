@@ -17,8 +17,11 @@
   "ASTERUSDT",
   "HOODXUSDT",
   "WLDUSDT",
-  "AAVEUSDT"
+  "AAVEUSDT",
+  "LITUSDT",
+  "STETHUSDT",
+  "BSBUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-08T06:07:07.153Z"
+ "updated": "2026-12-08T06:07:26.169Z"
 }
