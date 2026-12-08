@@ -165,16 +165,16 @@
   "MORPHOUSDT": 1796414468026,
   "MEMEUSDT": 1796468474889,
   "ACTUSDT": 1796716868618,
-  "PEPEUSDT": 1796626869376,
+  "PEPEUSDT": 1796734872546,
   "WOOUSDT": 1796688069330,
   "ZKUSDT": 1796691672755,
   "XLMUSDT": 1796731269030
  },
  "tgOffset": 220602619,
- "lastBeat": 1796730952317,
+ "lastBeat": 1796734885189,
  "started": true,
  "src": "binance",
- "last": "2026-12-08T12:55:48.803Z",
+ "last": "2026-12-08T13:01:25.687Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -203,7 +203,7 @@
    "ICNTUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-08T12:55:48.803Z"
+  "updated": "2026-12-08T13:01:25.688Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
