@@ -168,13 +168,13 @@
   "PEPEUSDT": 1796626869376,
   "WOOUSDT": 1796688069330,
   "ZKUSDT": 1796691672755,
-  "XLMUSDT": 1796680873094
+  "XLMUSDT": 1796731269030
  },
  "tgOffset": 220602619,
  "lastBeat": 1796730952317,
  "started": true,
  "src": "binance",
- "last": "2026-12-08T11:55:53.047Z",
+ "last": "2026-12-08T12:01:23.420Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -203,7 +203,7 @@
    "ICNTUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-08T11:55:53.047Z"
+  "updated": "2026-12-08T12:01:23.420Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
