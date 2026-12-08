@@ -1,14 +1,30 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 3,
- "trailAtr": 1.5,
- "hold": 96,
+ "stopAtr": 3.5,
+ "trailAtr": 99,
+ "hold": 200,
  "coolH": 12,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
- "quarantine": [],
+ "quarantine": [
+  "LINEAUSDT",
+  "XANUSDT",
+  "MONUSDT",
+  "APEXUSDT",
+  "APEUSDT",
+  "NEARUSDT",
+  "TAIKOUSDT",
+  "WLFIUSDT",
+  "CRVUSDT",
+  "PONSUSDT",
+  "GRASSUSDT",
+  "ZKUSDT",
+  "XPLUSDT",
+  "QNTUSDT",
+  "BSBUSDT"
+ ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-08T07:19:49.170Z"
+ "updated": "2026-12-08T07:22:42.633Z"
 }
