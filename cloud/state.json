@@ -171,10 +171,10 @@
   "XLMUSDT": 1796680873094
  },
  "tgOffset": 220602619,
- "lastBeat": 1796711749789,
+ "lastBeat": 1796715658350,
  "started": true,
  "src": "binance",
- "last": "2026-12-08T07:35:49.054Z",
+ "last": "2026-12-08T07:40:58.847Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -194,7 +194,6 @@
   },
   "quarantine": [
    "LINEAUSDT",
-   "XANUSDT",
    "MONUSDT",
    "APEXUSDT",
    "APEUSDT",
@@ -202,15 +201,17 @@
    "TAIKOUSDT",
    "WLFIUSDT",
    "CRVUSDT",
-   "PONSUSDT",
    "GRASSUSDT",
    "ZKUSDT",
    "XPLUSDT",
    "QNTUSDT",
-   "BSBUSDT"
+   "BSBUSDT",
+   "XANUSDT",
+   "PONSUSDT",
+   "SOMIUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-08T07:35:49.054Z"
+  "updated": "2026-12-08T07:40:58.847Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
