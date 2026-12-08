@@ -119,6 +119,16 @@
    "kind": "чистка",
    "bars": 4,
    "note": "v107"
+  },
+  {
+   "sym": "ZECUSDT",
+   "tE": 1796306400000,
+   "tX": 1796707168158,
+   "e": 855.49,
+   "x": 769.29,
+   "r": -2.2341,
+   "kind": "вручную",
+   "bars": 4
   }
  ],
  "offers": [],
@@ -194,7 +204,7 @@
  "_pushSig": "",
  "_cfgSig": "",
  "crashTold": 1,
- "terminalActive": 1796676960882,
+ "terminalActive": 1796707180060,
  "lastDigest": 1796260285820,
  "btcWarned": false,
  "v76note": 1796686260880,
