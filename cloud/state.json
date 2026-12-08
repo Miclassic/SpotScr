@@ -164,10 +164,10 @@
   "XLMUSDT": 1796680873094
  },
  "tgOffset": 220602619,
- "lastBeat": 1796700351165,
+ "lastBeat": 1796704271241,
  "started": true,
  "src": "binance",
- "last": "2026-12-08T04:25:48.395Z",
+ "last": "2026-12-08T04:31:11.706Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -189,7 +189,7 @@
    "COMPUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-08T04:25:48.395Z"
+  "updated": "2026-12-08T04:31:11.707Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
