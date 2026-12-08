@@ -2,15 +2,19 @@
  "sizeUsd": 60,
  "maxPos": 6,
  "stopAtr": 2.5,
- "trailAtr": 1.5,
- "hold": 48,
- "coolH": 6,
+ "trailAtr": 4.5,
+ "hold": 144,
+ "coolH": 12,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
  "quarantine": [
-  "COMPUSDT"
+  "COMPUSDT",
+  "ALGOUSDT",
+  "NVDAXUSDT",
+  "WLFIUSDT",
+  "TSLAXUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-06T23:35:05.122Z"
+ "updated": "2026-12-08T05:47:53.192Z"
 }
