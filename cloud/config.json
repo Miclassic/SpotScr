@@ -11,8 +11,9 @@
  "quarantine": [
   "NVDAXUSDT",
   "TSLAXUSDT",
-  "ALGOUSDT"
+  "ALGOUSDT",
+  "ICNTUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-08T07:42:59.937Z"
+ "updated": "2026-12-08T07:43:53.337Z"
 }
