@@ -11,14 +11,14 @@
  "quarantine": [
   "RLUSDUSDT",
   "PEPEUSDT",
-  "AAVEUSDT",
   "COINXUSDT",
   "AZTECUSDT",
   "XPLUSDT",
   "ASTERUSDT",
   "HOODXUSDT",
-  "WLDUSDT"
+  "WLDUSDT",
+  "AAVEUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-08T06:05:05.709Z"
+ "updated": "2026-12-08T06:05:51.585Z"
 }
