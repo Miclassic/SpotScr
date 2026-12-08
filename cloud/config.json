@@ -1,10 +1,10 @@
 {
  "sizeUsd": 60,
  "maxPos": 6,
- "stopAtr": 3,
+ "stopAtr": 3.5,
  "trailAtr": 3.5,
- "hold": 96,
- "coolH": 24,
+ "hold": 200,
+ "coolH": 12,
  "feePct": 0.1,
  "gate": true,
  "halt": false,
@@ -12,8 +12,11 @@
   "NVDAXUSDT",
   "TSLAXUSDT",
   "ALGOUSDT",
-  "ICNTUSDT"
+  "XDCUSDT",
+  "ZKUSDT",
+  "SPCXXUSDT",
+  "WLFIUSDT"
  ],
  "family": "пробой + гейт BTC>EMA200",
- "updated": "2026-12-08T07:44:18.069Z"
+ "updated": "2026-12-08T10:56:48.885Z"
 }
