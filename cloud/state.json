@@ -230,10 +230,10 @@
   "AAVEUSDT": 1796828476483
  },
  "tgOffset": 220602619,
- "lastBeat": 1796851550782,
+ "lastBeat": 1796855471311,
  "started": true,
  "src": "binance",
- "last": "2026-12-09T22:25:49.051Z",
+ "last": "2026-12-09T22:31:11.967Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -261,7 +261,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-09T22:25:49.052Z"
+  "updated": "2026-12-09T22:31:11.967Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
