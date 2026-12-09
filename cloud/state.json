@@ -227,13 +227,13 @@
   "ZKUSDT": 1796691672755,
   "XLMUSDT": 1796821271457,
   "ONEUSDT": 1796752872368,
-  "AAVEUSDT": 1796828476483
+  "AAVEUSDT": 1796857272973
  },
  "tgOffset": 220602619,
  "lastBeat": 1796855471311,
  "started": true,
  "src": "binance",
- "last": "2026-12-09T22:55:49.881Z",
+ "last": "2026-12-09T23:01:26.642Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -261,7 +261,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-09T22:55:49.882Z"
+  "updated": "2026-12-09T23:01:26.642Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
