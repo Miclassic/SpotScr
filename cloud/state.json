@@ -128,7 +128,50 @@
    "note": "v114 терминал"
   }
  ],
- "offers": [],
+ "offers": [
+  {
+   "id": "omxg9a5ojxp",
+   "sym": "XAUTUSDT",
+   "base": "XAUT",
+   "kind": "crypto",
+   "entry": 3775.41,
+   "stop": 3725.9142857142856,
+   "risk": 49.49571428571426,
+   "A": 16.49857142857143,
+   "qty": 0.015892313682487464,
+   "t": 1796828476483,
+   "status": "open",
+   "msgId": 125
+  },
+  {
+   "id": "omxg9a5oj8s",
+   "sym": "AAVEUSDT",
+   "base": "AAVE",
+   "kind": "crypto",
+   "entry": 92.86,
+   "stop": 89.22999999999999,
+   "risk": 3.6300000000000097,
+   "A": 1.210000000000002,
+   "qty": 0.6461339651087659,
+   "t": 1796828476483,
+   "status": "open",
+   "msgId": 127
+  },
+  {
+   "id": "omxg9a5ojtd",
+   "sym": "XLMUSDT",
+   "base": "XLM",
+   "kind": "crypto",
+   "entry": 0.1256,
+   "stop": 0.12120714285714285,
+   "risk": 0.004392857142857143,
+   "A": 0.0014642857142857155,
+   "qty": 477.7070063694268,
+   "t": 1796828476483,
+   "status": "open",
+   "msgId": 128
+  }
+ ],
  "cool": {
   "CKBUSDT": 1796310068358,
   "ZECUSDT": 1796310068358,
@@ -165,17 +208,18 @@
   "MORPHOUSDT": 1796414468026,
   "MEMEUSDT": 1796468474889,
   "ACTUSDT": 1796821271457,
-  "PEPEUSDT": 1796781669605,
+  "PEPEUSDT": 1796828476483,
   "WOOUSDT": 1796806872243,
   "ZKUSDT": 1796691672755,
   "XLMUSDT": 1796821271457,
-  "ONEUSDT": 1796752872368
+  "ONEUSDT": 1796752872368,
+  "AAVEUSDT": 1796828476483
  },
  "tgOffset": 220602619,
  "lastBeat": 1796825154913,
  "started": true,
  "src": "binance",
- "last": "2026-12-09T14:55:50.916Z",
+ "last": "2026-12-09T15:01:28.524Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -203,7 +247,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-09T14:55:50.916Z"
+  "updated": "2026-12-09T15:01:28.525Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
