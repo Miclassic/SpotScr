@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxg9a5ojxp",
-   "sym": "XAUTUSDT",
-   "base": "XAUT",
-   "kind": "crypto",
-   "entry": 3775.41,
-   "stop": 3725.9142857142856,
-   "risk": 49.49571428571426,
-   "A": 16.49857142857143,
-   "qty": 0.015892313682487464,
-   "t": 1796828476483,
-   "status": "expired",
-   "msgId": 125
-  },
-  {
-   "id": "omxg9a5oj8s",
-   "sym": "AAVEUSDT",
-   "base": "AAVE",
-   "kind": "crypto",
-   "entry": 92.86,
-   "stop": 89.22999999999999,
-   "risk": 3.6300000000000097,
-   "A": 1.210000000000002,
-   "qty": 0.6461339651087659,
-   "t": 1796828476483,
-   "status": "expired",
-   "msgId": 127
-  },
-  {
-   "id": "omxg9a5ojtd",
-   "sym": "XLMUSDT",
-   "base": "XLM",
-   "kind": "crypto",
-   "entry": 0.1256,
-   "stop": 0.12120714285714285,
-   "risk": 0.004392857142857143,
-   "A": 0.0014642857142857155,
-   "qty": 477.7070063694268,
-   "t": 1796828476483,
-   "status": "expired",
-   "msgId": 128
-  },
-  {
    "id": "omxgcngkslm",
    "sym": "XAUTUSDT",
    "base": "XAUT",
@@ -233,7 +191,7 @@
  "lastBeat": 1796912460537,
  "started": true,
  "src": "binance",
- "last": "2026-12-10T14:55:49.609Z",
+ "last": "2026-12-10T15:01:30.598Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -261,7 +219,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-10T14:55:49.609Z"
+  "updated": "2026-12-10T15:01:30.598Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
