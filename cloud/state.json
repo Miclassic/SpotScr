@@ -168,15 +168,15 @@
   "PEPEUSDT": 1796950874144,
   "WOOUSDT": 1796955043892,
   "ZKUSDT": 1796691672755,
-  "XLMUSDT": 1796821271457,
+  "XLMUSDT": 1796965270474,
   "ONEUSDT": 1796752872368,
   "AAVEUSDT": 1796904077403
  },
  "tgOffset": 220602619,
- "lastBeat": 1796961351163,
+ "lastBeat": 1796965283091,
  "started": true,
  "src": "binance",
- "last": "2026-12-11T04:55:47.814Z",
+ "last": "2026-12-11T05:01:23.599Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -204,7 +204,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-11T04:55:47.814Z"
+  "updated": "2026-12-11T05:01:23.599Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
