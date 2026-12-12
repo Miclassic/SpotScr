@@ -164,11 +164,11 @@
   "DOGSUSDT": 1796367666389,
   "MORPHOUSDT": 1796414468026,
   "MEMEUSDT": 1796468474889,
-  "ACTUSDT": 1796884265817,
+  "ACTUSDT": 1797051671044,
   "PEPEUSDT": 1797048063723,
   "WOOUSDT": 1796986873670,
   "ZKUSDT": 1796691672755,
-  "XLMUSDT": 1796965270474,
+  "XLMUSDT": 1797051671044,
   "ONEUSDT": 1796752872368,
   "AAVEUSDT": 1796904077403,
   "WAXPUSDT": 1796990471659,
@@ -179,7 +179,7 @@
  "lastBeat": 1797048961344,
  "started": true,
  "src": "binance",
- "last": "2026-12-12T04:55:49.076Z",
+ "last": "2026-12-12T05:01:21.949Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -207,7 +207,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-12T04:55:49.077Z"
+  "updated": "2026-12-12T05:01:21.950Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
