@@ -178,10 +178,10 @@
   "LTCUSDT": 1797116472980
  },
  "tgOffset": 220602619,
- "lastBeat": 1797121551587,
+ "lastBeat": 1797125473773,
  "started": true,
  "src": "binance",
- "last": "2026-12-13T01:25:51.009Z",
+ "last": "2026-12-13T01:31:14.280Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -209,7 +209,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-13T01:25:51.009Z"
+  "updated": "2026-12-13T01:31:14.280Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
