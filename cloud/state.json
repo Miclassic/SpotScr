@@ -179,10 +179,10 @@
   "TRXUSDT": 1797152498515
  },
  "tgOffset": 220602619,
- "lastBeat": 1797170751293,
+ "lastBeat": 1797174656577,
  "started": true,
  "src": "binance",
- "last": "2026-12-13T15:05:49.876Z",
+ "last": "2026-12-13T15:10:57.019Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -210,7 +210,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-13T15:05:49.876Z"
+  "updated": "2026-12-13T15:10:57.020Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
