@@ -180,10 +180,10 @@
   "ETCUSDT": 1797188468094
  },
  "tgOffset": 220602619,
- "lastBeat": 1797222671450,
+ "lastBeat": 1797226549658,
  "started": true,
  "src": "binance",
- "last": "2026-12-14T05:31:10.701Z",
+ "last": "2026-12-14T05:35:50.143Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -211,7 +211,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-14T05:31:10.701Z"
+  "updated": "2026-12-14T05:35:50.143Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
