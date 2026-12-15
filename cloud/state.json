@@ -186,10 +186,10 @@
   "FRAXUSDT": 1797343271156
  },
  "tgOffset": 220602619,
- "lastBeat": 1797347149697,
+ "lastBeat": 1797350750494,
  "started": true,
  "src": "binance",
- "last": "2026-12-15T16:01:23.587Z",
+ "last": "2026-12-15T16:05:50.930Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -217,7 +217,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-15T16:01:23.588Z"
+  "updated": "2026-12-15T16:05:50.930Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
