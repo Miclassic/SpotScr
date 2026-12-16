@@ -187,10 +187,10 @@
   "TRUMPUSDT": 1797415277969
  },
  "tgOffset": 220602619,
- "lastBeat": 1797418270544,
+ "lastBeat": 1797422148262,
  "started": true,
  "src": "binance",
- "last": "2026-12-16T11:50:53.797Z",
+ "last": "2026-12-16T11:55:48.756Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -218,7 +218,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-16T11:50:53.797Z"
+  "updated": "2026-12-16T11:55:48.756Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
