@@ -182,7 +182,7 @@
   "LSKUSDT": 1797231670145,
   "LITUSDT": 1797259546982,
   "MONUSDT": 1797350470492,
-  "CFXUSDT": 1797361536580,
+  "CFXUSDT": 1797397267210,
   "FRAXUSDT": 1797386737173,
   "TRUMPUSDT": 1797393672575
  },
@@ -190,7 +190,7 @@
  "lastBeat": 1797396057732,
  "started": true,
  "src": "binance",
- "last": "2026-12-16T04:55:45.442Z",
+ "last": "2026-12-16T05:01:17.475Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -218,7 +218,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-16T04:55:45.443Z"
+  "updated": "2026-12-16T05:01:17.475Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
