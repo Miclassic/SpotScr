@@ -189,8 +189,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1797403258418,
  "started": true,
- "src": "mexc",
- "last": "2026-12-16T06:55:52.334Z",
+ "src": "binance",
+ "last": "2026-12-16T07:01:18.971Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -218,7 +218,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-16T06:55:52.334Z"
+  "updated": "2026-12-16T07:01:18.971Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
