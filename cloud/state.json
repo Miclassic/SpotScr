@@ -191,10 +191,10 @@
   "PUMPUSDT": 1797494485999
  },
  "tgOffset": 220602619,
- "lastBeat": 1797493557870,
+ "lastBeat": 1797497162683,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T08:40:50.721Z",
+ "last": "2026-12-17T08:46:03.289Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -222,7 +222,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T08:40:50.722Z"
+  "updated": "2026-12-17T08:46:03.289Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
