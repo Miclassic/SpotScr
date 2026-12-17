@@ -184,15 +184,15 @@
   "MONUSDT": 1797350470492,
   "CFXUSDT": 1797422469406,
   "FRAXUSDT": 1797411670095,
-  "TRUMPUSDT": 1797415277969,
+  "TRUMPUSDT": 1797487272747,
   "FLOKIUSDT": 1797476470127,
   "TAOUSDT": 1797483673127
  },
  "tgOffset": 220602619,
  "lastBeat": 1797486057754,
  "started": true,
- "src": "binance",
- "last": "2026-12-17T05:55:57.555Z",
+ "src": "bybit",
+ "last": "2026-12-17T06:01:38.780Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -220,7 +220,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T05:55:57.555Z"
+  "updated": "2026-12-17T06:01:38.780Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
