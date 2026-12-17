@@ -188,10 +188,10 @@
   "FLOKIUSDT": 1797476470127
  },
  "tgOffset": 220602619,
- "lastBeat": 1797474690874,
+ "lastBeat": 1797478549534,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T03:31:14.554Z",
+ "last": "2026-12-17T03:35:50.157Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -219,7 +219,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T03:31:14.554Z"
+  "updated": "2026-12-17T03:35:50.158Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
