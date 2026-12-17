@@ -193,10 +193,10 @@
   "AVAXUSDT": 1797498071035
  },
  "tgOffset": 220602619,
- "lastBeat": 1797497162683,
+ "lastBeat": 1797501056052,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T09:46:00.856Z",
+ "last": "2026-12-17T09:50:56.647Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -224,7 +224,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T09:46:00.856Z"
+  "updated": "2026-12-17T09:50:56.647Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
