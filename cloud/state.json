@@ -338,6 +338,20 @@
    "t": 1797541274485,
    "status": "open",
    "msgId": 181
+  },
+  {
+   "id": "omxs3tcz1zn",
+   "sym": "RAYUSDT",
+   "base": "RAY",
+   "kind": "crypto",
+   "entry": 1.2286,
+   "stop": 1.1759285714285714,
+   "risk": 0.05267142857142848,
+   "A": 0.017557142857142844,
+   "qty": 48.8360735796842,
+   "t": 1797544888813,
+   "status": "open",
+   "msgId": 188
   }
  ],
  "cool": {
@@ -402,9 +416,9 @@
   "PUMPUSDT": 1797519634425,
   "UNIUSDT": 1797526874648,
   "AVAXUSDT": 1797530479179,
-  "ASTERUSDT": 1797523279862,
+  "ASTERUSDT": 1797544888813,
   "FILUSDT": 1797519634425,
-  "BONKUSDT": 1797523279862,
+  "BONKUSDT": 1797544888813,
   "LDOUSDT": 1797526874648,
   "LINKUSDT": 1797530479179,
   "SKYUSDT": 1797530479179,
@@ -421,7 +435,7 @@
  "lastBeat": 1797542465552,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T21:55:48.996Z",
+ "last": "2026-12-17T22:01:39.330Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -449,7 +463,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T21:55:48.996Z"
+  "updated": "2026-12-17T22:01:39.330Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
