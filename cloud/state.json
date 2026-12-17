@@ -371,10 +371,10 @@
   "CRVUSDT": 1797534085232
  },
  "tgOffset": 220602619,
- "lastBeat": 1797531360641,
+ "lastBeat": 1797534961703,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T19:11:08.040Z",
+ "last": "2026-12-17T19:16:02.329Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -402,7 +402,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T19:11:08.040Z"
+  "updated": "2026-12-17T19:16:02.329Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
