@@ -368,10 +368,10 @@
   "SKYUSDT": 1797530479179
  },
  "tgOffset": 220602619,
- "lastBeat": 1797527463044,
+ "lastBeat": 1797531360641,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T18:10:58.398Z",
+ "last": "2026-12-17T18:16:01.225Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -399,7 +399,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T18:10:58.398Z"
+  "updated": "2026-12-17T18:16:01.225Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
