@@ -281,10 +281,10 @@
   "BONKUSDT": 1797523279862
  },
  "tgOffset": 220602619,
- "lastBeat": 1797519961443,
+ "lastBeat": 1797523860507,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T16:05:52.016Z",
+ "last": "2026-12-17T16:11:01.024Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -312,7 +312,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T16:05:52.016Z"
+  "updated": "2026-12-17T16:11:01.024Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
