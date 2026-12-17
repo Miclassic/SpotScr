@@ -173,7 +173,7 @@
   "AAVEUSDT": 1797224472749,
   "WAXPUSDT": 1796990471659,
   "APEUSDT": 1797228066608,
-  "JSTUSDT": 1797411670095,
+  "JSTUSDT": 1797466843995,
   "UMAUSDT": 1797145270962,
   "LTCUSDT": 1797408069926,
   "TRXUSDT": 1797411670095,
@@ -191,7 +191,7 @@
  "lastBeat": 1797463546175,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T00:15:58.751Z",
+ "last": "2026-12-17T00:20:54.141Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -219,7 +219,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T00:15:58.752Z"
+  "updated": "2026-12-17T00:20:54.142Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
