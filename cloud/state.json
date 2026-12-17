@@ -396,13 +396,14 @@
   "SKYUSDT": 1797530479179,
   "ADAUSDT": 1797534085232,
   "EIGENUSDT": 1797534085232,
-  "CRVUSDT": 1797534085232
+  "CRVUSDT": 1797534085232,
+  "VIRTUALUSDT": 1797537675788
  },
  "tgOffset": 220602619,
  "lastBeat": 1797534961703,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T19:55:48.698Z",
+ "last": "2026-12-17T20:01:29.901Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -430,7 +431,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T19:55:48.698Z"
+  "updated": "2026-12-17T20:01:29.901Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
