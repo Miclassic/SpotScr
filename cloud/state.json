@@ -190,10 +190,10 @@
   "NOTUSDT": 1797487539032
  },
  "tgOffset": 220602619,
- "lastBeat": 1797486057754,
+ "lastBeat": 1797489660350,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T06:36:02.940Z",
+ "last": "2026-12-17T06:41:00.795Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -221,7 +221,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T06:36:02.941Z"
+  "updated": "2026-12-17T06:41:00.795Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
