@@ -434,10 +434,10 @@
   "ORDIUSDT": 1797548471195
  },
  "tgOffset": 220602619,
- "lastBeat": 1797546072772,
+ "lastBeat": 1797549673534,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T23:16:04.028Z",
+ "last": "2026-12-17T23:21:13.936Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -465,7 +465,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T23:16:04.029Z"
+  "updated": "2026-12-17T23:21:13.937Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
