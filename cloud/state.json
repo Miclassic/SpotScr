@@ -194,10 +194,10 @@
   "ASTERUSDT": 1797501667392
  },
  "tgOffset": 220602619,
- "lastBeat": 1797501056052,
+ "lastBeat": 1797504660292,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T10:45:56.106Z",
+ "last": "2026-12-17T10:51:00.741Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -225,7 +225,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T10:45:56.106Z"
+  "updated": "2026-12-17T10:51:00.741Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
