@@ -154,7 +154,7 @@
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1796335269741,
   "INTCBUSDT": 1796310068358,
-  "HYPEUSDT": 1797364875535,
+  "HYPEUSDT": 1797465678258,
   "NBISBUSDT": 1796320860822,
   "ETHFIUSDT": 1796325641811,
   "BOMEUSDT": 1796335269741,
@@ -179,7 +179,7 @@
   "TRXUSDT": 1797411670095,
   "ETCUSDT": 1797188468094,
   "DOTUSDT": 1797231670145,
-  "LSKUSDT": 1797444071140,
+  "LSKUSDT": 1797465678258,
   "LITUSDT": 1797259546982,
   "MONUSDT": 1797350470492,
   "CFXUSDT": 1797422469406,
@@ -191,7 +191,7 @@
  "lastBeat": 1797463546175,
  "started": true,
  "src": "binance",
- "last": "2026-12-16T23:55:52.565Z",
+ "last": "2026-12-17T00:01:29.102Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -219,7 +219,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-16T23:55:52.566Z"
+  "updated": "2026-12-17T00:01:29.102Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
@@ -227,6 +227,6 @@
  "terminalActive": 1796766366981,
  "lastDigest": 1796260285820,
  "btcWarned": false,
- "v76note": 1797379266071,
+ "v76note": 1797465673207,
  "_v77": 1
 }
