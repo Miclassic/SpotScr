@@ -400,10 +400,10 @@
   "VIRTUALUSDT": 1797537675788
  },
  "tgOffset": 220602619,
- "lastBeat": 1797534961703,
+ "lastBeat": 1797538860322,
  "started": true,
  "src": "binance",
- "last": "2026-12-17T20:15:59.244Z",
+ "last": "2026-12-17T20:21:00.991Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -431,7 +431,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-17T20:15:59.244Z"
+  "updated": "2026-12-17T20:21:00.991Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
