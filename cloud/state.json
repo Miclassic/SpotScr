@@ -436,10 +436,10 @@
   "BIOUSDT": 1797559281477
  },
  "tgOffset": 220602619,
- "lastBeat": 1797561074762,
+ "lastBeat": 1797564952132,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T03:31:14.553Z",
+ "last": "2026-12-18T03:35:52.710Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -467,7 +467,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T03:31:14.553Z"
+  "updated": "2026-12-18T03:35:52.711Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
