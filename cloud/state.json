@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxrym5taou",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.00841,
-   "stop": 0.007816,
-   "risk": 0.0005940000000000008,
-   "A": 0.00019800000000000007,
-   "qty": 7134.363852556479,
-   "t": 1797536154862,
-   "status": "expired",
-   "msgId": 176
-  },
-  {
-   "id": "omxrym5taxu",
-   "sym": "RAYUSDT",
-   "base": "RAY",
-   "kind": "crypto",
-   "entry": 1.2194,
-   "stop": 1.1697071428571428,
-   "risk": 0.049692857142857205,
-   "A": 0.016564285714285698,
-   "qty": 49.204526816467116,
-   "t": 1797536154862,
-   "status": "expired",
-   "msgId": 177
-  },
-  {
    "id": "omxs1nw5112",
    "sym": "SKYUSDT",
    "base": "SKY",
@@ -363,7 +335,7 @@
  "lastBeat": 1797621951054,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T19:35:48.142Z",
+ "last": "2026-12-18T19:40:59.689Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -391,7 +363,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T19:35:48.142Z"
+  "updated": "2026-12-18T19:40:59.690Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
