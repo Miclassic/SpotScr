@@ -437,10 +437,10 @@
   "ZILUSDT": 1797572752225
  },
  "tgOffset": 220602619,
- "lastBeat": 1797576057487,
+ "lastBeat": 1797579963371,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T07:40:57.112Z",
+ "last": "2026-12-18T07:46:03.894Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -468,7 +468,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T07:40:57.112Z"
+  "updated": "2026-12-18T07:46:03.895Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
