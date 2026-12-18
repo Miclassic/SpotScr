@@ -360,10 +360,10 @@
   "PENGUUSDT": 1797620475501
  },
  "tgOffset": 220602619,
- "lastBeat": 1797618078402,
+ "lastBeat": 1797621951054,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T19:20:57.858Z",
+ "last": "2026-12-18T19:25:52.277Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -391,7 +391,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T19:20:57.858Z"
+  "updated": "2026-12-18T19:25:52.277Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
