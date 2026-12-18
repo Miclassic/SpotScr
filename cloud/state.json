@@ -433,13 +433,14 @@
   "SHIBUSDT": 1797548471195,
   "ORDIUSDT": 1797548471195,
   "APTUSDT": 1797559281477,
-  "BIOUSDT": 1797559281477
+  "BIOUSDT": 1797559281477,
+  "ZILUSDT": 1797572752225
  },
  "tgOffset": 220602619,
  "lastBeat": 1797572159352,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T05:41:02.538Z",
+ "last": "2026-12-18T05:46:02.569Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -467,7 +468,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T05:41:02.538Z"
+  "updated": "2026-12-18T05:46:02.570Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
