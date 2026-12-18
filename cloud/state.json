@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxs3tcz1zn",
-   "sym": "RAYUSDT",
-   "base": "RAY",
-   "kind": "crypto",
-   "entry": 1.2286,
-   "stop": 1.1759285714285714,
-   "risk": 0.05267142857142848,
-   "A": 0.017557142857142844,
-   "qty": 48.8360735796842,
-   "t": 1797544888813,
-   "status": "expired",
-   "msgId": 188
-  },
-  {
    "id": "omxtctg19ml",
    "sym": "WLDUSDT",
    "base": "WLD",
@@ -377,7 +363,7 @@
   "ASTERUSDT": 1797627674346,
   "FILUSDT": 1797519634425,
   "BONKUSDT": 1797613274377,
-  "LDOUSDT": 1797609673613,
+  "LDOUSDT": 1797631541063,
   "LINKUSDT": 1797631271896,
   "SKYUSDT": 1797530479179,
   "ADAUSDT": 1797609673613,
@@ -387,15 +373,15 @@
   "BCHUSDT": 1797541274485,
   "SEIUSDT": 1797616880116,
   "PYTHUSDT": 1797620475501,
-  "RAYUSDT": 1797609673613,
+  "RAYUSDT": 1797631541063,
   "SHIBUSDT": 1797548471195,
   "ORDIUSDT": 1797548471195,
-  "APTUSDT": 1797609673613,
+  "APTUSDT": 1797631541063,
   "BIOUSDT": 1797609673613,
   "ZILUSDT": 1797620743374,
   "KAVAUSDT": 1797616880116,
   "ETHUSDT": 1797609673613,
-  "QNTUSDT": 1797609673613,
+  "QNTUSDT": 1797631541063,
   "TIAUSDT": 1797616880116,
   "WLDUSDT": 1797620475501,
   "RENDERUSDT": 1797620475501,
@@ -408,7 +394,7 @@
  "lastBeat": 1797629474558,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T22:01:27.966Z",
+ "last": "2026-12-18T22:05:51.373Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -436,7 +422,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T22:01:27.967Z"
+  "updated": "2026-12-18T22:05:51.373Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
