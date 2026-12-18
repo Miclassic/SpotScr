@@ -413,7 +413,7 @@
   "FLOKIUSDT": 1797577544919,
   "TAOUSDT": 1797530479179,
   "NOTUSDT": 1797487539032,
-  "PUMPUSDT": 1797577271863,
+  "PUMPUSDT": 1797598882217,
   "UNIUSDT": 1797526874648,
   "AVAXUSDT": 1797530479179,
   "ASTERUSDT": 1797544888813,
@@ -434,14 +434,14 @@
   "ORDIUSDT": 1797548471195,
   "APTUSDT": 1797559281477,
   "BIOUSDT": 1797559281477,
-  "ZILUSDT": 1797572752225,
+  "ZILUSDT": 1797598882217,
   "KAVAUSDT": 1797588073187
  },
  "tgOffset": 220602619,
- "lastBeat": 1797595288404,
+ "lastBeat": 1797598893094,
  "started": true,
  "src": "binance",
- "last": "2026-12-18T12:55:55.169Z",
+ "last": "2026-12-18T13:01:33.369Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -469,7 +469,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-18T12:55:55.169Z"
+  "updated": "2026-12-18T13:01:33.369Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
