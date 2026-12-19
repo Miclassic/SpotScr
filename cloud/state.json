@@ -990,10 +990,10 @@
   "ICPUSDT": 1797678077068
  },
  "tgOffset": 220602619,
- "lastBeat": 1797674761248,
+ "lastBeat": 1797678663761,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T11:05:58.888Z",
+ "last": "2026-12-19T11:11:04.421Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1021,7 +1021,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T11:05:58.888Z"
+  "updated": "2026-12-19T11:11:04.421Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
