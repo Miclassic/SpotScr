@@ -647,10 +647,10 @@
   "HBARUSDT": 1797652883678
  },
  "tgOffset": 220602619,
- "lastBeat": 1797652263676,
+ "lastBeat": 1797656163661,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T04:51:02.731Z",
+ "last": "2026-12-19T04:56:04.335Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -678,7 +678,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T04:51:02.731Z"
+  "updated": "2026-12-19T04:56:04.335Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
