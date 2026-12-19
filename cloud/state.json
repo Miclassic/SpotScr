@@ -1089,10 +1089,10 @@
   "PENDLEUSDT": 1797688885480
  },
  "tgOffset": 220602619,
- "lastBeat": 1797686476129,
+ "lastBeat": 1797690353274,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T14:21:03.000Z",
+ "last": "2026-12-19T14:25:53.853Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1120,7 +1120,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T14:21:03.000Z"
+  "updated": "2026-12-19T14:25:53.853Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
