@@ -570,7 +570,7 @@
   "ANTBUSDT": 1796310068358,
   "KORUBUSDT": 1796310068358,
   "QQQBUSDT": 1796310068358,
-  "FETUSDT": 1797559281477,
+  "FETUSDT": 1797656476034,
   "ARBUSDT": 1797642075282,
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1797646251278,
@@ -644,13 +644,14 @@
   "SUIUSDT": 1797636945335,
   "DASHUSDT": 1797642075282,
   "DOGEUSDT": 1797649281123,
-  "HBARUSDT": 1797652883678
+  "HBARUSDT": 1797652883678,
+  "XRPUSDT": 1797656476034
  },
  "tgOffset": 220602619,
  "lastBeat": 1797656163661,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T04:56:04.335Z",
+ "last": "2026-12-19T05:01:29.844Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -678,7 +679,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T04:56:04.335Z"
+  "updated": "2026-12-19T05:01:29.844Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
