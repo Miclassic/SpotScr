@@ -561,10 +561,10 @@
   "DASHUSDT": 1797642075282
  },
  "tgOffset": 220602619,
- "lastBeat": 1797644461321,
+ "lastBeat": 1797648362639,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T02:41:00.758Z",
+ "last": "2026-12-19T02:46:03.659Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -592,7 +592,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T02:41:00.758Z"
+  "updated": "2026-12-19T02:46:03.659Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
