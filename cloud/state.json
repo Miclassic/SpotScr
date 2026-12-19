@@ -392,10 +392,10 @@
   "SUIUSDT": 1797636945335
  },
  "tgOffset": 220602619,
- "lastBeat": 1797636955910,
+ "lastBeat": 1797640568033,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T00:31:19.353Z",
+ "last": "2026-12-19T00:36:08.640Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -423,7 +423,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T00:31:19.353Z"
+  "updated": "2026-12-19T00:36:08.640Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
