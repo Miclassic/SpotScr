@@ -559,13 +559,14 @@
   "FFUSDT": 1797631271896,
   "SUIUSDT": 1797636945335,
   "DASHUSDT": 1797642075282,
-  "DOGEUSDT": 1797649281123
+  "DOGEUSDT": 1797649281123,
+  "HBARUSDT": 1797652883678
  },
  "tgOffset": 220602619,
  "lastBeat": 1797652263676,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T03:55:53.228Z",
+ "last": "2026-12-19T04:01:37.057Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -593,7 +594,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T03:55:53.228Z"
+  "updated": "2026-12-19T04:01:37.058Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
