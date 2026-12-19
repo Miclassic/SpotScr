@@ -982,6 +982,20 @@
    "t": 1797710469815,
    "status": "open",
    "msgId": 410
+  },
+  {
+   "id": "omxuwjk0uzs",
+   "sym": "LTCUSDT",
+   "base": "LTC",
+   "kind": "crypto",
+   "entry": 44,
+   "stop": 42.59,
+   "risk": 1.4099999999999966,
+   "A": 0.46999999999999986,
+   "qty": 1.3636363636363635,
+   "t": 1797714072606,
+   "status": "open",
+   "msgId": 414
   }
  ],
  "cool": {
@@ -1009,7 +1023,7 @@
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1797668147850,
   "INTCBUSDT": 1796310068358,
-  "HYPEUSDT": 1797636945335,
+  "HYPEUSDT": 1797714072606,
   "NBISBUSDT": 1796320860822,
   "ETHFIUSDT": 1797663943647,
   "BOMEUSDT": 1797642075282,
@@ -1085,8 +1099,8 @@
   "SOLUSDT": 1797688885480,
   "ARUSDT": 1797696069924,
   "BNBUSDT": 1797697263552,
-  "ICPUSDT": 1797678077068,
-  "PENDLEUSDT": 1797688885480,
+  "ICPUSDT": 1797714072606,
+  "PENDLEUSDT": 1797714072606,
   "STXUSDT": 1797692474897,
   "GRAMUSDT": 1797696069924
  },
@@ -1094,7 +1108,7 @@
  "lastBeat": 1797712557572,
  "started": true,
  "src": "binance",
- "last": "2026-12-19T20:55:53.998Z",
+ "last": "2026-12-19T21:01:23.916Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1122,7 +1136,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-19T20:55:53.999Z"
+  "updated": "2026-12-19T21:01:23.916Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
