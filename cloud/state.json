@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxugmo0xvr",
-   "sym": "SKYUSDT",
-   "base": "SKY",
-   "kind": "crypto",
-   "entry": 0.04882,
-   "stop": 0.046465000000000006,
-   "risk": 0.002354999999999996,
-   "A": 0.000784999999999999,
-   "qty": 1229.0045063498565,
-   "t": 1797687343905,
-   "status": "expired",
-   "msgId": 375
-  },
-  {
    "id": "omxuk0xkzq8",
    "sym": "SKYUSDT",
    "base": "SKY",
@@ -565,7 +551,7 @@
  "lastBeat": 1797772861882,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T13:35:55.185Z",
+ "last": "2026-12-20T13:41:14.942Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -593,7 +579,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T13:35:55.185Z"
+  "updated": "2026-12-20T13:41:14.943Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
