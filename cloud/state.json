@@ -130,90 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxtt1wl1mg",
-   "sym": "WLDUSDT",
-   "base": "WLD",
-   "kind": "crypto",
-   "entry": 0.2453,
-   "stop": 0.22987142857142856,
-   "risk": 0.01542857142857143,
-   "A": 0.005142857142857142,
-   "qty": 244.59845087647778,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 241
-  },
-  {
-   "id": "omxtt1wl1aj",
-   "sym": "LINKUSDT",
-   "base": "LINK",
-   "kind": "crypto",
-   "entry": 8.043,
-   "stop": 7.661142857142856,
-   "risk": 0.3818571428571431,
-   "A": 0.12728571428571428,
-   "qty": 7.4599030212607245,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 242
-  },
-  {
-   "id": "omxtt1wl1ax",
-   "sym": "SUIUSDT",
-   "base": "SUI",
-   "kind": "crypto",
-   "entry": 0.6088,
-   "stop": 0.580707142857143,
-   "risk": 0.02809285714285703,
-   "A": 0.00936428571428569,
-   "qty": 98.5545335085414,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 243
-  },
-  {
-   "id": "omxtt1wl1u4",
-   "sym": "ADAUSDT",
-   "base": "ADA",
-   "kind": "crypto",
-   "entry": 0.1343,
-   "stop": 0.12866428571428573,
-   "risk": 0.005635714285714272,
-   "A": 0.0018785714285714258,
-   "qty": 446.7609828741623,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 244
-  },
-  {
-   "id": "omxtt1wl1pf",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 169.6,
-   "stop": 161.13571428571424,
-   "risk": 8.46428571428575,
-   "A": 2.8214285714285796,
-   "qty": 0.3537735849056604,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 246
-  },
-  {
-   "id": "omxtt1wl164",
-   "sym": "FILUSDT",
-   "base": "FIL",
-   "kind": "crypto",
-   "entry": 0.4766,
-   "stop": 0.44987857142857146,
-   "risk": 0.026721428571428563,
-   "A": 0.00890714285714286,
-   "qty": 125.8917331095258,
-   "t": 1797647744053,
-   "status": "expired",
-   "msgId": 247
-  },
-  {
    "id": "omxtwg9a8jm",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -966,7 +882,7 @@
    "A": 0.6171428571428541,
    "qty": 0.8944543828264758,
    "t": 1797728477753,
-   "status": "open",
+   "status": "expired",
    "msgId": 460
   }
  ],
@@ -1083,7 +999,7 @@
  "lastBeat": 1797731470384,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T02:31:23.402Z",
+ "last": "2026-12-20T02:36:07.398Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1111,7 +1027,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T02:31:23.402Z"
+  "updated": "2026-12-20T02:36:07.398Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
