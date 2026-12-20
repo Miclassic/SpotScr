@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxuuec3bnt",
-   "sym": "PYTHUSDT",
-   "base": "PYTH",
-   "kind": "crypto",
-   "entry": 0.04478,
-   "stop": 0.043007857142857146,
-   "risk": 0.001772142857142854,
-   "A": 0.0005907142857142857,
-   "qty": 1339.8838767306834,
-   "t": 1797710469815,
-   "status": "expired",
-   "msgId": 410
-  },
-  {
    "id": "omxuwjk0uzs",
    "sym": "LTCUSDT",
    "base": "LTC",
@@ -505,7 +491,7 @@
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1797668147850,
   "INTCBUSDT": 1796310068358,
-  "HYPEUSDT": 1797775275318,
+  "HYPEUSDT": 1797796880224,
   "NBISBUSDT": 1796320860822,
   "ETHFIUSDT": 1797775275318,
   "BOMEUSDT": 1797642075282,
@@ -593,7 +579,7 @@
  "lastBeat": 1797795355125,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T19:56:01.131Z",
+ "last": "2026-12-20T20:01:30.112Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -621,7 +607,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T19:56:01.131Z"
+  "updated": "2026-12-20T20:01:30.112Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
