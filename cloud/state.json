@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxud22z860",
-   "sym": "MORPHOUSDT",
-   "base": "MORPHO",
-   "kind": "crypto",
-   "entry": 1.711,
-   "stop": 1.6158571428571429,
-   "risk": 0.0951428571428572,
-   "A": 0.03171428571428573,
-   "qty": 35.067212156633545,
-   "t": 1797681344660,
-   "status": "expired",
-   "msgId": 357
-  },
-  {
    "id": "omxud92a58x",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -649,7 +635,7 @@
  "lastBeat": 1797765065462,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T11:51:01.018Z",
+ "last": "2026-12-20T11:55:57.180Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -677,7 +663,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T11:51:01.018Z"
+  "updated": "2026-12-20T11:55:57.180Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
