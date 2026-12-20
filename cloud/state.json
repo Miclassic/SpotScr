@@ -130,90 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxtpoej69v",
-   "sym": "ETHUSDT",
-   "base": "ETH",
-   "kind": "crypto",
-   "entry": 1543.1,
-   "stop": 1466.9878571428571,
-   "risk": 76.11214285714277,
-   "A": 25.37071428571429,
-   "qty": 0.038882768453113864,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 221
-  },
-  {
-   "id": "omxtpoej6or",
-   "sym": "PEPEUSDT",
-   "base": "PEPE",
-   "kind": "crypto",
-   "entry": 0.00000416,
-   "stop": 0.00000392,
-   "risk": 2.4000000000000024e-7,
-   "A": 7.999999999999996e-8,
-   "qty": 14423076.923076924,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 222
-  },
-  {
-   "id": "omxtpoej6x9",
-   "sym": "LINKUSDT",
-   "base": "LINK",
-   "kind": "crypto",
-   "entry": 7.951,
-   "stop": 7.589714285714285,
-   "risk": 0.36128571428571465,
-   "A": 0.12042857142857143,
-   "qty": 7.546220601182242,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 223
-  },
-  {
-   "id": "omxtpoej6yx",
-   "sym": "ADAUSDT",
-   "base": "ADA",
-   "kind": "crypto",
-   "entry": 0.1328,
-   "stop": 0.12746428571428572,
-   "risk": 0.005335714285714277,
-   "A": 0.001778571428571425,
-   "qty": 451.8072289156626,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 224
-  },
-  {
-   "id": "omxtpoej6dw",
-   "sym": "SUIUSDT",
-   "base": "SUI",
-   "kind": "crypto",
-   "entry": 0.5989,
-   "stop": 0.57325,
-   "risk": 0.02564999999999995,
-   "A": 0.00854999999999997,
-   "qty": 100.18367006177994,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 225
-  },
-  {
-   "id": "omxtpoej697",
-   "sym": "LTCUSDT",
-   "base": "LTC",
-   "kind": "crypto",
-   "entry": 42.54,
-   "stop": 40.722857142857144,
-   "risk": 1.817142857142855,
-   "A": 0.6057142857142855,
-   "qty": 1.4104372355430184,
-   "t": 1797642075282,
-   "status": "expired",
-   "msgId": 226
-  },
-  {
    "id": "omxtt1wl1mg",
    "sym": "WLDUSDT",
    "base": "WLD",
@@ -1038,6 +954,20 @@
    "t": 1797724880222,
    "status": "open",
    "msgId": 455
+  },
+  {
+   "id": "omxv54b3t1h",
+   "sym": "HYPEUSDT",
+   "base": "HYPE",
+   "kind": "crypto",
+   "entry": 67.08,
+   "stop": 65.22857142857144,
+   "risk": 1.8514285714285563,
+   "A": 0.6171428571428541,
+   "qty": 0.8944543828264758,
+   "t": 1797728477753,
+   "status": "open",
+   "msgId": 460
   }
  ],
  "cool": {
@@ -1081,7 +1011,7 @@
   "ZKUSDT": 1796691672755,
   "XLMUSDT": 1797145270962,
   "ONEUSDT": 1797613274377,
-  "AAVEUSDT": 1797638482307,
+  "AAVEUSDT": 1797728477753,
   "WAXPUSDT": 1796990471659,
   "APEUSDT": 1797674476132,
   "JSTUSDT": 1797693943579,
@@ -1113,7 +1043,7 @@
   "CRVUSDT": 1797534085232,
   "VIRTUALUSDT": 1797634881552,
   "BCHUSDT": 1797541274485,
-  "SEIUSDT": 1797666051036,
+  "SEIUSDT": 1797728477753,
   "PYTHUSDT": 1797721283310,
   "RAYUSDT": 1797681670349,
   "SHIBUSDT": 1797671141180,
@@ -1152,7 +1082,7 @@
  "lastBeat": 1797727858936,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T00:56:04.370Z",
+ "last": "2026-12-20T01:01:31.800Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1180,7 +1110,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T00:56:04.370Z"
+  "updated": "2026-12-20T01:01:31.801Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
