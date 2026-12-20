@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxub41osmy",
-   "sym": "KAVAUSDT",
-   "base": "KAVA",
-   "kind": "crypto",
-   "entry": 0.02754,
-   "stop": 0.02621142857142857,
-   "risk": 0.001328571428571429,
-   "A": 0.00044285714285714317,
-   "qty": 2178.649237472767,
-   "t": 1797678077068,
-   "status": "expired",
-   "msgId": 350
-  },
-  {
-   "id": "omxub41os62",
-   "sym": "ARUSDT",
-   "base": "AR",
-   "kind": "crypto",
-   "entry": 2.176,
-   "stop": 2.0549285714285714,
-   "risk": 0.12107142857142872,
-   "A": 0.040357142857142904,
-   "qty": 27.573529411764703,
-   "t": 1797678077068,
-   "status": "expired",
-   "msgId": 351
-  },
-  {
    "id": "omxud22z860",
    "sym": "MORPHOUSDT",
    "base": "MORPHO",
@@ -677,7 +649,7 @@
  "lastBeat": 1797761464080,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T11:01:29.717Z",
+ "last": "2026-12-20T11:05:53.765Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -705,7 +677,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T11:01:29.717Z"
+  "updated": "2026-12-20T11:05:53.765Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
