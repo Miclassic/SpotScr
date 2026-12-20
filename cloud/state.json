@@ -971,7 +971,7 @@
  "lastBeat": 1797742555076,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T05:10:59.233Z",
+ "last": "2026-12-20T05:15:57.467Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -999,7 +999,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T05:10:59.234Z"
+  "updated": "2026-12-20T05:15:57.467Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
