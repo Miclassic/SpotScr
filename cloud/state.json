@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxv2297poq",
-   "sym": "UNIUSDT",
-   "base": "UNI",
-   "kind": "crypto",
-   "entry": 4.569,
-   "stop": 4.412571428571429,
-   "risk": 0.15642857142857114,
-   "A": 0.05214285714285717,
-   "qty": 13.131976362442547,
-   "t": 1797723343141,
-   "status": "expired",
-   "msgId": 450
-  },
-  {
-   "id": "omxv2297p5h",
-   "sym": "EIGENUSDT",
-   "base": "EIGEN",
-   "kind": "crypto",
-   "entry": 0.0869,
-   "stop": 0.08010714285714286,
-   "risk": 0.006792857142857142,
-   "A": 0.0022642857142857156,
-   "qty": 690.4487917146145,
-   "t": 1797723343141,
-   "status": "expired",
-   "msgId": 453
-  },
-  {
    "id": "omxv2z78ey8",
    "sym": "LDOUSDT",
    "base": "LDO",
@@ -495,7 +467,7 @@
  "lastBeat": 1797806764972,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T23:31:21.849Z",
+ "last": "2026-12-20T23:36:02.242Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -523,7 +495,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T23:31:21.849Z"
+  "updated": "2026-12-20T23:36:02.242Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
