@@ -590,10 +590,10 @@
   "EGLDUSDT": 1797753679078
  },
  "tgOffset": 220602619,
- "lastBeat": 1797765065462,
+ "lastBeat": 1797768965503,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T12:11:00.968Z",
+ "last": "2026-12-20T12:16:06.167Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -621,7 +621,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T12:11:00.969Z"
+  "updated": "2026-12-20T12:16:06.168Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
