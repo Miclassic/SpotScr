@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxuzx1eyt5",
-   "sym": "PENDLEUSDT",
-   "base": "PENDLE",
-   "kind": "crypto",
-   "entry": 0.964,
-   "stop": 0.921357142857143,
-   "risk": 0.04264285714285698,
-   "A": 0.01421428571428567,
-   "qty": 62.24066390041494,
-   "t": 1797719740522,
-   "status": "expired",
-   "msgId": 442
-  },
-  {
    "id": "omxv2297poq",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -506,10 +492,10 @@
   "EGLDUSDT": 1797753679078
  },
  "tgOffset": 220602619,
- "lastBeat": 1797802862168,
+ "lastBeat": 1797806764972,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T22:35:51.605Z",
+ "last": "2026-12-20T22:46:05.631Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -537,7 +523,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T22:35:51.605Z"
+  "updated": "2026-12-20T22:46:05.631Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
