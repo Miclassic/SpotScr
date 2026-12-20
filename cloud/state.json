@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxuk0xkzq8",
-   "sym": "SKYUSDT",
-   "base": "SKY",
-   "kind": "crypto",
-   "entry": 0.04908,
-   "stop": 0.046624285714285715,
-   "risk": 0.0024557142857142833,
-   "A": 0.0008185714285714274,
-   "qty": 1222.4938875305625,
-   "t": 1797693048323,
-   "status": "expired",
-   "msgId": 383
-  },
-  {
    "id": "omxultp2c6u",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -635,7 +621,7 @@
  "lastBeat": 1797776756177,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T15:01:27.716Z",
+ "last": "2026-12-20T15:11:05.079Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -663,7 +649,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T15:01:27.717Z"
+  "updated": "2026-12-20T15:11:05.080Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
