@@ -450,6 +450,20 @@
    "t": 1797775275318,
    "status": "expired",
    "msgId": 510
+  },
+  {
+   "id": "omxw3f53uku",
+   "sym": "ASTERUSDT",
+   "base": "ASTER",
+   "kind": "crypto",
+   "entry": 0.4119,
+   "stop": 0.3983357142857143,
+   "risk": 0.013564285714285695,
+   "A": 0.0045214285714285695,
+   "qty": 145.66642388929353,
+   "t": 1797786090138,
+   "status": "open",
+   "msgId": 528
   }
  ],
  "cool": {
@@ -498,7 +512,7 @@
   "APEUSDT": 1797674476132,
   "JSTUSDT": 1797693943579,
   "UMAUSDT": 1797145270962,
-  "LTCUSDT": 1797710469815,
+  "LTCUSDT": 1797786090138,
   "TRXUSDT": 1797746474946,
   "ETCUSDT": 1797757272322,
   "DOTUSDT": 1797775559108,
@@ -564,8 +578,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1797783964093,
  "started": true,
- "src": "bybit",
- "last": "2026-12-20T16:56:09.465Z",
+ "src": "binance",
+ "last": "2026-12-20T17:01:40.593Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -593,7 +607,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T16:56:09.465Z"
+  "updated": "2026-12-20T17:01:40.593Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
