@@ -884,6 +884,34 @@
    "t": 1797728477753,
    "status": "expired",
    "msgId": 460
+  },
+  {
+   "id": "omxv9ejz391",
+   "sym": "ARBUSDT",
+   "base": "ARB",
+   "kind": "crypto",
+   "entry": 0.1137,
+   "stop": 0.10939285714285714,
+   "risk": 0.004307142857142857,
+   "A": 0.0014357142857142843,
+   "qty": 527.7044854881267,
+   "t": 1797735674271,
+   "status": "open",
+   "msgId": 468
+  },
+  {
+   "id": "omxv9ejz3ox",
+   "sym": "EGLDUSDT",
+   "base": "EGLD",
+   "kind": "crypto",
+   "entry": 2.62,
+   "stop": 2.4734285714285718,
+   "risk": 0.14657142857142835,
+   "A": 0.04885714285714281,
+   "qty": 22.900763358778626,
+   "t": 1797735674271,
+   "status": "open",
+   "msgId": 469
   }
  ],
  "cool": {
@@ -999,7 +1027,7 @@
  "lastBeat": 1797735074482,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T02:55:56.598Z",
+ "last": "2026-12-20T03:01:28.798Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1027,7 +1055,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T02:55:56.599Z"
+  "updated": "2026-12-20T03:01:28.798Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
