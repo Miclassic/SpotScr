@@ -842,6 +842,20 @@
    "t": 1797741341464,
    "status": "open",
    "msgId": 472
+  },
+  {
+   "id": "omxvdoupcn0",
+   "sym": "EGLDUSDT",
+   "base": "EGLD",
+   "kind": "crypto",
+   "entry": 2.793,
+   "stop": 2.5887857142857147,
+   "risk": 0.20421428571428546,
+   "A": 0.06807142857142853,
+   "qty": 21.482277121374864,
+   "t": 1797742873200,
+   "status": "open",
+   "msgId": 474
   }
  ],
  "cool": {
@@ -957,7 +971,7 @@
  "lastBeat": 1797742555076,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T04:55:55.650Z",
+ "last": "2026-12-20T05:01:27.039Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -985,7 +999,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T04:55:55.650Z"
+  "updated": "2026-12-20T05:01:27.039Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
