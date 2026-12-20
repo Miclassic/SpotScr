@@ -994,7 +994,7 @@
    "A": 0.01421428571428567,
    "qty": 62.24066390041494,
    "t": 1797719740522,
-   "status": "open",
+   "status": "expired",
    "msgId": 442
   },
   {
@@ -1152,7 +1152,7 @@
  "lastBeat": 1797723962204,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T00:01:32.132Z",
+ "last": "2026-12-20T00:05:56.570Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1180,7 +1180,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T00:01:32.132Z"
+  "updated": "2026-12-20T00:05:56.571Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
@@ -1188,6 +1188,6 @@
  "terminalActive": 1796766366981,
  "lastDigest": 1796260285820,
  "btcWarned": false,
- "v76note": 1797638476813,
+ "v76note": 1797725137746,
  "_v77": 1
 }
