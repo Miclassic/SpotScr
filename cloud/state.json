@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxuwjk0uzs",
-   "sym": "LTCUSDT",
-   "base": "LTC",
-   "kind": "crypto",
-   "entry": 44,
-   "stop": 42.59,
-   "risk": 1.4099999999999966,
-   "A": 0.46999999999999986,
-   "qty": 1.3636363636363635,
-   "t": 1797714072606,
-   "status": "expired",
-   "msgId": 414
-  },
-  {
    "id": "omxuyonc8ez",
    "sym": "PUMPUSDT",
    "base": "PUMP",
@@ -579,7 +565,7 @@
  "lastBeat": 1797799261741,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T21:01:22.685Z",
+ "last": "2026-12-20T21:05:54.250Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -607,7 +593,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T21:01:22.685Z"
+  "updated": "2026-12-20T21:05:54.251Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
