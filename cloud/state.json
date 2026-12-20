@@ -839,7 +839,7 @@
   "ASTERUSDT": 1797671141180,
   "FILUSDT": 1797656742763,
   "BONKUSDT": 1797724880222,
-  "LDOUSDT": 1797721283310,
+  "LDOUSDT": 1797750079197,
   "LINKUSDT": 1797675353793,
   "SKYUSDT": 1797703273294,
   "ADAUSDT": 1797682251811,
@@ -887,7 +887,7 @@
  "lastBeat": 1797746489147,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T06:55:53.253Z",
+ "last": "2026-12-20T07:01:29.050Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -915,7 +915,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T06:55:53.253Z"
+  "updated": "2026-12-20T07:01:29.050Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
