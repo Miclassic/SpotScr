@@ -130,62 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxu9o7ls6j",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 180.3,
-   "stop": 172.28571428571428,
-   "risk": 8.014285714285734,
-   "A": 2.6714285714285757,
-   "qty": 0.33277870216306155,
-   "t": 1797675658624,
-   "status": "expired",
-   "msgId": 343
-  },
-  {
-   "id": "omxu9o7lsk8",
-   "sym": "FETUSDT",
-   "base": "FET",
-   "kind": "crypto",
-   "entry": 0.0924,
-   "stop": 0.0870857142857143,
-   "risk": 0.005314285714285702,
-   "A": 0.0017714285714285696,
-   "qty": 649.3506493506494,
-   "t": 1797675658624,
-   "status": "expired",
-   "msgId": 344
-  },
-  {
-   "id": "omxu9o7lsez",
-   "sym": "ZROUSDT",
-   "base": "ZRO",
-   "kind": "crypto",
-   "entry": 0.75,
-   "stop": 0.708,
-   "risk": 0.04200000000000004,
-   "A": 0.013999999999999997,
-   "qty": 80,
-   "t": 1797675658624,
-   "status": "expired",
-   "msgId": 345
-  },
-  {
-   "id": "omxu9o7lsj4",
-   "sym": "MORPHOUSDT",
-   "base": "MORPHO",
-   "kind": "crypto",
-   "entry": 1.689,
-   "stop": 1.5998571428571429,
-   "risk": 0.08914285714285719,
-   "A": 0.02971428571428571,
-   "qty": 35.52397868561279,
-   "t": 1797675658624,
-   "status": "expired",
-   "msgId": 346
-  },
-  {
    "id": "omxub41osmy",
    "sym": "KAVAUSDT",
    "base": "KAVA",
@@ -733,7 +677,7 @@
  "lastBeat": 1797761464080,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T10:21:04.228Z",
+ "last": "2026-12-20T10:25:53.910Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -761,7 +705,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T10:21:04.229Z"
+  "updated": "2026-12-20T10:25:53.910Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
