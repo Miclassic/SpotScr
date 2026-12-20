@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxufeancc6",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2835,
-   "stop": 0.2818071428571428,
-   "risk": 0.0016928571428571626,
-   "A": 0.0005642857142857156,
-   "qty": 211.64021164021165,
-   "t": 1797685273704,
-   "status": "expired",
-   "msgId": 369
-  },
-  {
-   "id": "omxufeancmn",
-   "sym": "ICPUSDT",
-   "base": "ICP",
-   "kind": "crypto",
-   "entry": 1.549,
-   "stop": 1.4967142857142857,
-   "risk": 0.05228571428571427,
-   "A": 0.017428571428571443,
-   "qty": 38.73466752743706,
-   "t": 1797685273704,
-   "status": "expired",
-   "msgId": 371
-  },
-  {
    "id": "omxugmo0xvr",
    "sym": "SKYUSDT",
    "base": "SKY",
@@ -501,7 +473,7 @@
   "KORUBUSDT": 1796310068358,
   "QQQBUSDT": 1796310068358,
   "FETUSDT": 1797717669416,
-  "ARBUSDT": 1797732072089,
+  "ARBUSDT": 1797771675636,
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1797668147850,
   "INTCBUSDT": 1796310068358,
@@ -546,10 +518,10 @@
   "FILUSDT": 1797656742763,
   "BONKUSDT": 1797724880222,
   "LDOUSDT": 1797750079197,
-  "LINKUSDT": 1797675353793,
+  "LINKUSDT": 1797771675636,
   "SKYUSDT": 1797703273294,
   "ADAUSDT": 1797682251811,
-  "EIGENUSDT": 1797746474946,
+  "EIGENUSDT": 1797771675636,
   "CRVUSDT": 1797534085232,
   "VIRTUALUSDT": 1797634881552,
   "BCHUSDT": 1797541274485,
@@ -593,7 +565,7 @@
  "lastBeat": 1797768965503,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T12:55:52.506Z",
+ "last": "2026-12-20T13:01:29.398Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -621,7 +593,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T12:55:52.506Z"
+  "updated": "2026-12-20T13:01:29.399Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
