@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxud92a58x",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 181.1,
-   "stop": 173.4285714285714,
-   "risk": 7.671428571428606,
-   "A": 2.557142857142864,
-   "qty": 0.3313086692435119,
-   "t": 1797681670349,
-   "status": "expired",
-   "msgId": 358
-  },
-  {
-   "id": "omxud92a5qk",
-   "sym": "SKYUSDT",
-   "base": "SKY",
-   "kind": "crypto",
-   "entry": 0.04745,
-   "stop": 0.04530714285714286,
-   "risk": 0.002142857142857141,
-   "A": 0.000714285714285713,
-   "qty": 1264.4889357218124,
-   "t": 1797681670349,
-   "status": "expired",
-   "msgId": 360
-  },
-  {
-   "id": "omxud92a5zb",
-   "sym": "WLFIUSDT",
-   "base": "WLFI",
-   "kind": "crypto",
-   "entry": 0.0073,
-   "stop": 0.006721428571428572,
-   "risk": 0.0005785714285714283,
-   "A": 0.00019285714285714276,
-   "qty": 8219.17808219178,
-   "t": 1797681670349,
-   "status": "expired",
-   "msgId": 361
-  },
-  {
    "id": "omxufeancc6",
    "sym": "TRXUSDT",
    "base": "TRX",
@@ -635,7 +593,7 @@
  "lastBeat": 1797765065462,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T11:55:57.180Z",
+ "last": "2026-12-20T12:01:30.508Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -663,7 +621,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T11:55:57.180Z"
+  "updated": "2026-12-20T12:01:30.508Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
