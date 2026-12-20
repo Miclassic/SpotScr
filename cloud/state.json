@@ -130,62 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxultp2c6u",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 182.2,
-   "stop": 173.92857142857142,
-   "risk": 8.271428571428572,
-   "A": 2.7571428571428607,
-   "qty": 0.32930845225027444,
-   "t": 1797696069924,
-   "status": "expired",
-   "msgId": 387
-  },
-  {
-   "id": "omxultp2c8j",
-   "sym": "WLFIUSDT",
-   "base": "WLFI",
-   "kind": "crypto",
-   "entry": 0.0075,
-   "stop": 0.006878571428571428,
-   "risk": 0.0006214285714285714,
-   "A": 0.00020714285714285707,
-   "qty": 8000,
-   "t": 1797696069924,
-   "status": "expired",
-   "msgId": 393
-  },
-  {
-   "id": "omxultp2cij",
-   "sym": "FLOKIUSDT",
-   "base": "FLOKI",
-   "kind": "crypto",
-   "entry": 0.00001668,
-   "stop": 0.00001599,
-   "risk": 6.899999999999985e-7,
-   "A": 2.299999999999995e-7,
-   "qty": 3597122.3021582733,
-   "t": 1797696069924,
-   "status": "expired",
-   "msgId": 394
-  },
-  {
-   "id": "omxultp2cwk",
-   "sym": "JSTUSDT",
-   "base": "JST",
-   "kind": "crypto",
-   "entry": 0.16384,
-   "stop": 0.16039000000000003,
-   "risk": 0.003449999999999981,
-   "A": 0.0011499999999999963,
-   "qty": 366.21093749999994,
-   "t": 1797696069924,
-   "status": "expired",
-   "msgId": 397
-  },
-  {
    "id": "omxuuec3bnt",
    "sym": "PYTHUSDT",
    "base": "PYTH",
@@ -621,7 +565,7 @@
  "lastBeat": 1797780360557,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T15:55:54.805Z",
+ "last": "2026-12-20T16:01:25.294Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -649,7 +593,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T15:55:54.805Z"
+  "updated": "2026-12-20T16:01:25.294Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
