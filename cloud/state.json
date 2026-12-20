@@ -130,76 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxuyonc8ez",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.002923,
-   "stop": 0.0028233571428571426,
-   "risk": 0.00009964285714285717,
-   "A": 0.00003321428571428566,
-   "qty": 20526.855969893946,
-   "t": 1797717669416,
-   "status": "expired",
-   "msgId": 422
-  },
-  {
-   "id": "omxuyonc8ep",
-   "sym": "GRAMUSDT",
-   "base": "GRAM",
-   "kind": "crypto",
-   "entry": 0.772,
-   "stop": 0.7475714285714286,
-   "risk": 0.024428571428571466,
-   "A": 0.00814285714285715,
-   "qty": 77.720207253886,
-   "t": 1797717669416,
-   "status": "expired",
-   "msgId": 423
-  },
-  {
-   "id": "omxuyonc8aj",
-   "sym": "INJUSDT",
-   "base": "INJ",
-   "kind": "crypto",
-   "entry": 5.201,
-   "stop": 5.053571428571428,
-   "risk": 0.1474285714285717,
-   "A": 0.04914285714285725,
-   "qty": 11.536243030186503,
-   "t": 1797717669416,
-   "status": "expired",
-   "msgId": 424
-  },
-  {
-   "id": "omxuyonc8fn",
-   "sym": "ICPUSDT",
-   "base": "ICP",
-   "kind": "crypto",
-   "entry": 1.589,
-   "stop": 1.5354285714285714,
-   "risk": 0.0535714285714286,
-   "A": 0.017857142857142887,
-   "qty": 37.75959723096287,
-   "t": 1797717669416,
-   "status": "expired",
-   "msgId": 425
-  },
-  {
-   "id": "omxuyonc839",
-   "sym": "EIGENUSDT",
-   "base": "EIGEN",
-   "kind": "crypto",
-   "entry": 0.0839,
-   "stop": 0.07762142857142856,
-   "risk": 0.006278571428571439,
-   "A": 0.002092857142857144,
-   "qty": 715.1370679380215,
-   "t": 1797717669416,
-   "status": "expired",
-   "msgId": 426
-  },
-  {
    "id": "omxuzx1eyt5",
    "sym": "PENDLEUSDT",
    "base": "PENDLE",
@@ -579,7 +509,7 @@
  "lastBeat": 1797802862168,
  "started": true,
  "src": "binance",
- "last": "2026-12-20T21:55:57.690Z",
+ "last": "2026-12-20T22:01:24.069Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -607,7 +537,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-20T21:55:57.690Z"
+  "updated": "2026-12-20T22:01:24.069Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
