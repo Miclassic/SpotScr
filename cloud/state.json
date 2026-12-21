@@ -381,10 +381,10 @@
   "BIGTIMEUSDT": 1797818149498
  },
  "tgOffset": 220602619,
- "lastBeat": 1797825689515,
+ "lastBeat": 1797829555263,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T05:01:27.130Z",
+ "last": "2026-12-21T05:05:55.855Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -412,7 +412,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T05:01:27.130Z"
+  "updated": "2026-12-21T05:05:55.855Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
