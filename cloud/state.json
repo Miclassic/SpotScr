@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxvm9h4yj4",
-   "sym": "MORPHOUSDT",
-   "base": "MORPHO",
-   "kind": "crypto",
-   "entry": 1.759,
-   "stop": 1.6833571428571428,
-   "risk": 0.07564285714285712,
-   "A": 0.025214285714285713,
-   "qty": 34.11028993746447,
-   "t": 1797757272322,
-   "status": "expired",
-   "msgId": 485
-  },
-  {
    "id": "omxvwzcc6sh",
    "sym": "SOLUSDT",
    "base": "SOL",
@@ -384,7 +370,7 @@
  "lastBeat": 1797841262269,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T08:55:53.727Z",
+ "last": "2026-12-21T09:01:30.292Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -412,7 +398,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T08:55:53.728Z"
+  "updated": "2026-12-21T09:01:30.293Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
