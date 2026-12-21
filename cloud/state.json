@@ -128,22 +128,7 @@
    "note": "v114 терминал"
   }
  ],
- "offers": [
-  {
-   "id": "omxwcoo33o0",
-   "sym": "PHAUSDT",
-   "base": "PHA",
-   "kind": "crypto",
-   "entry": 0.0303,
-   "stop": 0.027600000000000003,
-   "risk": 0.0026999999999999975,
-   "A": 0.0008999999999999992,
-   "qty": 1980.19801980198,
-   "t": 1797801651183,
-   "status": "expired",
-   "msgId": 537
-  }
- ],
+ "offers": [],
  "cool": {
   "CKBUSDT": 1796310068358,
   "ZECUSDT": 1796310068358,
@@ -259,7 +244,7 @@
  "lastBeat": 1797886275094,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T21:16:02.909Z",
+ "last": "2026-12-21T21:21:08.534Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -287,7 +272,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T21:16:02.909Z"
+  "updated": "2026-12-21T21:21:08.534Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
