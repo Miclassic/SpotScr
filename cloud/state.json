@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxw3f53uku",
-   "sym": "ASTERUSDT",
-   "base": "ASTER",
-   "kind": "crypto",
-   "entry": 0.4119,
-   "stop": 0.3983357142857143,
-   "risk": 0.013564285714285695,
-   "A": 0.0045214285714285695,
-   "qty": 145.66642388929353,
-   "t": 1797786090138,
-   "status": "expired",
-   "msgId": 528
-  },
-  {
    "id": "omxw9aq3hqv",
    "sym": "PHAUSDT",
    "base": "PHA",
@@ -287,7 +273,7 @@
  "lastBeat": 1797871564982,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T17:01:32.796Z",
+ "last": "2026-12-21T17:05:59.922Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -315,7 +301,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T17:01:32.796Z"
+  "updated": "2026-12-21T17:05:59.922Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
