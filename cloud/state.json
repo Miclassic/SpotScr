@@ -433,13 +433,14 @@
   "GRAMUSDT": 1797775275318,
   "BTCUSDT": 1797775275318,
   "CELOUSDT": 1797724880222,
-  "EGLDUSDT": 1797753679078
+  "EGLDUSDT": 1797753679078,
+  "BIGTIMEUSDT": 1797818149498
  },
  "tgOffset": 220602619,
- "lastBeat": 1797814269440,
+ "lastBeat": 1797818159758,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T01:51:00.658Z",
+ "last": "2026-12-21T01:56:00.033Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -467,7 +468,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T01:51:00.658Z"
+  "updated": "2026-12-21T01:56:00.033Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
