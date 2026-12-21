@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxv54b3t1h",
-   "sym": "HYPEUSDT",
-   "base": "HYPE",
-   "kind": "crypto",
-   "entry": 67.08,
-   "stop": 65.22857142857144,
-   "risk": 1.8514285714285563,
-   "A": 0.6171428571428541,
-   "qty": 0.8944543828264758,
-   "t": 1797728477753,
-   "status": "expired",
-   "msgId": 460
-  },
-  {
    "id": "omxv9ejz391",
    "sym": "ARBUSDT",
    "base": "ARB",
@@ -453,7 +439,7 @@
  "lastBeat": 1797814269440,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T01:01:22.855Z",
+ "last": "2026-12-21T01:05:58.351Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -481,7 +467,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T01:01:22.856Z"
+  "updated": "2026-12-21T01:05:58.351Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
