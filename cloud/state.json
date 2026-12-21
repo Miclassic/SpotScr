@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxv9ejz391",
-   "sym": "ARBUSDT",
-   "base": "ARB",
-   "kind": "crypto",
-   "entry": 0.1137,
-   "stop": 0.10939285714285714,
-   "risk": 0.004307142857142857,
-   "A": 0.0014357142857142843,
-   "qty": 527.7044854881267,
-   "t": 1797735674271,
-   "status": "expired",
-   "msgId": 468
-  },
-  {
-   "id": "omxv9ejz3ox",
-   "sym": "EGLDUSDT",
-   "base": "EGLD",
-   "kind": "crypto",
-   "entry": 2.62,
-   "stop": 2.4734285714285718,
-   "risk": 0.14657142857142835,
-   "A": 0.04885714285714281,
-   "qty": 22.900763358778626,
-   "t": 1797735674271,
-   "status": "expired",
-   "msgId": 469
-  },
-  {
    "id": "omxvcs0t4kq",
    "sym": "ARBUSDT",
    "base": "ARB",
@@ -351,7 +323,7 @@
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1797668147850,
   "INTCBUSDT": 1796310068358,
-  "HYPEUSDT": 1797796880224,
+  "HYPEUSDT": 1797822076825,
   "NBISBUSDT": 1796320860822,
   "ETHFIUSDT": 1797775275318,
   "BOMEUSDT": 1797642075282,
@@ -440,7 +412,7 @@
  "lastBeat": 1797821760981,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T02:56:01.483Z",
+ "last": "2026-12-21T03:01:26.936Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -468,7 +440,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T02:56:01.483Z"
+  "updated": "2026-12-21T03:01:26.936Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
