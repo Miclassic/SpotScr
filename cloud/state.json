@@ -130,90 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omxvwzcc6sh",
-   "sym": "SOLUSDT",
-   "base": "SOL",
-   "kind": "crypto",
-   "entry": 61.29,
-   "stop": 59.82214285714286,
-   "risk": 1.4678571428571416,
-   "A": 0.4892857142857134,
-   "qty": 0.9789525208027411,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 498
-  },
-  {
-   "id": "omxvwzcc6lp",
-   "sym": "DOGEUSDT",
-   "base": "DOGE",
-   "kind": "crypto",
-   "entry": 0.05076,
-   "stop": 0.04947857142857143,
-   "risk": 0.0012814285714285722,
-   "A": 0.00042714285714285657,
-   "qty": 1182.033096926714,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 502
-  },
-  {
-   "id": "omxvwzcc6zz",
-   "sym": "ARBUSDT",
-   "base": "ARB",
-   "kind": "crypto",
-   "entry": 0.1168,
-   "stop": 0.11086428571428572,
-   "risk": 0.00593571428571428,
-   "A": 0.0019785714285714268,
-   "qty": 513.6986301369863,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 506
-  },
-  {
-   "id": "omxvwzcc6bt",
-   "sym": "LINKUSDT",
-   "base": "LINK",
-   "kind": "crypto",
-   "entry": 8.025,
-   "stop": 7.875000000000001,
-   "risk": 0.14999999999999947,
-   "A": 0.04999999999999995,
-   "qty": 7.4766355140186915,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 507
-  },
-  {
-   "id": "omxvwzcc6wt",
-   "sym": "BCHUSDT",
-   "base": "BCH",
-   "kind": "crypto",
-   "entry": 188,
-   "stop": 183.22142857142856,
-   "risk": 4.778571428571439,
-   "A": 1.5928571428571456,
-   "qty": 0.3191489361702128,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 508
-  },
-  {
-   "id": "omxvwzcc68i",
-   "sym": "AAVEUSDT",
-   "base": "AAVE",
-   "kind": "crypto",
-   "entry": 96.96,
-   "stop": 95.00357142857143,
-   "risk": 1.9564285714285603,
-   "A": 0.6521428571428558,
-   "qty": 0.6188118811881188,
-   "t": 1797775275318,
-   "status": "expired",
-   "msgId": 510
-  },
-  {
    "id": "omxw3f53uku",
    "sym": "ASTERUSDT",
    "base": "ASTER",
@@ -371,7 +287,7 @@
  "lastBeat": 1797860156062,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T13:56:00.674Z",
+ "last": "2026-12-21T14:01:39.327Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -399,7 +315,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T13:56:00.674Z"
+  "updated": "2026-12-21T14:01:39.327Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
