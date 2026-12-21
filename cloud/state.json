@@ -368,10 +368,10 @@
   "CATIUSDT": 1797847852141
  },
  "tgOffset": 220602619,
- "lastBeat": 1797852364979,
+ "lastBeat": 1797856286382,
  "started": true,
  "src": "binance",
- "last": "2026-12-21T12:26:01.309Z",
+ "last": "2026-12-21T12:31:27.091Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -399,7 +399,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-21T12:26:01.309Z"
+  "updated": "2026-12-21T12:31:27.091Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
