@@ -231,7 +231,7 @@
   "ARUSDT": 1797775275318,
   "BNBUSDT": 1797912079394,
   "ICPUSDT": 1797714072606,
-  "PENDLEUSDT": 1797714072606,
+  "PENDLEUSDT": 1797940881803,
   "STXUSDT": 1797714344654,
   "GRAMUSDT": 1797775275318,
   "BTCUSDT": 1797775275318,
@@ -245,7 +245,7 @@
  "lastBeat": 1797939663473,
  "started": true,
  "src": "binance",
- "last": "2026-12-22T11:56:00.379Z",
+ "last": "2026-12-22T12:01:34.591Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -273,7 +273,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-22T11:56:00.379Z"
+  "updated": "2026-12-22T12:01:34.591Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
