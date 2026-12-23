@@ -453,7 +453,7 @@
   "ETHUSDT": 1797775275318,
   "QNTUSDT": 1797775275318,
   "TIAUSDT": 1797663943647,
-  "WLDUSDT": 1797915674184,
+  "WLDUSDT": 1798045277979,
   "RENDERUSDT": 1797717669416,
   "PENGUUSDT": 1797671141180,
   "JUPUSDT": 1797775275318,
@@ -484,7 +484,7 @@
  "lastBeat": 1798044678890,
  "started": true,
  "src": "binance",
- "last": "2026-12-23T16:55:59.919Z",
+ "last": "2026-12-23T17:01:31.569Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -512,7 +512,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-23T16:55:59.919Z"
+  "updated": "2026-12-23T17:01:31.569Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
