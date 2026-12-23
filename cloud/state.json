@@ -425,10 +425,10 @@
   "PHAUSDT": 1798056094933
  },
  "tgOffset": 220602619,
- "lastBeat": 1798063562612,
+ "lastBeat": 1798067173157,
  "started": true,
  "src": "binance",
- "last": "2026-12-23T23:01:44.582Z",
+ "last": "2026-12-23T23:06:13.816Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -456,7 +456,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-23T23:01:44.582Z"
+  "updated": "2026-12-23T23:06:13.816Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
