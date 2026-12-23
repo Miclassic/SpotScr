@@ -408,6 +408,20 @@
    "t": 1798048881147,
    "status": "expired",
    "msgId": 615
+  },
+  {
+   "id": "omy0k6a51m",
+   "sym": "PUMPUSDT",
+   "base": "PUMP",
+   "kind": "crypto",
+   "entry": 0.00284,
+   "stop": 0.0026880714285714286,
+   "risk": 0.00015192857142857152,
+   "A": 0.00005064285714285714,
+   "qty": 21126.76056338028,
+   "t": 1798056094933,
+   "status": "open",
+   "msgId": 620
   }
  ],
  "cool": {
@@ -520,13 +534,13 @@
   "EGLDUSDT": 1797994883372,
   "BIGTIMEUSDT": 1797818149498,
   "CATIUSDT": 1797976885480,
-  "PHAUSDT": 1798023678766
+  "PHAUSDT": 1798056094933
  },
  "tgOffset": 220602619,
  "lastBeat": 1798055758318,
  "started": true,
  "src": "binance",
- "last": "2026-12-23T19:55:58.846Z",
+ "last": "2026-12-23T20:01:46.536Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -554,7 +568,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-23T19:55:58.846Z"
+  "updated": "2026-12-23T20:01:46.536Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
