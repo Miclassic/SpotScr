@@ -310,6 +310,20 @@
    "t": 1798002082073,
    "status": "expired",
    "msgId": 584
+  },
+  {
+   "id": "omxzsaw1ott",
+   "sym": "TRXUSDT",
+   "base": "TRX",
+   "kind": "crypto",
+   "entry": 0.2846,
+   "stop": 0.28155714285714284,
+   "risk": 0.0030428571428571805,
+   "A": 0.0010142857142857176,
+   "qty": 210.82220660576246,
+   "t": 1798009280700,
+   "status": "open",
+   "msgId": 590
   }
  ],
  "cool": {
@@ -428,7 +442,7 @@
  "lastBeat": 1798006879932,
  "started": true,
  "src": "binance",
- "last": "2026-12-23T06:55:54.111Z",
+ "last": "2026-12-23T07:01:30.839Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -456,7 +470,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-23T06:55:54.111Z"
+  "updated": "2026-12-23T07:01:30.840Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
