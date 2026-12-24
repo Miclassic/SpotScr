@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy0mb5ccje",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 169,
-   "stop": 162.37857142857143,
-   "risk": 6.621428571428567,
-   "A": 2.2071428571428555,
-   "qty": 0.35502958579881655,
-   "t": 1798059681228,
-   "status": "expired",
-   "msgId": 622
-  },
-  {
-   "id": "omy0mb5ccfv",
-   "sym": "MORPHOUSDT",
-   "base": "MORPHO",
-   "kind": "crypto",
-   "entry": 1.599,
-   "stop": 1.5362142857142855,
-   "risk": 0.06278571428571444,
-   "A": 0.020928571428571456,
-   "qty": 37.5234521575985,
-   "t": 1798059681228,
-   "status": "expired",
-   "msgId": 623
-  },
-  {
-   "id": "omy0mb5ccpa",
-   "sym": "VIRTUALUSDT",
-   "base": "VIRTUAL",
-   "kind": "crypto",
-   "entry": 0.3116,
-   "stop": 0.2960642857142857,
-   "risk": 0.015535714285714264,
-   "A": 0.005178571428571421,
-   "qty": 192.55455712451862,
-   "t": 1798059681228,
-   "status": "expired",
-   "msgId": 624
-  },
-  {
    "id": "omy0qlovoyu",
    "sym": "OPUSDT",
    "base": "OP",
@@ -1103,7 +1061,7 @@
  "lastBeat": 1798142757989,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T21:01:26.435Z",
+ "last": "2026-12-24T21:05:56.426Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1131,7 +1089,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T21:01:26.435Z"
+  "updated": "2026-12-24T21:05:56.426Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
