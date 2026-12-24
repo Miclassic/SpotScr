@@ -1058,10 +1058,10 @@
   "ATOMUSDT": 1798124477396
  },
  "tgOffset": 220602619,
- "lastBeat": 1798146667081,
+ "lastBeat": 1798150565313,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T22:11:01.909Z",
+ "last": "2026-12-24T22:16:05.832Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1089,7 +1089,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T22:11:01.909Z"
+  "updated": "2026-12-24T22:16:05.832Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
