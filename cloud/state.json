@@ -991,7 +991,7 @@
   "PYTHUSDT": 1797721283310,
   "RAYUSDT": 1798116357963,
   "SHIBUSDT": 1797671141180,
-  "ORDIUSDT": 1797548471195,
+  "ORDIUSDT": 1798125656048,
   "APTUSDT": 1798124477396,
   "BIOUSDT": 1797665466811,
   "ZILUSDT": 1798116357963,
@@ -1033,7 +1033,7 @@
  "lastBeat": 1798123874834,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T15:16:16.294Z",
+ "last": "2026-12-24T15:21:09.028Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1061,7 +1061,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T15:16:16.294Z"
+  "updated": "2026-12-24T15:21:09.028Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
