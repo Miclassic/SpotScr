@@ -450,6 +450,20 @@
    "t": 1798086947148,
    "status": "open",
    "msgId": 667
+  },
+  {
+   "id": "omy13gbdxys",
+   "sym": "XRPUSDT",
+   "base": "XRP",
+   "kind": "crypto",
+   "entry": 0.7815,
+   "stop": 0.7642714285714286,
+   "risk": 0.01722857142857137,
+   "A": 0.0057428571428571286,
+   "qty": 76.77543186180422,
+   "t": 1798088475813,
+   "status": "open",
+   "msgId": 669
   }
  ],
  "cool": {
@@ -569,7 +583,7 @@
  "lastBeat": 1798086355701,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T04:55:53.322Z",
+ "last": "2026-12-24T05:01:30.743Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -597,7 +611,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T04:55:53.322Z"
+  "updated": "2026-12-24T05:01:30.743Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
