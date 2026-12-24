@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy0bleliwc",
-   "sym": "PHAUSDT",
-   "base": "PHA",
-   "kind": "crypto",
-   "entry": 0.0281,
-   "stop": 0.026792857142857143,
-   "risk": 0.0013071428571428574,
-   "A": 0.0004357142857142861,
-   "qty": 2135.2313167259786,
-   "t": 1798041684006,
-   "status": "expired",
-   "msgId": 606
-  },
-  {
    "id": "omy0eytajum",
    "sym": "PHAUSDT",
    "base": "PHA",
@@ -1014,7 +1000,7 @@
   "EIGENUSDT": 1798104669327,
   "CRVUSDT": 1798110956753,
   "VIRTUALUSDT": 1798122056180,
-  "BCHUSDT": 1798106481804,
+  "BCHUSDT": 1798128097972,
   "SEIUSDT": 1798114253876,
   "PYTHUSDT": 1797721283310,
   "RAYUSDT": 1798116357963,
@@ -1061,7 +1047,7 @@
  "lastBeat": 1798127764193,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T15:56:04.586Z",
+ "last": "2026-12-24T16:01:46.948Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1089,7 +1075,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T15:56:04.586Z"
+  "updated": "2026-12-24T16:01:46.948Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
