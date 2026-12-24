@@ -520,7 +520,7 @@
   "BIOUSDT": 1797665466811,
   "ZILUSDT": 1798066891572,
   "KAVAUSDT": 1797683743819,
-  "ETHUSDT": 1798063280521,
+  "ETHUSDT": 1798085154237,
   "QNTUSDT": 1797775275318,
   "TIAUSDT": 1797663943647,
   "WLDUSDT": 1798045277979,
@@ -555,7 +555,7 @@
  "lastBeat": 1798082474659,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T04:01:26.538Z",
+ "last": "2026-12-24T04:06:03.299Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -583,7 +583,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T04:01:26.539Z"
+  "updated": "2026-12-24T04:06:03.299Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
