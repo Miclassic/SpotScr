@@ -805,10 +805,10 @@
   "ZECUSDT": 1798092080420
  },
  "tgOffset": 220602619,
- "lastBeat": 1798104965558,
+ "lastBeat": 1798108864305,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T10:35:54.765Z",
+ "last": "2026-12-24T10:41:04.952Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -836,7 +836,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T10:35:54.765Z"
+  "updated": "2026-12-24T10:41:04.952Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
