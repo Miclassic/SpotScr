@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy0fvny3g",
-   "sym": "WLDUSDT",
-   "base": "WLD",
-   "kind": "crypto",
-   "entry": 0.265,
-   "stop": 0.24905714285714287,
-   "risk": 0.015942857142857148,
-   "A": 0.005314285714285718,
-   "qty": 226.41509433962264,
-   "t": 1798048881147,
-   "status": "expired",
-   "msgId": 614
-  },
-  {
-   "id": "omy0fvny3c7",
-   "sym": "VIRTUALUSDT",
-   "base": "VIRTUAL",
-   "kind": "crypto",
-   "entry": 0.3084,
-   "stop": 0.2946642857142857,
-   "risk": 0.013735714285714296,
-   "A": 0.004578571428571424,
-   "qty": 194.55252918287937,
-   "t": 1798048881147,
-   "status": "expired",
-   "msgId": 615
-  },
-  {
    "id": "omy0k6a51m",
    "sym": "PUMPUSDT",
    "base": "PUMP",
@@ -1128,10 +1100,10 @@
   "ATOMUSDT": 1798124477396
  },
  "tgOffset": 220602619,
- "lastBeat": 1798131694933,
+ "lastBeat": 1798135553657,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T18:01:27.638Z",
+ "last": "2026-12-24T18:05:54.302Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1159,7 +1131,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T18:01:27.638Z"
+  "updated": "2026-12-24T18:05:54.303Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
