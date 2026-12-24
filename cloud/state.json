@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy055uxctq",
-   "sym": "ASTERUSDT",
-   "base": "ASTER",
-   "kind": "crypto",
-   "entry": 0.4077,
-   "stop": 0.39484285714285716,
-   "risk": 0.012857142857142845,
-   "A": 0.004285714285714277,
-   "qty": 147.16703458425312,
-   "t": 1798030880976,
-   "status": "expired",
-   "msgId": 601
-  },
-  {
-   "id": "omy055uxc9p",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.008602,
-   "stop": 0.008008857142857144,
-   "risk": 0.0005931428571428563,
-   "A": 0.00019771428571428568,
-   "qty": 6975.122064636131,
-   "t": 1798030880976,
-   "status": "expired",
-   "msgId": 602
-  },
-  {
    "id": "omy0bleliwc",
    "sym": "PHAUSDT",
    "base": "PHA",
@@ -953,7 +925,7 @@
   "CELOUSDT": 1797724880222,
   "EGLDUSDT": 1798102878255,
   "BIGTIMEUSDT": 1797818149498,
-  "CATIUSDT": 1797976885480,
+  "CATIUSDT": 1798117548414,
   "PHAUSDT": 1798056094933,
   "JTOUSDT": 1798117279969,
   "ZECUSDT": 1798117279969
@@ -962,7 +934,7 @@
  "lastBeat": 1798116373761,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T13:01:34.008Z",
+ "last": "2026-12-24T13:05:57.528Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -990,7 +962,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T13:01:34.009Z"
+  "updated": "2026-12-24T13:05:57.528Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
