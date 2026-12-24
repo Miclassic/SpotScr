@@ -870,6 +870,48 @@
    "t": 1798123865189,
    "status": "open",
    "msgId": 774
+  },
+  {
+   "id": "omy1ovydw97",
+   "sym": "SOLUSDT",
+   "base": "SOL",
+   "kind": "crypto",
+   "entry": 61.05,
+   "stop": 59.67642857142857,
+   "risk": 1.3735714285714238,
+   "A": 0.4578571428571411,
+   "qty": 0.9828009828009828,
+   "t": 1798124477396,
+   "status": "open",
+   "msgId": 776
+  },
+  {
+   "id": "omy1ovydw7j",
+   "sym": "ZECUSDT",
+   "base": "ZEC",
+   "kind": "crypto",
+   "entry": 769.5,
+   "stop": 725.25,
+   "risk": 44.25,
+   "A": 14.749999999999991,
+   "qty": 0.07797270955165692,
+   "t": 1798124477396,
+   "status": "open",
+   "msgId": 777
+  },
+  {
+   "id": "omy1ovydwx3",
+   "sym": "XRPUSDT",
+   "base": "XRP",
+   "kind": "crypto",
+   "entry": 0.8115,
+   "stop": 0.7910357142857143,
+   "risk": 0.020464285714285713,
+   "A": 0.006821428571428574,
+   "qty": 73.93715341959334,
+   "t": 1798124477396,
+   "status": "open",
+   "msgId": 778
   }
  ],
  "cool": {
@@ -924,14 +966,14 @@
   "DOTUSDT": 1797775559108,
   "LSKUSDT": 1797512473650,
   "LITUSDT": 1797259546982,
-  "MONUSDT": 1798099279070,
+  "MONUSDT": 1798124477396,
   "CFXUSDT": 1797555672448,
   "FRAXUSDT": 1797976885480,
   "TRUMPUSDT": 1797670871732,
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798109156519,
   "NOTUSDT": 1797840089973,
-  "PUMPUSDT": 1798092080420,
+  "PUMPUSDT": 1798124477396,
   "UNIUSDT": 1798106481804,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798110079481,
@@ -950,7 +992,7 @@
   "RAYUSDT": 1798116357963,
   "SHIBUSDT": 1797671141180,
   "ORDIUSDT": 1797548471195,
-  "APTUSDT": 1797674746778,
+  "APTUSDT": 1798124477396,
   "BIOUSDT": 1797665466811,
   "ZILUSDT": 1798116357963,
   "KAVAUSDT": 1797683743819,
@@ -982,15 +1024,16 @@
   "EGLDUSDT": 1798102878255,
   "BIGTIMEUSDT": 1797818149498,
   "CATIUSDT": 1798117548414,
-  "PHAUSDT": 1798056094933,
+  "PHAUSDT": 1798124477396,
   "JTOUSDT": 1798117279969,
-  "ZECUSDT": 1798117279969
+  "ZECUSDT": 1798117279969,
+  "ATOMUSDT": 1798124477396
  },
  "tgOffset": 220602619,
  "lastBeat": 1798123874834,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T14:55:58.446Z",
+ "last": "2026-12-24T15:01:33.081Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1018,7 +1061,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T14:55:58.446Z"
+  "updated": "2026-12-24T15:01:33.081Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
