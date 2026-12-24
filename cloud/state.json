@@ -468,10 +468,10 @@
   "JTOUSDT": 1798070487671
  },
  "tgOffset": 220602619,
- "lastBeat": 1798071067163,
+ "lastBeat": 1798074970616,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T01:11:04.010Z",
+ "last": "2026-12-24T01:16:11.093Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -499,7 +499,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T01:11:04.010Z"
+  "updated": "2026-12-24T01:16:11.093Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
