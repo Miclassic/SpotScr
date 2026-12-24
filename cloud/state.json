@@ -752,7 +752,7 @@
   "PUMPUSDT": 1798092080420,
   "UNIUSDT": 1798106481804,
   "AVAXUSDT": 1797660357071,
-  "ASTERUSDT": 1798030880976,
+  "ASTERUSDT": 1798110079481,
   "FILUSDT": 1798092080420,
   "BONKUSDT": 1798095679170,
   "LDOUSDT": 1798095679170,
@@ -808,7 +808,7 @@
  "lastBeat": 1798108864305,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T10:55:58.287Z",
+ "last": "2026-12-24T11:01:32.097Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -836,7 +836,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T10:55:58.287Z"
+  "updated": "2026-12-24T11:01:32.097Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
