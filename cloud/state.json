@@ -352,6 +352,20 @@
    "t": 1798070487671,
    "status": "expired",
    "msgId": 647
+  },
+  {
+   "id": "omy0x114lf9",
+   "sym": "LINKUSDT",
+   "base": "LINK",
+   "kind": "crypto",
+   "entry": 7.769,
+   "stop": 7.543571428571428,
+   "risk": 0.22542857142857198,
+   "A": 0.07514285714285743,
+   "qty": 7.723001673317029,
+   "t": 1798077684981,
+   "status": "open",
+   "msgId": 652
   }
  ],
  "cool": {
@@ -425,7 +439,7 @@
   "ADAUSDT": 1797775275318,
   "EIGENUSDT": 1798059681228,
   "CRVUSDT": 1797969680445,
-  "VIRTUALUSDT": 1798054547989,
+  "VIRTUALUSDT": 1798077684981,
   "BCHUSDT": 1797541274485,
   "SEIUSDT": 1798070487671,
   "PYTHUSDT": 1797721283310,
@@ -459,7 +473,7 @@
   "PENDLEUSDT": 1797973279178,
   "STXUSDT": 1797714344654,
   "GRAMUSDT": 1797775275318,
-  "BTCUSDT": 1797775275318,
+  "BTCUSDT": 1798077684981,
   "CELOUSDT": 1797724880222,
   "EGLDUSDT": 1797994883372,
   "BIGTIMEUSDT": 1797818149498,
@@ -471,7 +485,7 @@
  "lastBeat": 1798074970616,
  "started": true,
  "src": "binance",
- "last": "2026-12-24T01:56:05.965Z",
+ "last": "2026-12-24T02:01:35.868Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -499,7 +513,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-24T01:56:05.965Z"
+  "updated": "2026-12-24T02:01:35.869Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
