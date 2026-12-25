@@ -130,76 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1gnot56c",
-   "sym": "ZILUSDT",
-   "base": "ZIL",
-   "kind": "crypto",
-   "entry": 0.001262,
-   "stop": 0.001063571428571429,
-   "risk": 0.0001984285714285712,
-   "A": 0.0000661428571428571,
-   "qty": 47543.58161648177,
-   "t": 1798110654809,
-   "status": "expired",
-   "msgId": 731
-  },
-  {
-   "id": "omy1gnot5cw",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.008728,
-   "stop": 0.008299857142857142,
-   "risk": 0.00042814285714285784,
-   "A": 0.00014271428571428608,
-   "qty": 6874.427131072411,
-   "t": 1798110654809,
-   "status": "expired",
-   "msgId": 732
-  },
-  {
-   "id": "omy1gnot58q",
-   "sym": "OPUSDT",
-   "base": "OP",
-   "kind": "crypto",
-   "entry": 0.0663,
-   "stop": 0.0644142857142857,
-   "risk": 0.0018857142857142961,
-   "A": 0.0006285714285714297,
-   "qty": 904.9773755656109,
-   "t": 1798110654809,
-   "status": "expired",
-   "msgId": 733
-  },
-  {
-   "id": "omy1gnot5tm",
-   "sym": "VIRTUALUSDT",
-   "base": "VIRTUAL",
-   "kind": "crypto",
-   "entry": 0.3201,
-   "stop": 0.3074571428571429,
-   "risk": 0.012642857142857122,
-   "A": 0.00421428571428571,
-   "qty": 187.44142455482663,
-   "t": 1798110654809,
-   "status": "expired",
-   "msgId": 734
-  },
-  {
-   "id": "omy1gnot5mc",
-   "sym": "RAYUSDT",
-   "base": "RAY",
-   "kind": "crypto",
-   "entry": 1.3137,
-   "stop": 1.2686785714285715,
-   "risk": 0.045021428571428546,
-   "A": 0.01500714285714287,
-   "qty": 45.67252797442338,
-   "t": 1798110654809,
-   "status": "expired",
-   "msgId": 735
-  },
-  {
    "id": "omy1hwr7vb8",
    "sym": "PENDLEUSDT",
    "base": "PENDLE",
@@ -1036,7 +966,7 @@
  "lastBeat": 1798195871096,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T11:11:00.279Z",
+ "last": "2026-12-25T11:16:05.799Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1064,7 +994,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T11:11:00.279Z"
+  "updated": "2026-12-25T11:16:05.799Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
