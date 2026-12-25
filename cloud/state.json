@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy17qpj6sd",
-   "sym": "INJUSDT",
-   "base": "INJ",
-   "kind": "crypto",
-   "entry": 5.083,
-   "stop": 4.9130714285714285,
-   "risk": 0.16992857142857165,
-   "A": 0.05664285714285728,
-   "qty": 11.804052724768837,
-   "t": 1798095679170,
-   "status": "expired",
-   "msgId": 691
-  },
-  {
    "id": "omy19vv8evn",
    "sym": "ETHUSDT",
    "base": "ETH",
@@ -993,7 +979,7 @@
  "lastBeat": 1798180561485,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T07:01:26.329Z",
+ "last": "2026-12-25T07:05:51.703Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1021,7 +1007,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T07:01:26.329Z"
+  "updated": "2026-12-25T07:05:51.703Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
