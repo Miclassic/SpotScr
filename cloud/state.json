@@ -660,6 +660,20 @@
    "t": 1798221677420,
    "status": "open",
    "msgId": 943
+  },
+  {
+   "id": "omy3cwfny5d",
+   "sym": "JSTUSDT",
+   "base": "JST",
+   "kind": "crypto",
+   "entry": 0.17155,
+   "stop": 0.168085,
+   "risk": 0.003464999999999996,
+   "A": 0.0011550000000000013,
+   "qty": 349.7522588166715,
+   "t": 1798225276750,
+   "status": "open",
+   "msgId": 945
   }
  ],
  "cool": {
@@ -785,7 +799,7 @@
  "lastBeat": 1798221957602,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T18:56:07.547Z",
+ "last": "2026-12-25T19:01:26.670Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -813,7 +827,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T18:56:07.547Z"
+  "updated": "2026-12-25T19:01:26.671Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
