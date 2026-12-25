@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1eijzbqh",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 763.8,
-   "stop": 722.0357142857142,
-   "risk": 41.764285714285734,
-   "A": 13.921428571428562,
-   "qty": 0.07855459544383347,
-   "t": 1798107056039,
-   "status": "expired",
-   "msgId": 725
-  },
-  {
    "id": "omy1gnot56c",
    "sym": "ZILUSDT",
    "base": "ZIL",
@@ -979,7 +965,7 @@
  "lastBeat": 1798191963002,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T10:11:06.473Z",
+ "last": "2026-12-25T10:16:03.671Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1007,7 +993,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T10:11:06.474Z"
+  "updated": "2026-12-25T10:16:03.672Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
