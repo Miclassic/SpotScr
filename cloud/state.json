@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy13gbdxys",
-   "sym": "XRPUSDT",
-   "base": "XRP",
-   "kind": "crypto",
-   "entry": 0.7815,
-   "stop": 0.7642714285714286,
-   "risk": 0.01722857142857137,
-   "A": 0.0057428571428571286,
-   "qty": 76.77543186180422,
-   "t": 1798088475813,
-   "status": "expired",
-   "msgId": 669
-  },
-  {
    "id": "omy15lkpw39",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -898,6 +884,20 @@
    "t": 1798171279162,
    "status": "open",
    "msgId": 849
+  },
+  {
+   "id": "omy2iw85kvw",
+   "sym": "RAYUSDT",
+   "base": "RAY",
+   "kind": "crypto",
+   "entry": 1.3313,
+   "stop": 1.2782214285714286,
+   "risk": 0.05307857142857131,
+   "A": 0.017692857142857128,
+   "qty": 45.068729812964776,
+   "t": 1798174878536,
+   "status": "open",
+   "msgId": 853
   }
  ],
  "cool": {
@@ -946,7 +946,7 @@
   "APEUSDT": 1797832875846,
   "JSTUSDT": 1798156881099,
   "UMAUSDT": 1797145270962,
-  "LTCUSDT": 1798146075822,
+  "LTCUSDT": 1798174878536,
   "TRXUSDT": 1798138878784,
   "ETCUSDT": 1798110347601,
   "DOTUSDT": 1797775559108,
@@ -1021,7 +1021,7 @@
  "lastBeat": 1798173079377,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T04:55:52.168Z",
+ "last": "2026-12-25T05:01:32.714Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1049,7 +1049,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T04:55:52.168Z"
+  "updated": "2026-12-25T05:01:32.714Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
