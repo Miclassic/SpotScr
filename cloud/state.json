@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1ovydw97",
-   "sym": "SOLUSDT",
-   "base": "SOL",
-   "kind": "crypto",
-   "entry": 61.05,
-   "stop": 59.67642857142857,
-   "risk": 1.3735714285714238,
-   "A": 0.4578571428571411,
-   "qty": 0.9828009828009828,
-   "t": 1798124477396,
-   "status": "expired",
-   "msgId": 776
-  },
-  {
-   "id": "omy1ovydw7j",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 769.5,
-   "stop": 725.25,
-   "risk": 44.25,
-   "A": 14.749999999999991,
-   "qty": 0.07797270955165692,
-   "t": 1798124477396,
-   "status": "expired",
-   "msgId": 777
-  },
-  {
-   "id": "omy1ovydwx3",
-   "sym": "XRPUSDT",
-   "base": "XRP",
-   "kind": "crypto",
-   "entry": 0.8115,
-   "stop": 0.7910357142857143,
-   "risk": 0.020464285714285713,
-   "A": 0.006821428571428574,
-   "qty": 73.93715341959334,
-   "t": 1798124477396,
-   "status": "expired",
-   "msgId": 778
-  },
-  {
    "id": "omy1qu3k0aq",
    "sym": "BNBUSDT",
    "base": "BNB",
@@ -877,7 +835,7 @@
   "BCHUSDT": 1798178474503,
   "SEIUSDT": 1798189275298,
   "PYTHUSDT": 1797721283310,
-  "RAYUSDT": 1798186248507,
+  "RAYUSDT": 1798210878882,
   "SHIBUSDT": 1798192875833,
   "ORDIUSDT": 1798158954080,
   "APTUSDT": 1798124477396,
@@ -921,10 +879,10 @@
   "SANDUSDT": 1798195549371
  },
  "tgOffset": 220602619,
- "lastBeat": 1798207287358,
+ "lastBeat": 1798210889920,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T14:55:57.922Z",
+ "last": "2026-12-25T15:01:30.270Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -952,7 +910,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T14:55:57.922Z"
+  "updated": "2026-12-25T15:01:30.270Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
