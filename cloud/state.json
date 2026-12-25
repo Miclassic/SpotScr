@@ -856,6 +856,20 @@
    "t": 1798180548119,
    "status": "open",
    "msgId": 864
+  },
+  {
+   "id": "omy2n6f9qpy",
+   "sym": "MORPHOUSDT",
+   "base": "MORPHO",
+   "kind": "crypto",
+   "entry": 1.565,
+   "stop": 1.5097142857142856,
+   "risk": 0.05528571428571438,
+   "A": 0.018428571428571478,
+   "qty": 38.33865814696486,
+   "t": 1798182072782,
+   "status": "open",
+   "msgId": 868
   }
  ],
  "cool": {
@@ -979,7 +993,7 @@
  "lastBeat": 1798180561485,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T06:56:03.462Z",
+ "last": "2026-12-25T07:01:26.329Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1007,7 +1021,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T06:56:03.462Z"
+  "updated": "2026-12-25T07:01:26.329Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
