@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1larmpe4",
-   "sym": "BTCUSDT",
-   "base": "BTC",
-   "kind": "crypto",
-   "entry": 48505.62,
-   "stop": 47511.92785714286,
-   "risk": 993.6921428571441,
-   "A": 331.230714285715,
-   "qty": 0.0012369700665613593,
-   "t": 1798118450017,
-   "status": "expired",
-   "msgId": 765
-  },
-  {
    "id": "omy1ng25weu",
    "sym": "FRAXUSDT",
    "base": "FRAX",
@@ -952,7 +938,7 @@
  "lastBeat": 1798203367871,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T13:16:08.045Z",
+ "last": "2026-12-25T13:21:05.479Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -980,7 +966,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T13:16:08.045Z"
+  "updated": "2026-12-25T13:21:05.480Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
