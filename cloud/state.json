@@ -930,7 +930,7 @@
   "TRUMPUSDT": 1798178474503,
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798189275298,
-  "NOTUSDT": 1797840089973,
+  "NOTUSDT": 1798190150047,
   "PUMPUSDT": 1798153289558,
   "UNIUSDT": 1798171279162,
   "AVAXUSDT": 1797660357071,
@@ -992,8 +992,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798188075126,
  "started": true,
- "src": "binance",
- "last": "2026-12-25T09:11:08.391Z",
+ "src": "bybit",
+ "last": "2026-12-25T09:16:17.815Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1021,7 +1021,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T09:11:08.391Z"
+  "updated": "2026-12-25T09:16:17.815Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
