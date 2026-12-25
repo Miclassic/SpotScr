@@ -130,62 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy0z6b3xx",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2851,
-   "stop": 0.2823357142857143,
-   "risk": 0.002764285714285719,
-   "A": 0.000921428571428569,
-   "qty": 210.45247281655557,
-   "t": 1798081290429,
-   "status": "expired",
-   "msgId": 655
-  },
-  {
-   "id": "omy0z6b3x3p",
-   "sym": "ZILUSDT",
-   "base": "ZIL",
-   "kind": "crypto",
-   "entry": 0.001083,
-   "stop": 0.0009814285714285715,
-   "risk": 0.00010157142857142852,
-   "A": 0.00003385714285714284,
-   "qty": 55401.662049861494,
-   "t": 1798081290429,
-   "status": "expired",
-   "msgId": 658
-  },
-  {
-   "id": "omy0z6b3xpm",
-   "sym": "VIRTUALUSDT",
-   "base": "VIRTUAL",
-   "kind": "crypto",
-   "entry": 0.313,
-   "stop": 0.29767857142857146,
-   "risk": 0.015321428571428541,
-   "A": 0.00510714285714285,
-   "qty": 191.69329073482427,
-   "t": 1798081290429,
-   "status": "expired",
-   "msgId": 659
-  },
-  {
-   "id": "omy0z6b3x6k",
-   "sym": "JSTUSDT",
-   "base": "JST",
-   "kind": "crypto",
-   "entry": 0.17091,
-   "stop": 0.16593857142857144,
-   "risk": 0.004971428571428571,
-   "A": 0.001657142857142855,
-   "qty": 351.06196243637,
-   "t": 1798081290429,
-   "status": "expired",
-   "msgId": 660
-  },
-  {
    "id": "omy10ecsfni",
    "sym": "LINKUSDT",
    "base": "LINK",
@@ -938,7 +882,7 @@
    "A": 0.00007042857142857148,
    "qty": 18645.121193287756,
    "t": 1798162543542,
-   "status": "open",
+   "status": "expired",
    "msgId": 833
   },
   {
@@ -1091,7 +1035,7 @@
  "lastBeat": 1798165556231,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T03:01:29.776Z",
+ "last": "2026-12-25T03:05:58.634Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1119,7 +1063,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T03:01:29.776Z"
+  "updated": "2026-12-25T03:05:58.634Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
