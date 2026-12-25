@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy16tsj7bj",
-   "sym": "XRPUSDT",
-   "base": "XRP",
-   "kind": "crypto",
-   "entry": 0.7855,
-   "stop": 0.7689571428571429,
-   "risk": 0.01654285714285708,
-   "A": 0.005514285714285694,
-   "qty": 76.38446849140675,
-   "t": 1798094143411,
-   "status": "expired",
-   "msgId": 690
-  },
-  {
    "id": "omy17qpj6sd",
    "sym": "INJUSDT",
    "base": "INJ",
@@ -840,7 +826,7 @@
    "A": 0.017692857142857128,
    "qty": 45.068729812964776,
    "t": 1798174878536,
-   "status": "open",
+   "status": "expired",
    "msgId": 853
   },
   {
@@ -856,6 +842,20 @@
    "t": 1798178474503,
    "status": "open",
    "msgId": 861
+  },
+  {
+   "id": "omy2m9qtznk",
+   "sym": "RAYUSDT",
+   "base": "RAY",
+   "kind": "crypto",
+   "entry": 1.357,
+   "stop": 1.29865,
+   "risk": 0.0583499999999999,
+   "A": 0.01945,
+   "qty": 44.215180545320564,
+   "t": 1798180548119,
+   "status": "open",
+   "msgId": 864
   }
  ],
  "cool": {
@@ -955,7 +955,7 @@
   "HBARUSDT": 1798164078573,
   "XRPUSDT": 1798164078573,
   "ONDOUSDT": 1797775275318,
-  "WLFIUSDT": 1798158670429,
+  "WLFIUSDT": 1798180548119,
   "SOLUSDT": 1798178474503,
   "ARUSDT": 1797973279178,
   "BNBUSDT": 1798119654987,
@@ -976,10 +976,10 @@
   "CHZUSDT": 1798167679584
  },
  "tgOffset": 220602619,
- "lastBeat": 1798176954426,
+ "lastBeat": 1798180561485,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T06:31:17.685Z",
+ "last": "2026-12-25T06:36:01.651Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1007,7 +1007,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T06:31:17.685Z"
+  "updated": "2026-12-25T06:36:01.651Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
