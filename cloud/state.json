@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1v4h74z3",
-   "sym": "JTOUSDT",
-   "base": "JTO",
-   "kind": "crypto",
-   "entry": 0.1661,
-   "stop": 0.1598214285714286,
-   "risk": 0.006278571428571411,
-   "A": 0.0020928571428571402,
-   "qty": 361.22817579771225,
-   "t": 1798134952720,
-   "status": "expired",
-   "msgId": 801
-  },
-  {
    "id": "omy1vo1lh5m",
    "sym": "FRAXUSDT",
    "base": "FRAX",
@@ -660,6 +646,34 @@
    "t": 1798211449370,
    "status": "expired",
    "msgId": 935
+  },
+  {
+   "id": "omy3araeki9",
+   "sym": "TRXUSDT",
+   "base": "TRX",
+   "kind": "crypto",
+   "entry": 0.2867,
+   "stop": 0.28528571428571425,
+   "risk": 0.0014142857142857568,
+   "A": 0.00047142857142857896,
+   "qty": 209.27799093128706,
+   "t": 1798221677420,
+   "status": "open",
+   "msgId": 941
+  },
+  {
+   "id": "omy3araekg7",
+   "sym": "HMSTRUSDT",
+   "base": "HMSTR",
+   "kind": "crypto",
+   "entry": 0.0001079,
+   "stop": 0.00009999285714285714,
+   "risk": 0.000007907142857142854,
+   "A": 0.0000026357142857142847,
+   "qty": 556070.4355885079,
+   "t": 1798221677420,
+   "status": "open",
+   "msgId": 943
   }
  ],
  "cool": {
@@ -742,7 +756,7 @@
   "ORDIUSDT": 1798158954080,
   "APTUSDT": 1798124477396,
   "BIOUSDT": 1797665466811,
-  "ZILUSDT": 1798116357963,
+  "ZILUSDT": 1798221677420,
   "KAVAUSDT": 1797683743819,
   "ETHUSDT": 1798189275298,
   "QNTUSDT": 1798196480418,
@@ -785,7 +799,7 @@
  "lastBeat": 1798218096273,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T17:55:55.746Z",
+ "last": "2026-12-25T18:01:28.625Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -813,7 +827,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T17:55:55.746Z"
+  "updated": "2026-12-25T18:01:28.625Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
