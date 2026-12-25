@@ -810,10 +810,10 @@
   "HMSTRUSDT": 1798218081209
  },
  "tgOffset": 220602619,
- "lastBeat": 1798225560146,
+ "lastBeat": 1798229461568,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T20:05:53.219Z",
+ "last": "2026-12-25T20:11:02.275Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -841,7 +841,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T20:05:53.219Z"
+  "updated": "2026-12-25T20:11:02.275Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
