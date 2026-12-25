@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1b48quom",
-   "sym": "LINKUSDT",
-   "base": "LINK",
-   "kind": "crypto",
-   "entry": 7.82,
-   "stop": 7.646428571428571,
-   "risk": 0.17357142857142893,
-   "A": 0.05785714285714289,
-   "qty": 7.672634271099744,
-   "t": 1798101349446,
-   "status": "expired",
-   "msgId": 706
-  },
-  {
    "id": "omy1d9es9wv",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -784,7 +770,7 @@
    "A": 0.018428571428571478,
    "qty": 38.33865814696486,
    "t": 1798182072782,
-   "status": "open",
+   "status": "expired",
    "msgId": 868
   },
   {
@@ -842,6 +828,20 @@
    "t": 1798185674999,
    "status": "open",
    "msgId": 876
+  },
+  {
+   "id": "omy2qk8uazb",
+   "sym": "MORPHOUSDT",
+   "base": "MORPHO",
+   "kind": "crypto",
+   "entry": 1.585,
+   "stop": 1.5305714285714285,
+   "risk": 0.05442857142857149,
+   "A": 0.01814285714285719,
+   "qty": 37.85488958990536,
+   "t": 1798187756482,
+   "status": "open",
+   "msgId": 884
   }
  ],
  "cool": {
@@ -965,7 +965,7 @@
  "lastBeat": 1798184463429,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T08:31:16.803Z",
+ "last": "2026-12-25T08:36:05.770Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -993,7 +993,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T08:31:16.803Z"
+  "updated": "2026-12-25T08:36:05.770Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
