@@ -1032,10 +1032,10 @@
   "CHZUSDT": 1798167679584
  },
  "tgOffset": 220602619,
- "lastBeat": 1798169162157,
+ "lastBeat": 1798173079377,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T04:25:53.433Z",
+ "last": "2026-12-25T04:31:19.897Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1063,7 +1063,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T04:25:53.433Z"
+  "updated": "2026-12-25T04:31:19.897Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
