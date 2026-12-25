@@ -1087,10 +1087,10 @@
   "BATUSDT": 1798163152890
  },
  "tgOffset": 220602619,
- "lastBeat": 1798161954025,
+ "lastBeat": 1798165556231,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T02:21:02.383Z",
+ "last": "2026-12-25T02:25:56.752Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1118,7 +1118,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T02:21:02.383Z"
+  "updated": "2026-12-25T02:25:56.752Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
