@@ -130,76 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1d9es9wv",
-   "sym": "BTCUSDT",
-   "base": "BTC",
-   "kind": "crypto",
-   "entry": 48089.55,
-   "stop": 47101.15714285715,
-   "risk": 988.3928571428551,
-   "A": 329.4642857142857,
-   "qty": 0.0012476723113441484,
-   "t": 1798104949785,
-   "status": "expired",
-   "msgId": 715
-  },
-  {
-   "id": "omy1d9es9d1",
-   "sym": "ETHUSDT",
-   "base": "ETH",
-   "kind": "crypto",
-   "entry": 1567.52,
-   "stop": 1529.1371428571429,
-   "risk": 38.38285714285712,
-   "A": 12.794285714285722,
-   "qty": 0.03827702357864653,
-   "t": 1798104949785,
-   "status": "expired",
-   "msgId": 716
-  },
-  {
-   "id": "omy1d9es9in",
-   "sym": "SOLUSDT",
-   "base": "SOL",
-   "kind": "crypto",
-   "entry": 60.21,
-   "stop": 58.77214285714286,
-   "risk": 1.4378571428571405,
-   "A": 0.4792857142857133,
-   "qty": 0.9965122072745392,
-   "t": 1798104949785,
-   "status": "expired",
-   "msgId": 717
-  },
-  {
-   "id": "omy1d9es9wl",
-   "sym": "XRPUSDT",
-   "base": "XRP",
-   "kind": "crypto",
-   "entry": 0.7914,
-   "stop": 0.7751357142857143,
-   "risk": 0.01626428571428573,
-   "A": 0.005421428571428561,
-   "qty": 75.8150113722517,
-   "t": 1798104949785,
-   "status": "expired",
-   "msgId": 718
-  },
-  {
-   "id": "omy1d9es9of",
-   "sym": "HYPEUSDT",
-   "base": "HYPE",
-   "kind": "crypto",
-   "entry": 69.74,
-   "stop": 67.89071428571428,
-   "risk": 1.8492857142857133,
-   "A": 0.6164285714285721,
-   "qty": 0.8603383997705765,
-   "t": 1798104949785,
-   "status": "expired",
-   "msgId": 719
-  },
-  {
    "id": "omy1eijzbqh",
    "sym": "ZECUSDT",
    "base": "ZEC",
@@ -1035,7 +965,7 @@
  "lastBeat": 1798188075126,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T09:35:55.259Z",
+ "last": "2026-12-25T09:41:02.777Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1063,7 +993,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T09:35:55.259Z"
+  "updated": "2026-12-25T09:41:02.778Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
