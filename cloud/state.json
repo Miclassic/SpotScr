@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1hwr7vb8",
-   "sym": "PENDLEUSDT",
-   "base": "PENDLE",
-   "kind": "crypto",
-   "entry": 0.958,
-   "stop": 0.9265,
-   "risk": 0.03149999999999997,
-   "A": 0.010499999999999994,
-   "qty": 62.63048016701462,
-   "t": 1798112757451,
-   "status": "expired",
-   "msgId": 738
-  },
-  {
    "id": "omy1k1xe3yo",
    "sym": "ZILUSDT",
    "base": "ZIL",
@@ -977,10 +963,10 @@
   "SANDUSDT": 1798195549371
  },
  "tgOffset": 220602619,
- "lastBeat": 1798195871096,
+ "lastBeat": 1798199476217,
  "started": true,
- "src": "binance",
- "last": "2026-12-25T11:46:01.419Z",
+ "src": "bybit",
+ "last": "2026-12-25T11:51:16.802Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1008,7 +994,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T11:46:01.419Z"
+  "updated": "2026-12-25T11:51:16.802Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
