@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy15rkb4cm",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2857,
-   "stop": 0.28315,
-   "risk": 0.0025499999999999967,
-   "A": 0.0008499999999999976,
-   "qty": 210.01050052502623,
-   "t": 1798092359824,
-   "status": "expired",
-   "msgId": 684
-  },
-  {
    "id": "omy16tsj7bj",
    "sym": "XRPUSDT",
    "base": "XRP",
@@ -993,7 +979,7 @@
  "lastBeat": 1798176954426,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T06:05:53.276Z",
+ "last": "2026-12-25T06:11:16.062Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1021,7 +1007,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T06:05:53.276Z"
+  "updated": "2026-12-25T06:11:16.062Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
