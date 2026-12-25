@@ -898,6 +898,20 @@
    "t": 1798164078573,
    "status": "expired",
    "msgId": 843
+  },
+  {
+   "id": "omy2gr2uy8x",
+   "sym": "DASHUSDT",
+   "base": "DASH",
+   "kind": "crypto",
+   "entry": 30.45,
+   "stop": 29.207142857142856,
+   "risk": 1.2428571428571438,
+   "A": 0.4142857142857143,
+   "qty": 1.9704433497536946,
+   "t": 1798171279162,
+   "status": "open",
+   "msgId": 849
   }
  ],
  "cool": {
@@ -954,13 +968,13 @@
   "LITUSDT": 1798153547111,
   "MONUSDT": 1798153289558,
   "CFXUSDT": 1797555672448,
-  "FRAXUSDT": 1798149674943,
+  "FRAXUSDT": 1798171279162,
   "TRUMPUSDT": 1797670871732,
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798131054645,
   "NOTUSDT": 1797840089973,
   "PUMPUSDT": 1798153289558,
-  "UNIUSDT": 1798106481804,
+  "UNIUSDT": 1798171279162,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798110079481,
   "FILUSDT": 1798113687358,
@@ -1021,7 +1035,7 @@
  "lastBeat": 1798169162157,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T03:55:50.609Z",
+ "last": "2026-12-25T04:01:32.038Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1049,7 +1063,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T03:55:50.609Z"
+  "updated": "2026-12-25T04:01:32.038Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
