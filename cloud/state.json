@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1a1k53yn",
-   "sym": "ARBUSDT",
-   "base": "ARB",
-   "kind": "crypto",
-   "entry": 0.1115,
-   "stop": 0.10695714285714286,
-   "risk": 0.00454285714285714,
-   "A": 0.0015142857142857122,
-   "qty": 538.1165919282511,
-   "t": 1798099544631,
-   "status": "expired",
-   "msgId": 704
-  },
-  {
    "id": "omy1b48quom",
    "sym": "LINKUSDT",
    "base": "LINK",
@@ -784,7 +770,7 @@
    "A": 0.01945,
    "qty": 44.215180545320564,
    "t": 1798180548119,
-   "status": "open",
+   "status": "expired",
    "msgId": 864
   },
   {
@@ -933,7 +919,7 @@
   "BCHUSDT": 1798178474503,
   "SEIUSDT": 1798114253876,
   "PYTHUSDT": 1797721283310,
-  "RAYUSDT": 1798164078573,
+  "RAYUSDT": 1798186248507,
   "SHIBUSDT": 1797671141180,
   "ORDIUSDT": 1798158954080,
   "APTUSDT": 1798124477396,
@@ -979,7 +965,7 @@
  "lastBeat": 1798184463429,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T08:05:55.373Z",
+ "last": "2026-12-25T08:11:01.395Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1007,7 +993,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T08:05:55.374Z"
+  "updated": "2026-12-25T08:11:01.395Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
