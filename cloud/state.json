@@ -674,6 +674,20 @@
    "t": 1798225276750,
    "status": "open",
    "msgId": 945
+  },
+  {
+   "id": "omy3f1ky1rm",
+   "sym": "CATIUSDT",
+   "base": "CATI",
+   "kind": "crypto",
+   "entry": 0.06438,
+   "stop": 0.052095,
+   "risk": 0.012285000000000004,
+   "A": 0.0040950000000000005,
+   "qty": 931.9664492078284,
+   "t": 1798228876105,
+   "status": "open",
+   "msgId": 948
   }
  ],
  "cool": {
@@ -799,7 +813,7 @@
  "lastBeat": 1798225560146,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T19:55:57.754Z",
+ "last": "2026-12-25T20:01:29.223Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -827,7 +841,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T19:55:57.755Z"
+  "updated": "2026-12-25T20:01:29.224Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
