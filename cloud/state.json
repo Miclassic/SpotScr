@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1rwlmkj2",
-   "sym": "BTCUSDT",
-   "base": "BTC",
-   "kind": "crypto",
-   "entry": 49370.35,
-   "stop": 48085.49285714285,
-   "risk": 1284.857142857145,
-   "A": 428.2857142857143,
-   "qty": 0.0012153043273948837,
-   "t": 1798129546364,
-   "status": "expired",
-   "msgId": 792
-  },
-  {
    "id": "omy1s9gawfq",
    "sym": "SOLUSDT",
    "base": "SOL",
@@ -868,7 +854,7 @@
  "lastBeat": 1798214495141,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T16:25:56.775Z",
+ "last": "2026-12-25T16:31:24.102Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -896,7 +882,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T16:25:56.775Z"
+  "updated": "2026-12-25T16:31:24.102Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
