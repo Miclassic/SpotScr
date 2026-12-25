@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy0sqrnbse",
-   "sym": "ZILUSDT",
-   "base": "ZIL",
-   "kind": "crypto",
-   "entry": 0.00103,
-   "stop": 0.0009526428571428572,
-   "risk": 0.0000773571428571429,
-   "A": 0.000025785714285714284,
-   "qty": 58252.42718446601,
-   "t": 1798070487671,
-   "status": "expired",
-   "msgId": 642
-  },
-  {
-   "id": "omy0sqrnbjo",
-   "sym": "LDOUSDT",
-   "base": "LDO",
-   "kind": "crypto",
-   "entry": 0.2151,
-   "stop": 0.2067857142857143,
-   "risk": 0.008314285714285718,
-   "A": 0.0027714285714285714,
-   "qty": 278.94002789400275,
-   "t": 1798070487671,
-   "status": "expired",
-   "msgId": 644
-  },
-  {
-   "id": "omy0sqrnbng",
-   "sym": "ETCUSDT",
-   "base": "ETC",
-   "kind": "crypto",
-   "entry": 4.96,
-   "stop": 4.807857142857142,
-   "risk": 0.15214285714285758,
-   "A": 0.0507142857142859,
-   "qty": 12.096774193548388,
-   "t": 1798070487671,
-   "status": "expired",
-   "msgId": 647
-  },
-  {
    "id": "omy0x114lf9",
    "sym": "LINKUSDT",
    "base": "LINK",
@@ -1103,7 +1061,7 @@
  "lastBeat": 1798154461609,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T00:01:35.524Z",
+ "last": "2026-12-25T00:05:58.086Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1131,7 +1089,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T00:01:35.524Z"
+  "updated": "2026-12-25T00:05:58.086Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
