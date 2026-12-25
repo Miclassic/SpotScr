@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1ng25weu",
-   "sym": "FRAXUSDT",
-   "base": "FRAX",
-   "kind": "crypto",
-   "entry": 0.3533,
-   "stop": 0.3182214285714286,
-   "risk": 0.0350785714285714,
-   "A": 0.01169285714285714,
-   "qty": 169.82734220209454,
-   "t": 1798122056180,
-   "status": "expired",
-   "msgId": 770
-  },
-  {
-   "id": "omy1ng25w2c",
-   "sym": "VIRTUALUSDT",
-   "base": "VIRTUAL",
-   "kind": "crypto",
-   "entry": 0.3271,
-   "stop": 0.31345,
-   "risk": 0.013649999999999995,
-   "A": 0.004549999999999994,
-   "qty": 183.43014368694588,
-   "t": 1798122056180,
-   "status": "expired",
-   "msgId": 772
-  },
-  {
    "id": "omy1oiu059n",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -952,7 +924,7 @@
  "lastBeat": 1798207287358,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T14:21:07.057Z",
+ "last": "2026-12-25T14:25:53.063Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -980,7 +952,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T14:21:07.057Z"
+  "updated": "2026-12-25T14:25:53.064Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
