@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy1s9gawfq",
-   "sym": "SOLUSDT",
-   "base": "SOL",
-   "kind": "crypto",
-   "entry": 61.38,
-   "stop": 59.81142857142858,
-   "risk": 1.568571428571424,
-   "A": 0.5228571428571408,
-   "qty": 0.9775171065493645,
-   "t": 1798130145992,
-   "status": "expired",
-   "msgId": 793
-  },
-  {
-   "id": "omy1s9gawu6",
-   "sym": "XRPUSDT",
-   "base": "XRP",
-   "kind": "crypto",
-   "entry": 0.82,
-   "stop": 0.7971785714285714,
-   "risk": 0.022821428571428548,
-   "A": 0.00760714285714286,
-   "qty": 73.17073170731707,
-   "t": 1798130145992,
-   "status": "expired",
-   "msgId": 794
-  },
-  {
-   "id": "omy1s9gawgc",
-   "sym": "DOGEUSDT",
-   "base": "DOGE",
-   "kind": "crypto",
-   "entry": 0.0509,
-   "stop": 0.04966357142857143,
-   "risk": 0.0012364285714285689,
-   "A": 0.00041214285714285745,
-   "qty": 1178.7819253438113,
-   "t": 1798130145992,
-   "status": "expired",
-   "msgId": 795
-  },
-  {
    "id": "omy1u20goob",
    "sym": "TRXUSDT",
    "base": "TRX",
@@ -854,7 +812,7 @@
  "lastBeat": 1798214495141,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T16:31:24.102Z",
+ "last": "2026-12-25T16:36:03.250Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -882,7 +840,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T16:31:24.102Z"
+  "updated": "2026-12-25T16:36:03.250Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
