@@ -915,7 +915,7 @@
   "ONDOUSDT": 1797775275318,
   "WLFIUSDT": 1798180548119,
   "SOLUSDT": 1798200076458,
-  "ARUSDT": 1798181753734,
+  "ARUSDT": 1798203358566,
   "BNBUSDT": 1798189275298,
   "ICPUSDT": 1797714072606,
   "PENDLEUSDT": 1798185674999,
@@ -935,10 +935,10 @@
   "SANDUSDT": 1798195549371
  },
  "tgOffset": 220602619,
- "lastBeat": 1798199476217,
+ "lastBeat": 1798203367871,
  "started": true,
  "src": "binance",
- "last": "2026-12-25T12:51:12.174Z",
+ "last": "2026-12-25T12:56:08.242Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -966,7 +966,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-25T12:51:12.174Z"
+  "updated": "2026-12-25T12:56:08.242Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
