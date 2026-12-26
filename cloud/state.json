@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy301hwomi",
-   "sym": "CRVUSDT",
-   "base": "CRV",
-   "kind": "crypto",
-   "entry": 0.1406,
-   "stop": 0.1364857142857143,
-   "risk": 0.004114285714285709,
-   "A": 0.001371428571428569,
-   "qty": 426.7425320056899,
-   "t": 1798203677928,
-   "status": "expired",
-   "msgId": 928
-  },
-  {
    "id": "omy31a14vu2",
    "sym": "CATIUSDT",
    "base": "CATI",
@@ -564,7 +550,7 @@
   "SKYUSDT": 1798104346437,
   "ADAUSDT": 1798189275298,
   "EIGENUSDT": 1798104669327,
-  "CRVUSDT": 1798246891469,
+  "CRVUSDT": 1798290081550,
   "VIRTUALUSDT": 1798122056180,
   "BCHUSDT": 1798178474503,
   "SEIUSDT": 1798189275298,
@@ -621,7 +607,7 @@
  "lastBeat": 1798288867267,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T12:55:57.699Z",
+ "last": "2026-12-26T13:01:31.369Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -649,7 +635,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T12:55:57.700Z"
+  "updated": "2026-12-26T13:01:31.369Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
