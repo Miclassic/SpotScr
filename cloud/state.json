@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2y23luza",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.05157,
-   "stop": 0.046575,
-   "risk": 0.0049949999999999994,
-   "A": 0.0016649999999999998,
-   "qty": 1163.4671320535194,
-   "t": 1798200346818,
-   "status": "expired",
-   "msgId": 921
-  },
-  {
    "id": "omy2yf36b4s",
    "sym": "JSTUSDT",
    "base": "JST",
@@ -649,7 +635,7 @@
  "lastBeat": 1798285267069,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T12:05:55.397Z",
+ "last": "2026-12-26T12:11:04.215Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -677,7 +663,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T12:05:55.397Z"
+  "updated": "2026-12-26T12:11:04.215Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
