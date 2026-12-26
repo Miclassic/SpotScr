@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2cgqulqj",
-   "sym": "BATUSDT",
-   "base": "BAT",
-   "kind": "crypto",
-   "entry": 0.0668,
-   "stop": 0.06197857142857144,
-   "risk": 0.00482142857142856,
-   "A": 0.001607142857142854,
-   "qty": 898.2035928143713,
-   "t": 1798164078573,
-   "status": "expired",
-   "msgId": 840
-  },
-  {
-   "id": "omy2cgqultk",
-   "sym": "JTOUSDT",
-   "base": "JTO",
-   "kind": "crypto",
-   "entry": 0.1693,
-   "stop": 0.16045,
-   "risk": 0.008849999999999997,
-   "A": 0.0029500000000000004,
-   "qty": 354.40047253396335,
-   "t": 1798164078573,
-   "status": "expired",
-   "msgId": 843
-  },
-  {
    "id": "omy2gr2uy8x",
    "sym": "DASHUSDT",
    "base": "DASH",
@@ -855,7 +827,7 @@
  "lastBeat": 1798247767901,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T02:01:26.569Z",
+ "last": "2026-12-26T02:06:02.740Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -883,7 +855,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T02:01:26.569Z"
+  "updated": "2026-12-26T02:06:02.741Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
