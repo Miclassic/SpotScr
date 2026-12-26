@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2uokbykx",
-   "sym": "SUIUSDT",
-   "base": "SUI",
-   "kind": "crypto",
-   "entry": 0.5978,
-   "stop": 0.5815571428571429,
-   "risk": 0.016242857142857114,
-   "A": 0.005414285714285705,
-   "qty": 100.36801605888257,
-   "t": 1798194676462,
-   "status": "expired",
-   "msgId": 905
-  },
-  {
    "id": "omy2v79vfb0",
    "sym": "BCHUSDT",
    "base": "BCH",
@@ -718,7 +704,7 @@
  "lastBeat": 1798277764528,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T10:31:16.088Z",
+ "last": "2026-12-26T10:35:53.624Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -746,7 +732,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T10:31:16.088Z"
+  "updated": "2026-12-26T10:35:53.624Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
