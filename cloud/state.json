@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy3f1ky1rm",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.06438,
-   "stop": 0.052095,
-   "risk": 0.012285000000000004,
-   "A": 0.0040950000000000005,
-   "qty": 931.9664492078284,
-   "t": 1798228876105,
-   "status": "expired",
-   "msgId": 948
-  },
-  {
    "id": "omy3nm9ok55",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -553,7 +539,7 @@
  "lastBeat": 1798315290259,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T20:01:30.611Z",
+ "last": "2026-12-26T20:05:57.643Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -581,7 +567,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T20:01:30.611Z"
+  "updated": "2026-12-26T20:05:57.643Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
