@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2iw85kvw",
-   "sym": "RAYUSDT",
-   "base": "RAY",
-   "kind": "crypto",
-   "entry": 1.3313,
-   "stop": 1.2782214285714286,
-   "risk": 0.05307857142857131,
-   "A": 0.017692857142857128,
-   "qty": 45.068729812964776,
-   "t": 1798174878536,
-   "status": "expired",
-   "msgId": 853
-  },
-  {
    "id": "omy2l1atji8",
    "sym": "CATIUSDT",
    "base": "CATI",
@@ -744,6 +730,20 @@
    "t": 1798254652484,
    "status": "expired",
    "msgId": 977
+  },
+  {
+   "id": "omy3yc3lt3c",
+   "sym": "MOVEUSDT",
+   "base": "MOVE",
+   "kind": "crypto",
+   "entry": 0.00559,
+   "stop": 0.004824357142857143,
+   "risk": 0.0007656428571428571,
+   "A": 0.00025521428571428575,
+   "qty": 10733.45259391771,
+   "t": 1798261279553,
+   "status": "open",
+   "msgId": 982
   }
  ],
  "cool": {
@@ -790,7 +790,7 @@
   "AAVEUSDT": 1798185674999,
   "WAXPUSDT": 1796990471659,
   "APEUSDT": 1797832875846,
-  "JSTUSDT": 1798218081209,
+  "JSTUSDT": 1798261279553,
   "UMAUSDT": 1797145270962,
   "LTCUSDT": 1798196480418,
   "TRXUSDT": 1798255540382,
@@ -864,13 +864,14 @@
   "CHZUSDT": 1798167679584,
   "SANDUSDT": 1798195549371,
   "HMSTRUSDT": 1798218081209,
-  "MOVEUSDT": 1798258251836
+  "MOVEUSDT": 1798258251836,
+  "MEUSDT": 1798261279553
  },
  "tgOffset": 220602619,
  "lastBeat": 1798259153671,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T04:55:54.934Z",
+ "last": "2026-12-26T05:01:30.566Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -898,7 +899,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T04:55:54.934Z"
+  "updated": "2026-12-26T05:01:30.566Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
