@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2pbmrb8o",
-   "sym": "TRUMPUSDT",
-   "base": "TRUMP",
-   "kind": "crypto",
-   "entry": 0.796,
-   "stop": 0.7627857142857143,
-   "risk": 0.03321428571428575,
-   "A": 0.011071428571428581,
-   "qty": 75.37688442211055,
-   "t": 1798185674999,
-   "status": "expired",
-   "msgId": 872
-  },
-  {
-   "id": "omy2pbmrbaf",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 30.62,
-   "stop": 29.490714285714287,
-   "risk": 1.1292857142857144,
-   "A": 0.3764285714285714,
-   "qty": 1.9595035924232527,
-   "t": 1798185674999,
-   "status": "expired",
-   "msgId": 873
-  },
-  {
-   "id": "omy2pbmrb4q",
-   "sym": "JTOUSDT",
-   "base": "JTO",
-   "kind": "crypto",
-   "entry": 0.1746,
-   "stop": 0.1665,
-   "risk": 0.008099999999999996,
-   "A": 0.0027,
-   "qty": 343.64261168384877,
-   "t": 1798185674999,
-   "status": "expired",
-   "msgId": 876
-  },
-  {
    "id": "omy2qk8uazb",
    "sym": "MORPHOUSDT",
    "base": "MORPHO",
@@ -772,7 +730,7 @@
   "LITUSDT": 1798153547111,
   "MONUSDT": 1798185674999,
   "CFXUSDT": 1797555672448,
-  "FRAXUSDT": 1798171279162,
+  "FRAXUSDT": 1798272077005,
   "TRUMPUSDT": 1798178474503,
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798189275298,
@@ -844,7 +802,7 @@
  "lastBeat": 1798270557629,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T07:56:01.388Z",
+ "last": "2026-12-26T08:01:26.947Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -872,7 +830,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T07:56:01.388Z"
+  "updated": "2026-12-26T08:01:26.948Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
