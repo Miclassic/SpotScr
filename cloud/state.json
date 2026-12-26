@@ -660,10 +660,10 @@
   "ANIMEUSDT": 1798284671637
  },
  "tgOffset": 220602619,
- "lastBeat": 1798281664245,
+ "lastBeat": 1798285267069,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T11:35:55.008Z",
+ "last": "2026-12-26T11:41:07.596Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -691,7 +691,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T11:35:55.008Z"
+  "updated": "2026-12-26T11:41:07.597Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
