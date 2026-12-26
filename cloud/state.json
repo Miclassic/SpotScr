@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2vwy7a5d",
-   "sym": "ETHUSDT",
-   "base": "ETH",
-   "kind": "crypto",
-   "entry": 1611.66,
-   "stop": 1569.5935714285715,
-   "risk": 42.06642857142856,
-   "A": 14.02214285714287,
-   "qty": 0.037228695878783365,
-   "t": 1798196747302,
-   "status": "expired",
-   "msgId": 912
-  },
-  {
-   "id": "omy2vwy7anz",
-   "sym": "BNBUSDT",
-   "base": "BNB",
-   "kind": "crypto",
-   "entry": 473.1,
-   "stop": 463.54285714285714,
-   "risk": 9.557142857142878,
-   "A": 3.1857142857142873,
-   "qty": 0.12682308180088775,
-   "t": 1798196747302,
-   "status": "expired",
-   "msgId": 913
-  },
-  {
-   "id": "omy2vwy7ael",
-   "sym": "PEPEUSDT",
-   "base": "PEPE",
-   "kind": "crypto",
-   "entry": 0.00000405,
-   "stop": 0.000003917142857142858,
-   "risk": 1.3285714285714207e-7,
-   "A": 4.4285714285714105e-8,
-   "qty": 14814814.814814813,
-   "t": 1798196747302,
-   "status": "expired",
-   "msgId": 914
-  },
-  {
    "id": "omy2x67tq6j",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -690,7 +648,7 @@
  "lastBeat": 1798281664245,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T11:05:58.392Z",
+ "last": "2026-12-26T11:11:04.759Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -718,7 +676,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T11:05:58.392Z"
+  "updated": "2026-12-26T11:11:04.759Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
