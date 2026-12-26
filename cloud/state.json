@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2rgsrmtn",
-   "sym": "SUIUSDT",
-   "base": "SUI",
-   "kind": "crypto",
-   "entry": 0.5953,
-   "stop": 0.5788000000000001,
-   "risk": 0.01649999999999996,
-   "A": 0.005499999999999989,
-   "qty": 100.78951789013942,
-   "t": 1798189275298,
-   "status": "expired",
-   "msgId": 889
-  },
-  {
    "id": "omy2rtbh6e4",
    "sym": "AAVEUSDT",
    "base": "AAVE",
@@ -802,7 +788,7 @@
  "lastBeat": 1798274158457,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T08:55:57.215Z",
+ "last": "2026-12-26T09:01:33.451Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -830,7 +816,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T08:55:57.215Z"
+  "updated": "2026-12-26T09:01:33.452Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
