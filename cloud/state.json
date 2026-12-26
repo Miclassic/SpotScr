@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2sjh5e9z",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 30.83,
-   "stop": 29.75857142857143,
-   "risk": 1.0714285714285694,
-   "A": 0.3571428571428569,
-   "qty": 1.9461563412260785,
-   "t": 1798191079826,
-   "status": "expired",
-   "msgId": 895
-  },
-  {
-   "id": "omy2sjh5e3l",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.009143,
-   "stop": 0.008676714285714286,
-   "risk": 0.0004662857142857142,
-   "A": 0.00015542857142857136,
-   "qty": 6562.397462539648,
-   "t": 1798191079826,
-   "status": "expired",
-   "msgId": 896
-  },
-  {
-   "id": "omy2sjh5e1n",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.04886,
-   "stop": 0.045628571428571435,
-   "risk": 0.0032314285714285657,
-   "A": 0.0010771428571428564,
-   "qty": 1227.9983626688497,
-   "t": 1798191079826,
-   "status": "expired",
-   "msgId": 897
-  },
-  {
    "id": "omy2tyd0eek",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -771,10 +729,10 @@
   "TUSDT": 1798264875328
  },
  "tgOffset": 220602619,
- "lastBeat": 1798274158457,
+ "lastBeat": 1798277764528,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T09:31:22.761Z",
+ "last": "2026-12-26T09:36:05.208Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -802,7 +760,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T09:31:22.761Z"
+  "updated": "2026-12-26T09:36:05.208Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
