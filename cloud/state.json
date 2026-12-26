@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2rtbh6e4",
-   "sym": "AAVEUSDT",
-   "base": "AAVE",
-   "kind": "crypto",
-   "entry": 97.01,
-   "stop": 94.03785714285715,
-   "risk": 2.972142857142856,
-   "A": 0.990714285714286,
-   "qty": 0.6184929388722812,
-   "t": 1798189859418,
-   "status": "expired",
-   "msgId": 893
-  },
-  {
    "id": "omy2sjh5e9z",
    "sym": "DASHUSDT",
    "base": "DASH",
@@ -788,7 +774,7 @@
  "lastBeat": 1798274158457,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T09:11:01.936Z",
+ "last": "2026-12-26T09:16:09.984Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -816,7 +802,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T09:11:01.937Z"
+  "updated": "2026-12-26T09:16:09.984Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
