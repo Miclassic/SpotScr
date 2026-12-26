@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2oet6joy",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.04666,
-   "stop": 0.044005,
-   "risk": 0.0026549999999999976,
-   "A": 0.0008849999999999994,
-   "qty": 1285.8979854264894,
-   "t": 1798184143675,
-   "status": "expired",
-   "msgId": 869
-  },
-  {
    "id": "omy2pbmrb8o",
    "sym": "TRUMPUSDT",
    "base": "TRUMP",
@@ -714,7 +700,7 @@
    "A": 0.0015107142857142858,
    "qty": 1712.8175849272054,
    "t": 1798264875328,
-   "status": "open",
+   "status": "expired",
    "msgId": 986
   },
   {
@@ -855,10 +841,10 @@
   "TUSDT": 1798264875328
  },
  "tgOffset": 220602619,
- "lastBeat": 1798266691728,
+ "lastBeat": 1798270557629,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T07:31:23.977Z",
+ "last": "2026-12-26T07:35:58.256Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -886,7 +872,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T07:31:23.977Z"
+  "updated": "2026-12-26T07:35:58.256Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
