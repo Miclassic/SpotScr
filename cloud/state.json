@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy34o2e2hf",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.05948,
-   "stop": 0.05120857142857143,
-   "risk": 0.008271428571428568,
-   "A": 0.002757142857142857,
-   "qty": 1008.7424344317418,
-   "t": 1798211449370,
-   "status": "expired",
-   "msgId": 935
-  },
-  {
    "id": "omy3araeki9",
    "sym": "TRXUSDT",
    "base": "TRX",
@@ -593,7 +579,7 @@
  "lastBeat": 1798296664637,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T15:05:50.479Z",
+ "last": "2026-12-26T15:11:02.840Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -621,7 +607,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T15:05:50.480Z"
+  "updated": "2026-12-26T15:11:02.840Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
