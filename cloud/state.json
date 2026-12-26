@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2yf36b4s",
-   "sym": "JSTUSDT",
-   "base": "JST",
-   "kind": "crypto",
-   "entry": 0.17146,
-   "stop": 0.16846,
-   "risk": 0.0030000000000000027,
-   "A": 0.0010000000000000028,
-   "qty": 349.93584509506593,
-   "t": 1798200952787,
-   "status": "expired",
-   "msgId": 922
-  },
-  {
    "id": "omy2zbbddku",
    "sym": "EGLDUSDT",
    "base": "EGLD",
@@ -635,7 +621,7 @@
  "lastBeat": 1798285267069,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T12:11:04.215Z",
+ "last": "2026-12-26T12:16:02.728Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -663,7 +649,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T12:11:04.215Z"
+  "updated": "2026-12-26T12:16:02.728Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
