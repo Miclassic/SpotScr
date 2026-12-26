@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2gr2uy8x",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 30.45,
-   "stop": 29.207142857142856,
-   "risk": 1.2428571428571438,
-   "A": 0.4142857142857143,
-   "qty": 1.9704433497536946,
-   "t": 1798171279162,
-   "status": "expired",
-   "msgId": 849
-  },
-  {
    "id": "omy2iw85kvw",
    "sym": "RAYUSDT",
    "base": "RAY",
@@ -883,7 +869,7 @@
  "lastBeat": 1798255261184,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T03:55:52.670Z",
+ "last": "2026-12-26T04:01:33.730Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -911,7 +897,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T03:55:52.671Z"
+  "updated": "2026-12-26T04:01:33.730Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
