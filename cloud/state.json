@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2l1atji8",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.0443,
-   "stop": 0.041870000000000004,
-   "risk": 0.0024299999999999947,
-   "A": 0.0008099999999999992,
-   "qty": 1354.4018058690745,
-   "t": 1798178474503,
-   "status": "expired",
-   "msgId": 861
-  },
-  {
    "id": "omy2m9qtznk",
    "sym": "RAYUSDT",
    "base": "RAY",
@@ -744,6 +730,20 @@
    "t": 1798261279553,
    "status": "open",
    "msgId": 982
+  },
+  {
+   "id": "omy40h64g5r",
+   "sym": "MEUSDT",
+   "base": "ME",
+   "kind": "crypto",
+   "entry": 0.03503,
+   "stop": 0.03049785714285714,
+   "risk": 0.00453214285714286,
+   "A": 0.0015107142857142858,
+   "qty": 1712.8175849272054,
+   "t": 1798264875328,
+   "status": "open",
+   "msgId": 986
   }
  ],
  "cool": {
@@ -865,13 +865,14 @@
   "SANDUSDT": 1798195549371,
   "HMSTRUSDT": 1798218081209,
   "MOVEUSDT": 1798258251836,
-  "MEUSDT": 1798261279553
+  "MEUSDT": 1798261279553,
+  "TUSDT": 1798264875328
  },
  "tgOffset": 220602619,
  "lastBeat": 1798262757039,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T05:55:55.700Z",
+ "last": "2026-12-26T06:01:29.800Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -899,7 +900,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T05:55:55.700Z"
+  "updated": "2026-12-26T06:01:29.801Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
