@@ -807,7 +807,7 @@
   "JSTUSDT": 1798218081209,
   "UMAUSDT": 1797145270962,
   "LTCUSDT": 1798196480418,
-  "TRXUSDT": 1798227342801,
+  "TRXUSDT": 1798255540382,
   "ETCUSDT": 1798110347601,
   "DOTUSDT": 1798196480418,
   "LSKUSDT": 1797512473650,
@@ -882,8 +882,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798255261184,
  "started": true,
- "src": "binance",
- "last": "2026-12-26T03:21:01.814Z",
+ "src": "bybit",
+ "last": "2026-12-26T03:26:01.579Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -911,7 +911,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T03:21:01.814Z"
+  "updated": "2026-12-26T03:26:01.580Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
