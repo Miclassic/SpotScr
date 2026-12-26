@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2zbbddku",
-   "sym": "EGLDUSDT",
-   "base": "EGLD",
-   "kind": "crypto",
-   "entry": 2.593,
-   "stop": 2.510071428571429,
-   "risk": 0.08292857142857102,
-   "A": 0.02764285714285705,
-   "qty": 23.139220979560356,
-   "t": 1798202456401,
-   "status": "expired",
-   "msgId": 923
-  },
-  {
    "id": "omy301hwomi",
    "sym": "CRVUSDT",
    "base": "CRV",
@@ -621,7 +607,7 @@
  "lastBeat": 1798288867267,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T12:41:07.798Z",
+ "last": "2026-12-26T12:46:06.482Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -649,7 +635,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T12:41:07.798Z"
+  "updated": "2026-12-26T12:46:06.482Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
