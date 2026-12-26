@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy2n6f9qpy",
-   "sym": "MORPHOUSDT",
-   "base": "MORPHO",
-   "kind": "crypto",
-   "entry": 1.565,
-   "stop": 1.5097142857142856,
-   "risk": 0.05528571428571438,
-   "A": 0.018428571428571478,
-   "qty": 38.33865814696486,
-   "t": 1798182072782,
-   "status": "expired",
-   "msgId": 868
-  },
-  {
    "id": "omy2oet6joy",
    "sym": "CATIUSDT",
    "base": "CATI",
@@ -730,6 +716,20 @@
    "t": 1798264875328,
    "status": "open",
    "msgId": 986
+  },
+  {
+   "id": "omy42mcl9f2",
+   "sym": "NOTUSDT",
+   "base": "NOT",
+   "kind": "crypto",
+   "entry": 0.000301,
+   "stop": 0.0002887857142857143,
+   "risk": 0.000012214285714285701,
+   "A": 0.000004071428571428566,
+   "qty": 199335.54817275747,
+   "t": 1798268476221,
+   "status": "open",
+   "msgId": 989
   }
  ],
  "cool": {
@@ -858,7 +858,7 @@
  "lastBeat": 1798266691728,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T06:55:51.725Z",
+ "last": "2026-12-26T07:01:26.219Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -886,7 +886,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T06:55:51.726Z"
+  "updated": "2026-12-26T07:01:26.219Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
