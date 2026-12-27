@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy4hmg4md5",
-   "sym": "CRVUSDT",
-   "base": "CRV",
-   "kind": "crypto",
-   "entry": 0.1418,
-   "stop": 0.1360357142857143,
-   "risk": 0.005764285714285722,
-   "A": 0.001921428571428572,
-   "qty": 423.13117066290545,
-   "t": 1798293675046,
-   "status": "expired",
-   "msgId": 1005
-  },
-  {
    "id": "omy4scc16ka",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -616,7 +602,7 @@
   "DOTUSDT": 1798196480418,
   "LSKUSDT": 1797512473650,
   "LITUSDT": 1798379752077,
-  "MONUSDT": 1798300879300,
+  "MONUSDT": 1798380078753,
   "CFXUSDT": 1797555672448,
   "FRAXUSDT": 1798272077005,
   "TRUMPUSDT": 1798178474503,
@@ -693,8 +679,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798379165837,
  "started": true,
- "src": "bybit",
- "last": "2026-12-27T13:56:39.680Z",
+ "src": "binance",
+ "last": "2026-12-27T14:01:30.767Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -722,7 +708,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T13:56:39.680Z"
+  "updated": "2026-12-27T14:01:30.767Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
