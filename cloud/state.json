@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy40h64g5r",
-   "sym": "MEUSDT",
-   "base": "ME",
-   "kind": "crypto",
-   "entry": 0.03503,
-   "stop": 0.03049785714285714,
-   "risk": 0.00453214285714286,
-   "A": 0.0015107142857142858,
-   "qty": 1712.8175849272054,
-   "t": 1798264875328,
-   "status": "expired",
-   "msgId": 986
-  },
-  {
    "id": "omy42mcl9f2",
    "sym": "NOTUSDT",
    "base": "NOT",
@@ -386,7 +372,7 @@
   "TAOUSDT": 1798293675046,
   "NOTUSDT": 1798246891469,
   "PUMPUSDT": 1798329685502,
-  "UNIUSDT": 1798315276376,
+  "UNIUSDT": 1798351276488,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798110079481,
   "FILUSDT": 1798203677928,
@@ -440,7 +426,7 @@
   "JTOUSDT": 1798178743490,
   "ZECUSDT": 1798236075020,
   "ATOMUSDT": 1798185944213,
-  "BATUSDT": 1798246891469,
+  "BATUSDT": 1798351276488,
   "CHZUSDT": 1798167679584,
   "SANDUSDT": 1798195549371,
   "HMSTRUSDT": 1798218081209,
@@ -455,7 +441,7 @@
  "lastBeat": 1798349157967,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T05:55:52.831Z",
+ "last": "2026-12-27T06:01:30.853Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -483,7 +469,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T05:55:52.831Z"
+  "updated": "2026-12-27T06:01:30.853Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
