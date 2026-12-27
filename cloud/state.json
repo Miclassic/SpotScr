@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy4vprimz6",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 188.8,
-   "stop": 179.45714285714286,
-   "risk": 9.342857142857156,
-   "A": 3.114285714285718,
-   "qty": 0.3177966101694915,
-   "t": 1798317344398,
-   "status": "expired",
-   "msgId": 1020
-  },
-  {
    "id": "omy50x7w8nb",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -862,7 +848,7 @@
  "lastBeat": 1798402266156,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T20:31:24.460Z",
+ "last": "2026-12-27T20:35:57.096Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -890,7 +876,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T20:31:24.460Z"
+  "updated": "2026-12-27T20:35:57.096Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
