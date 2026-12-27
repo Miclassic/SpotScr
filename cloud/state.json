@@ -437,10 +437,10 @@
   "HBARUSDT": 1798185944213,
   "XRPUSDT": 1798185944213,
   "ONDOUSDT": 1797775275318,
-  "WLFIUSDT": 1798180548119,
+  "WLFIUSDT": 1798344076250,
   "SOLUSDT": 1798200076458,
   "ARUSDT": 1798203358566,
-  "BNBUSDT": 1798315276376,
+  "BNBUSDT": 1798344076250,
   "ICPUSDT": 1797714072606,
   "PENDLEUSDT": 1798185674999,
   "STXUSDT": 1797714344654,
@@ -469,7 +469,7 @@
  "lastBeat": 1798341955713,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T03:56:10.459Z",
+ "last": "2026-12-27T04:01:30.388Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -497,7 +497,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T03:56:10.459Z"
+  "updated": "2026-12-27T04:01:30.388Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
