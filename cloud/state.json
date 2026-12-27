@@ -422,6 +422,20 @@
    "t": 1798331742306,
    "status": "open",
    "msgId": 1030
+  },
+  {
+   "id": "omy54gxflkp",
+   "sym": "LITUSDT",
+   "base": "LIT",
+   "kind": "crypto",
+   "entry": 2.6705,
+   "stop": 2.565285714285714,
+   "risk": 0.10521428571428615,
+   "A": 0.03507142857142868,
+   "qty": 22.467702677401235,
+   "t": 1798332048705,
+   "status": "open",
+   "msgId": 1032
   }
  ],
  "cool": {
@@ -475,7 +489,7 @@
   "ETCUSDT": 1798110347601,
   "DOTUSDT": 1798196480418,
   "LSKUSDT": 1797512473650,
-  "LITUSDT": 1798153547111,
+  "LITUSDT": 1798332048705,
   "MONUSDT": 1798300879300,
   "CFXUSDT": 1797555672448,
   "FRAXUSDT": 1798272077005,
@@ -552,8 +566,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798330564348,
  "started": true,
- "src": "binance",
- "last": "2026-12-27T00:35:55.014Z",
+ "src": "bybit",
+ "last": "2026-12-27T00:41:13.713Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -581,7 +595,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T00:35:55.015Z"
+  "updated": "2026-12-27T00:41:13.714Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
