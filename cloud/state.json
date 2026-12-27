@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy3nm9ok55",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 173.8,
-   "stop": 168.85000000000002,
-   "risk": 4.949999999999989,
-   "A": 1.6499999999999955,
-   "qty": 0.34522439585730724,
-   "t": 1798243278212,
-   "status": "expired",
-   "msgId": 956
-  },
-  {
-   "id": "omy3nm9okhm",
-   "sym": "TIAUSDT",
-   "base": "TIA",
-   "kind": "crypto",
-   "entry": 0.2517,
-   "stop": 0.24173571428571425,
-   "risk": 0.009964285714285731,
-   "A": 0.0033214285714285785,
-   "qty": 238.37902264600717,
-   "t": 1798243278212,
-   "status": "expired",
-   "msgId": 958
-  },
-  {
    "id": "omy3prpotal",
    "sym": "KAVAUSDT",
    "base": "KAVA",
@@ -479,7 +451,7 @@
   "ZKUSDT": 1796691672755,
   "XLMUSDT": 1798185944213,
   "ONEUSDT": 1797613274377,
-  "AAVEUSDT": 1798185674999,
+  "AAVEUSDT": 1798329685502,
   "WAXPUSDT": 1796990471659,
   "APEUSDT": 1797832875846,
   "JSTUSDT": 1798315276376,
@@ -497,7 +469,7 @@
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798293675046,
   "NOTUSDT": 1798246891469,
-  "PUMPUSDT": 1798243278212,
+  "PUMPUSDT": 1798329685502,
   "UNIUSDT": 1798315276376,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798110079481,
@@ -567,7 +539,7 @@
  "lastBeat": 1798326672546,
  "started": true,
  "src": "binance",
- "last": "2026-12-26T23:56:02.077Z",
+ "last": "2026-12-27T00:01:35.787Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -595,7 +567,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-26T23:56:02.077Z"
+  "updated": "2026-12-27T00:01:35.787Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
