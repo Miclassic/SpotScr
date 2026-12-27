@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy3ue24kb8",
-   "sym": "NOTUSDT",
-   "base": "NOT",
-   "kind": "crypto",
-   "entry": 0.000294,
-   "stop": 0.0002826428571428571,
-   "risk": 0.00001135714285714287,
-   "A": 0.0000037857142857142847,
-   "qty": 204081.63265306124,
-   "t": 1798254652484,
-   "status": "expired",
-   "msgId": 977
-  },
-  {
    "id": "omy3yc3lt3c",
    "sym": "MOVEUSDT",
    "base": "MOVE",
@@ -483,7 +469,7 @@
  "lastBeat": 1798338063577,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T03:05:56.029Z",
+ "last": "2026-12-27T03:11:06.842Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -511,7 +497,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T03:05:56.029Z"
+  "updated": "2026-12-27T03:11:06.842Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
