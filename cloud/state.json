@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy3px64m5i",
-   "sym": "MEUSDT",
-   "base": "ME",
-   "kind": "crypto",
-   "entry": 0.03003,
-   "stop": 0.028909285714285717,
-   "risk": 0.001120714285714284,
-   "A": 0.00037357142857142846,
-   "qty": 1998.001998001998,
-   "t": 1798247146054,
-   "status": "expired",
-   "msgId": 967
-  },
-  {
-   "id": "omy3px64mmp",
-   "sym": "MOVEUSDT",
-   "base": "MOVE",
-   "kind": "crypto",
-   "entry": 0.003998,
-   "stop": 0.0037140714285714286,
-   "risk": 0.00028392857142857126,
-   "A": 0.00009464285714285713,
-   "qty": 15007.503751875938,
-   "t": 1798247146054,
-   "status": "expired",
-   "msgId": 968
-  },
-  {
    "id": "omy3qzv8tqh",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -553,7 +525,7 @@
  "lastBeat": 1798330564348,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T01:05:53.537Z",
+ "last": "2026-12-27T01:11:07.514Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -581,7 +553,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T01:05:53.537Z"
+  "updated": "2026-12-27T01:11:07.514Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
