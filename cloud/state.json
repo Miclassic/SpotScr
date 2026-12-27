@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy4fa6nrxa",
-   "sym": "IDUSDT",
-   "base": "ID",
-   "kind": "crypto",
-   "entry": 0.0227,
-   "stop": 0.020107142857142858,
-   "risk": 0.0025928571428571433,
-   "A": 0.000864285714285714,
-   "qty": 2643.1718061674005,
-   "t": 1798289743671,
-   "status": "expired",
-   "msgId": 1001
-  },
-  {
    "id": "omy4hmg4md5",
    "sym": "CRVUSDT",
    "base": "CRV",
@@ -666,7 +652,7 @@
  "lastBeat": 1798375563085,
  "started": true,
  "src": "binance",
- "last": "2026-12-27T12:51:04.742Z",
+ "last": "2026-12-27T12:55:57.620Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -694,7 +680,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-27T12:51:04.742Z"
+  "updated": "2026-12-27T12:55:57.621Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
