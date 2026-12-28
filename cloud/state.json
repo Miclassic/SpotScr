@@ -632,6 +632,20 @@
    "t": 1798400158543,
    "status": "expired",
    "msgId": 1164
+  },
+  {
+   "id": "omy6r2juk66",
+   "sym": "EGLDUSDT",
+   "base": "EGLD",
+   "kind": "crypto",
+   "entry": 2.51,
+   "stop": 2.4219285714285714,
+   "risk": 0.08807142857142836,
+   "A": 0.02935714285714286,
+   "qty": 23.904382470119526,
+   "t": 1798430475260,
+   "status": "open",
+   "msgId": 1176
   }
  ],
  "cool": {
@@ -701,7 +715,7 @@
   "BONKUSDT": 1798185674999,
   "LDOUSDT": 1798394479097,
   "LINKUSDT": 1798383678269,
-  "SKYUSDT": 1798390883769,
+  "SKYUSDT": 1798430475260,
   "ADAUSDT": 1798189275298,
   "EIGENUSDT": 1798104669327,
   "CRVUSDT": 1798290081550,
@@ -764,7 +778,7 @@
  "lastBeat": 1798428679246,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T03:55:52.145Z",
+ "last": "2026-12-28T04:01:28.921Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -792,7 +806,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T03:55:52.145Z"
+  "updated": "2026-12-28T04:01:28.921Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
