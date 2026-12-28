@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5uxe618k",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2877,
-   "stop": 0.28660714285714284,
-   "risk": 0.0010928571428571732,
-   "A": 0.0003642857142857257,
-   "qty": 208.55057351407714,
-   "t": 1798376486905,
-   "status": "expired",
-   "msgId": 1103
-  },
-  {
-   "id": "omy5uxe61cz",
-   "sym": "HBARUSDT",
-   "base": "HBAR",
-   "kind": "crypto",
-   "entry": 0.04711,
-   "stop": 0.04598285714285714,
-   "risk": 0.0011271428571428613,
-   "A": 0.00037571428571428624,
-   "qty": 1273.6149437486733,
-   "t": 1798376486905,
-   "status": "expired",
-   "msgId": 1106
-  },
-  {
    "id": "omy5vg0d93a",
    "sym": "LTCUSDT",
    "base": "LTC",
@@ -568,7 +540,7 @@
  "lastBeat": 1798462554216,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T13:01:35.455Z",
+ "last": "2026-12-28T13:05:54.364Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -596,7 +568,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T13:01:35.455Z"
+  "updated": "2026-12-28T13:05:54.364Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
