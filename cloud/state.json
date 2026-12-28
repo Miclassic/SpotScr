@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5u0co6i4",
-   "sym": "LDOUSDT",
-   "base": "LDO",
-   "kind": "crypto",
-   "entry": 0.2214,
-   "stop": 0.21653571428571433,
-   "risk": 0.004864285714285682,
-   "A": 0.0016214285714285653,
-   "qty": 271.00271002710025,
-   "t": 1798374945318,
-   "status": "expired",
-   "msgId": 1101
-  },
-  {
    "id": "omy5uxe618k",
    "sym": "TRXUSDT",
    "base": "TRX",
@@ -568,7 +554,7 @@
  "lastBeat": 1798458667195,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T12:35:56.350Z",
+ "last": "2026-12-28T12:41:04.181Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -596,7 +582,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T12:35:56.350Z"
+  "updated": "2026-12-28T12:41:04.181Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
