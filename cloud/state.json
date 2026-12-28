@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy58kpgsg2",
-   "sym": "BIGTIMEUSDT",
-   "base": "BIGTIME",
-   "kind": "crypto",
-   "entry": 0.00615,
-   "stop": 0.005402142857142857,
-   "risk": 0.000747857142857143,
-   "A": 0.0002492857142857143,
-   "qty": 9756.09756097561,
-   "t": 1798338943468,
-   "status": "expired",
-   "msgId": 1038
-  },
-  {
    "id": "omy5i28hnma",
    "sym": "BNBUSDT",
    "base": "BNB",
@@ -778,7 +764,7 @@
  "lastBeat": 1798424770015,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T02:35:52.947Z",
+ "last": "2026-12-28T02:41:17.071Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -806,7 +792,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T02:35:52.948Z"
+  "updated": "2026-12-28T02:41:17.071Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
