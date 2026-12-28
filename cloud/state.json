@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5vg0d93a",
-   "sym": "LTCUSDT",
-   "base": "LTC",
-   "kind": "crypto",
-   "entry": 42.77,
-   "stop": 41.972857142857144,
-   "risk": 0.7971428571428589,
-   "A": 0.2657142857142861,
-   "qty": 1.4028524666822537,
-   "t": 1798377355485,
-   "status": "expired",
-   "msgId": 1109
-  },
-  {
    "id": "omy5z7j25qw",
    "sym": "BIOUSDT",
    "base": "BIO",
@@ -540,7 +526,7 @@
  "lastBeat": 1798462554216,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T13:16:00.101Z",
+ "last": "2026-12-28T13:21:07.525Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -568,7 +554,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T13:16:00.102Z"
+  "updated": "2026-12-28T13:21:07.525Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
