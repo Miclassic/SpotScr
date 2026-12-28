@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy690rbj2w",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.009362,
-   "stop": 0.008821785714285714,
-   "risk": 0.0005402142857142862,
-   "A": 0.00018007142857142888,
-   "qty": 6408.88698995941,
-   "t": 1798400158543,
-   "status": "expired",
-   "msgId": 1161
-  },
-  {
-   "id": "omy690rbjk9",
-   "sym": "ZILUSDT",
-   "base": "ZIL",
-   "kind": "crypto",
-   "entry": 0.00109,
-   "stop": 0.0010231428571428572,
-   "risk": 0.00006685714285714281,
-   "A": 0.000022285714285714277,
-   "qty": 55045.87155963302,
-   "t": 1798400158543,
-   "status": "expired",
-   "msgId": 1163
-  },
-  {
-   "id": "omy690rbje3",
-   "sym": "JUPUSDT",
-   "base": "JUP",
-   "kind": "crypto",
-   "entry": 0.1997,
-   "stop": 0.19404285714285713,
-   "risk": 0.005657142857142861,
-   "A": 0.001885714285714288,
-   "qty": 300.45067601402104,
-   "t": 1798400158543,
-   "status": "expired",
-   "msgId": 1164
-  },
-  {
    "id": "omy6r2juk66",
    "sym": "EGLDUSDT",
    "base": "EGLD",
@@ -428,7 +386,7 @@
  "lastBeat": 1798485667569,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T19:36:00.518Z",
+ "last": "2026-12-28T19:41:05.924Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -456,7 +414,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T19:36:00.518Z"
+  "updated": "2026-12-28T19:41:05.924Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
