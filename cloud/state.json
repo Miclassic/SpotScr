@@ -422,6 +422,20 @@
    "t": 1798459279199,
    "status": "open",
    "msgId": 1189
+  },
+  {
+   "id": "omy7ad7mkly",
+   "sym": "MEMEUSDT",
+   "base": "MEME",
+   "kind": "crypto",
+   "entry": 0.000374,
+   "stop": 0.0003598571428571429,
+   "risk": 0.0000141428571428571,
+   "A": 0.000004714285714285709,
+   "qty": 160427.80748663103,
+   "t": 1798462885340,
+   "status": "open",
+   "msgId": 1193
   }
  ],
  "cool": {
@@ -554,7 +568,7 @@
  "lastBeat": 1798462554216,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T12:55:54.879Z",
+ "last": "2026-12-28T13:01:35.455Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -582,7 +596,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T12:55:54.880Z"
+  "updated": "2026-12-28T13:01:35.455Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
