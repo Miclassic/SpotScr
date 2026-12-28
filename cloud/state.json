@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5ssqrt9v",
-   "sym": "BTCUSDT",
-   "base": "BTC",
-   "kind": "crypto",
-   "entry": 50017.82,
-   "stop": 49211.349285714285,
-   "risk": 806.4707142857151,
-   "A": 268.82357142857137,
-   "qty": 0.001199572472370847,
-   "t": 1798372910729,
-   "status": "expired",
-   "msgId": 1097
-  },
-  {
    "id": "omy5u0co6i4",
    "sym": "LDOUSDT",
    "base": "LDO",
@@ -582,7 +568,7 @@
  "lastBeat": 1798458667195,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T12:01:32.428Z",
+ "last": "2026-12-28T12:05:58.655Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -610,7 +596,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T12:01:32.428Z"
+  "updated": "2026-12-28T12:05:58.655Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
