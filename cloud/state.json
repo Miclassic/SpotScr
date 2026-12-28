@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy61cqaqe7",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003222,
-   "stop": 0.003095357142857143,
-   "risk": 0.00012664285714285685,
-   "A": 0.00004221428571428565,
-   "qty": 18621.973929236497,
-   "t": 1798387280162,
-   "status": "expired",
-   "msgId": 1125
-  },
-  {
-   "id": "omy61cqaqjf",
-   "sym": "HBARUSDT",
-   "base": "HBAR",
-   "kind": "crypto",
-   "entry": 0.04747,
-   "stop": 0.04615,
-   "risk": 0.0013200000000000017,
-   "A": 0.0004400000000000009,
-   "qty": 1263.9561828523279,
-   "t": 1798387280162,
-   "status": "expired",
-   "msgId": 1126
-  },
-  {
-   "id": "omy61cqaquc",
-   "sym": "BCHUSDT",
-   "base": "BCH",
-   "kind": "crypto",
-   "entry": 187.9,
-   "stop": 184.0857142857143,
-   "risk": 3.8142857142857167,
-   "A": 1.2714285714285722,
-   "qty": 0.31931878658861096,
-   "t": 1798387280162,
-   "status": "expired",
-   "msgId": 1127
-  },
-  {
    "id": "omy64q7j1an",
    "sym": "PUMPUSDT",
    "base": "PUMP",
@@ -554,7 +512,7 @@
  "lastBeat": 1798470096545,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T15:55:56.893Z",
+ "last": "2026-12-28T16:01:35.946Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -582,7 +540,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T15:55:56.894Z"
+  "updated": "2026-12-28T16:01:35.946Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
