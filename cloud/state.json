@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5lfr3iae",
-   "sym": "BNBUSDT",
-   "base": "BNB",
-   "kind": "crypto",
-   "entry": 470.2,
-   "stop": 464.0285714285714,
-   "risk": 6.171428571428578,
-   "A": 2.057142857142854,
-   "qty": 0.12760527435133986,
-   "t": 1798360547310,
-   "status": "expired",
-   "msgId": 1069
-  },
-  {
-   "id": "omy5lfr3i92",
-   "sym": "INJUSDT",
-   "base": "INJ",
-   "kind": "crypto",
-   "entry": 5.212,
-   "stop": 5.078071428571428,
-   "risk": 0.13392857142857206,
-   "A": 0.04464285714285727,
-   "qty": 11.511895625479664,
-   "t": 1798360547310,
-   "status": "expired",
-   "msgId": 1070
-  },
-  {
-   "id": "omy5lfr3iy",
-   "sym": "BCHUSDT",
-   "base": "BCH",
-   "kind": "crypto",
-   "entry": 186.9,
-   "stop": 183.79285714285714,
-   "risk": 3.107142857142861,
-   "A": 1.0357142857142878,
-   "qty": 0.32102728731942215,
-   "t": 1798360547310,
-   "status": "expired",
-   "msgId": 1071
-  },
-  {
    "id": "omy5mcptson",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -705,10 +663,10 @@
   "RUNEUSDT": 1798383944541
  },
  "tgOffset": 220602619,
- "lastBeat": 1798443367713,
+ "lastBeat": 1798447265614,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T08:35:57.386Z",
+ "last": "2026-12-28T08:41:06.122Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -736,7 +694,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T08:35:57.387Z"
+  "updated": "2026-12-28T08:41:06.122Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
