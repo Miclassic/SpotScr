@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5ieh9p2x",
-   "sym": "MEMEUSDT",
-   "base": "MEME",
-   "kind": "crypto",
-   "entry": 0.000374,
-   "stop": 0.00036199999999999996,
-   "risk": 0.00001200000000000002,
-   "A": 0.000004000000000000004,
-   "qty": 160427.80748663103,
-   "t": 1798355449069,
-   "status": "expired",
-   "msgId": 1059
-  },
-  {
    "id": "omy5k7ea2xm",
    "sym": "TRXUSDT",
    "base": "TRX",
@@ -736,7 +722,7 @@
  "lastBeat": 1798439756607,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T07:05:53.549Z",
+ "last": "2026-12-28T07:11:03.202Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -764,7 +750,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T07:05:53.550Z"
+  "updated": "2026-12-28T07:11:03.202Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
