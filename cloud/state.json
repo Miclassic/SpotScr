@@ -378,8 +378,22 @@
    "A": 0.010042857142857135,
    "qty": 151.32408575031525,
    "t": 1798470082681,
-   "status": "open",
+   "status": "expired",
    "msgId": 1197
+  },
+  {
+   "id": "omy7i0tjvc4",
+   "sym": "FRAXUSDT",
+   "base": "FRAX",
+   "kind": "crypto",
+   "entry": 0.4624,
+   "stop": 0.41695,
+   "risk": 0.04544999999999999,
+   "A": 0.015149999999999993,
+   "qty": 129.75778546712803,
+   "t": 1798475744155,
+   "status": "open",
+   "msgId": 1200
   }
  ],
  "cool": {
@@ -512,7 +526,7 @@
  "lastBeat": 1798473958525,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T16:31:24.790Z",
+ "last": "2026-12-28T16:35:58.026Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -540,7 +554,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T16:31:24.790Z"
+  "updated": "2026-12-28T16:35:58.026Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
