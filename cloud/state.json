@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5ou1lnb7",
-   "sym": "LTCUSDT",
-   "base": "LTC",
-   "kind": "crypto",
-   "entry": 42.49,
-   "stop": 41.63285714285714,
-   "risk": 0.8571428571428612,
-   "A": 0.2857142857142862,
-   "qty": 1.4120969639915273,
-   "t": 1798366252955,
-   "status": "expired",
-   "msgId": 1088
-  },
-  {
-   "id": "omy5ou1ln3e",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2873,
-   "stop": 0.2861428571428571,
-   "risk": 0.001157142857142912,
-   "A": 0.00038571428571429874,
-   "qty": 208.84093282283328,
-   "t": 1798366252955,
-   "status": "expired",
-   "msgId": 1089
-  },
-  {
-   "id": "omy5ou1lnzg",
-   "sym": "RUNEUSDT",
-   "base": "RUNE",
-   "kind": "crypto",
-   "entry": 0.489,
-   "stop": 0.4755,
-   "risk": 0.013500000000000012,
-   "A": 0.004500000000000004,
-   "qty": 122.69938650306749,
-   "t": 1798366252955,
-   "status": "expired",
-   "msgId": 1090
-  },
-  {
    "id": "omy5qmuq188",
    "sym": "LDOUSDT",
    "base": "LDO",
@@ -638,7 +596,7 @@
  "lastBeat": 1798450869767,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T10:06:07.830Z",
+ "last": "2026-12-28T10:11:10.335Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -666,7 +624,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T10:06:07.830Z"
+  "updated": "2026-12-28T10:11:10.335Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
