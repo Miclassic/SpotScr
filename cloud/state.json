@@ -296,6 +296,20 @@
    "t": 1798492558524,
    "status": "open",
    "msgId": 1213
+  },
+  {
+   "id": "omy7tnkczbz",
+   "sym": "PENDLEUSDT",
+   "base": "PENDLE",
+   "kind": "crypto",
+   "entry": 0.959,
+   "stop": 0.9185,
+   "risk": 0.04049999999999998,
+   "A": 0.013499999999999988,
+   "qty": 62.565172054223154,
+   "t": 1798495281107,
+   "status": "open",
+   "msgId": 1215
   }
  ],
  "cool": {
@@ -409,7 +423,7 @@
   "BIGTIMEUSDT": 1797818149498,
   "CATIUSDT": 1798480876348,
   "PHAUSDT": 1798124477396,
-  "JTOUSDT": 1798178743490,
+  "JTOUSDT": 1798495281107,
   "ZECUSDT": 1798387280162,
   "ATOMUSDT": 1798185944213,
   "BATUSDT": 1798351276488,
@@ -428,7 +442,7 @@
  "lastBeat": 1798493480567,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T21:55:56.006Z",
+ "last": "2026-12-28T22:01:34.829Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -456,7 +470,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T21:55:56.006Z"
+  "updated": "2026-12-28T22:01:34.829Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
