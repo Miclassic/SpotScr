@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy5z7j25qw",
-   "sym": "BIOUSDT",
-   "base": "BIO",
-   "kind": "crypto",
-   "entry": 0.01348,
-   "stop": 0.012721428571428571,
-   "risk": 0.0007585714285714296,
-   "A": 0.00025285714285714294,
-   "qty": 4451.038575667656,
-   "t": 1798383678269,
-   "status": "expired",
-   "msgId": 1118
-  },
-  {
    "id": "omy61cqaqe7",
    "sym": "PUMPUSDT",
    "base": "PUMP",
@@ -422,6 +408,20 @@
    "t": 1798468543670,
    "status": "open",
    "msgId": 1196
+  },
+  {
+   "id": "omy7enh4plf",
+   "sym": "FRAXUSDT",
+   "base": "FRAX",
+   "kind": "crypto",
+   "entry": 0.3965,
+   "stop": 0.3663714285714286,
+   "risk": 0.030128571428571393,
+   "A": 0.010042857142857135,
+   "qty": 151.32408575031525,
+   "t": 1798470082681,
+   "status": "open",
+   "msgId": 1197
   }
  ],
  "cool": {
@@ -551,10 +551,10 @@
   "RUNEUSDT": 1798383944541
  },
  "tgOffset": 220602619,
- "lastBeat": 1798466157593,
+ "lastBeat": 1798470096545,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T14:55:55.002Z",
+ "last": "2026-12-28T15:01:36.719Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -582,7 +582,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T14:55:55.002Z"
+  "updated": "2026-12-28T15:01:36.719Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
