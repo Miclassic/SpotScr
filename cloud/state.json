@@ -282,6 +282,20 @@
    "t": 1798491681484,
    "status": "open",
    "msgId": 1211
+  },
+  {
+   "id": "omy7s17loxp",
+   "sym": "JSTUSDT",
+   "base": "JST",
+   "kind": "crypto",
+   "entry": 0.17199,
+   "stop": 0.16885714285714287,
+   "risk": 0.0031328571428571317,
+   "A": 0.0010442857142857118,
+   "qty": 348.8574917146346,
+   "t": 1798492558524,
+   "status": "open",
+   "msgId": 1213
   }
  ],
  "cool": {
@@ -413,8 +427,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798489559333,
  "started": true,
- "src": "binance",
- "last": "2026-12-28T21:11:00.382Z",
+ "src": "bybit",
+ "last": "2026-12-28T21:16:28.945Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -442,7 +456,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T21:11:00.383Z"
+  "updated": "2026-12-28T21:16:28.945Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
