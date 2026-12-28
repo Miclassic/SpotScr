@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy64q7j1an",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003272,
-   "stop": 0.0031235000000000004,
-   "risk": 0.00014849999999999976,
-   "A": 0.00004949999999999994,
-   "qty": 18337.408312958436,
-   "t": 1798392947869,
-   "status": "expired",
-   "msgId": 1134
-  },
-  {
    "id": "omy65n115nt",
    "sym": "ETHUSDT",
    "base": "ETH",
@@ -526,7 +512,7 @@
  "lastBeat": 1798477867628,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T17:31:25.726Z",
+ "last": "2026-12-28T17:36:02.621Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -554,7 +540,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T17:31:25.726Z"
+  "updated": "2026-12-28T17:36:02.621Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
