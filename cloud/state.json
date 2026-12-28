@@ -575,7 +575,7 @@
   "BONKUSDT": 1798185674999,
   "LDOUSDT": 1798394479097,
   "LINKUSDT": 1798383678269,
-  "SKYUSDT": 1798430475260,
+  "SKYUSDT": 1798452079844,
   "ADAUSDT": 1798189275298,
   "EIGENUSDT": 1798104669327,
   "CRVUSDT": 1798290081550,
@@ -638,7 +638,7 @@
  "lastBeat": 1798450869767,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T09:55:54.433Z",
+ "last": "2026-12-28T10:01:29.781Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -666,7 +666,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T09:55:54.433Z"
+  "updated": "2026-12-28T10:01:29.781Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
