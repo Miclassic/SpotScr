@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy684jtir8",
-   "sym": "LINKUSDT",
-   "base": "LINK",
-   "kind": "crypto",
-   "entry": 7.932,
-   "stop": 7.750500000000001,
-   "risk": 0.18149999999999977,
-   "A": 0.06050000000000003,
-   "qty": 7.5642965204236,
-   "t": 1798398655830,
-   "status": "expired",
-   "msgId": 1160
-  },
-  {
    "id": "omy690rbj2w",
    "sym": "MONUSDT",
    "base": "MON",
@@ -442,7 +428,7 @@
  "lastBeat": 1798481768829,
  "started": true,
  "src": "binance",
- "last": "2026-12-28T19:06:00.292Z",
+ "last": "2026-12-28T19:11:12.661Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -470,7 +456,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-28T19:06:00.292Z"
+  "updated": "2026-12-28T19:11:12.662Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
