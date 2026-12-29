@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7i0tjvc4",
-   "sym": "FRAXUSDT",
-   "base": "FRAX",
-   "kind": "crypto",
-   "entry": 0.4624,
-   "stop": 0.41695,
-   "risk": 0.04544999999999999,
-   "A": 0.015149999999999993,
-   "qty": 129.75778546712803,
-   "t": 1798475744155,
-   "status": "expired",
-   "msgId": 1200
-  },
-  {
    "id": "omy7rievgq8",
    "sym": "ZECUSDT",
    "base": "ZEC",
@@ -736,7 +722,7 @@
  "lastBeat": 1798561277840,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T16:35:56.426Z",
+ "last": "2026-12-29T16:41:10.805Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -764,7 +750,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T16:35:56.426Z"
+  "updated": "2026-12-29T16:41:10.806Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
