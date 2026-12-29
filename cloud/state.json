@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7ad7mkly",
-   "sym": "MEMEUSDT",
-   "base": "MEME",
-   "kind": "crypto",
-   "entry": 0.000374,
-   "stop": 0.0003598571428571429,
-   "risk": 0.0000141428571428571,
-   "A": 0.000004714285714285709,
-   "qty": 160427.80748663103,
-   "t": 1798462885340,
-   "status": "expired",
-   "msgId": 1193
-  },
-  {
    "id": "omy7blemd9r",
    "sym": "CATIUSDT",
    "base": "CATI",
@@ -685,7 +671,7 @@
   "ASTERUSDT": 1798394479097,
   "FILUSDT": 1798394479097,
   "BONKUSDT": 1798185674999,
-  "LDOUSDT": 1798524341751,
+  "LDOUSDT": 1798549287578,
   "LINKUSDT": 1798383678269,
   "SKYUSDT": 1798452079844,
   "ADAUSDT": 1798189275298,
@@ -750,7 +736,7 @@
  "lastBeat": 1798546568330,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T12:55:58.993Z",
+ "last": "2026-12-29T13:01:37.618Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -778,7 +764,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T12:55:58.993Z"
+  "updated": "2026-12-29T13:01:37.618Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
