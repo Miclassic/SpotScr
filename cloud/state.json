@@ -560,7 +560,7 @@
    "A": 2.3214285714285716,
    "qty": 0.33222591362126247,
    "t": 1798521654128,
-   "status": "open",
+   "status": "expired",
    "msgId": 1285
   },
   {
@@ -747,10 +747,10 @@
   "RUNEUSDT": 1798509948337
  },
  "tgOffset": 220602619,
- "lastBeat": 1798523463156,
+ "lastBeat": 1798527362413,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T06:51:00.928Z",
+ "last": "2026-12-29T06:56:03.202Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -778,7 +778,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T06:51:00.928Z"
+  "updated": "2026-12-29T06:56:03.202Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
