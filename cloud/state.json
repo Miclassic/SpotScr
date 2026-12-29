@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy6t7rqi5m",
-   "sym": "CATIUSDT",
-   "base": "CATI",
-   "kind": "crypto",
-   "entry": 0.04741,
-   "stop": 0.04308142857142857,
-   "risk": 0.004328571428571432,
-   "A": 0.0014428571428571435,
-   "qty": 1265.5557899177388,
-   "t": 1798434077994,
-   "status": "expired",
-   "msgId": 1178
-  },
-  {
    "id": "omy71y7vcx3",
    "sym": "FRAXUSDT",
    "base": "FRAX",
@@ -680,7 +666,7 @@
  "lastBeat": 1798519861360,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T04:55:54.623Z",
+ "last": "2026-12-29T05:01:28.434Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -708,7 +694,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T04:55:54.623Z"
+  "updated": "2026-12-29T05:01:28.434Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
