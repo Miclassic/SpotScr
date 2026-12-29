@@ -492,6 +492,20 @@
    "t": 1798515655850,
    "status": "open",
    "msgId": 1270
+  },
+  {
+   "id": "omy85yor82e",
+   "sym": "ARUSDT",
+   "base": "AR",
+   "kind": "crypto",
+   "entry": 2.063,
+   "stop": 1.9914285714285715,
+   "risk": 0.07157142857142862,
+   "A": 0.02385714285714286,
+   "qty": 29.0838584585555,
+   "t": 1798515955412,
+   "status": "open",
+   "msgId": 1271
   }
  ],
  "cool": {
@@ -621,10 +635,10 @@
   "RUNEUSDT": 1798509948337
  },
  "tgOffset": 220602619,
- "lastBeat": 1798512072577,
+ "lastBeat": 1798515981475,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T03:41:05.892Z",
+ "last": "2026-12-29T03:46:21.627Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -652,7 +666,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T03:41:05.892Z"
+  "updated": "2026-12-29T03:46:21.627Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
