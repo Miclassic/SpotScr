@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7uvqwqfk",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003441,
-   "stop": 0.0032320714285714288,
-   "risk": 0.00020892857142857128,
-   "A": 0.00006964285714285709,
-   "qty": 17436.791630340016,
-   "t": 1798497342458,
-   "status": "expired",
-   "msgId": 1218
-  },
-  {
    "id": "omy7x0z3q1m",
    "sym": "PENDLEUSDT",
    "base": "PENDLE",
@@ -666,7 +652,7 @@
  "lastBeat": 1798580160337,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T22:31:22.994Z",
+ "last": "2026-12-29T22:35:55.639Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -694,7 +680,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T22:31:22.994Z"
+  "updated": "2026-12-29T22:35:55.640Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
