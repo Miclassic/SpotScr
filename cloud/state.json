@@ -654,7 +654,7 @@
   "INJUSDT": 1798354877819,
   "DOGSUSDT": 1796367666389,
   "MORPHOUSDT": 1798398080554,
-  "MEMEUSDT": 1798459279199,
+  "MEMEUSDT": 1798538748535,
   "ACTUSDT": 1797051671044,
   "PEPEUSDT": 1798192875833,
   "WOOUSDT": 1797501667392,
@@ -750,7 +750,7 @@
  "lastBeat": 1798535160686,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T09:55:55.186Z",
+ "last": "2026-12-29T10:05:58.468Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -778,7 +778,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T09:55:55.186Z"
+  "updated": "2026-12-29T10:05:58.468Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
