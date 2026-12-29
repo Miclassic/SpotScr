@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7dqhme4o",
-   "sym": "MEMEUSDT",
-   "base": "MEME",
-   "kind": "crypto",
-   "entry": 0.000388,
-   "stop": 0.00037192857142857145,
-   "risk": 0.00001607142857142855,
-   "A": 0.000005357142857142852,
-   "qty": 154639.17525773196,
-   "t": 1798468543670,
-   "status": "expired",
-   "msgId": 1196
-  },
-  {
    "id": "omy7enh4plf",
    "sym": "FRAXUSDT",
    "base": "FRAX",
@@ -736,7 +722,7 @@
  "lastBeat": 1798554067032,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T14:35:55.925Z",
+ "last": "2026-12-29T14:41:09.266Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -764,7 +750,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T14:35:55.926Z"
+  "updated": "2026-12-29T14:41:09.266Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
