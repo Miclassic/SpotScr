@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7s17loxp",
-   "sym": "JSTUSDT",
-   "base": "JST",
-   "kind": "crypto",
-   "entry": 0.17199,
-   "stop": 0.16885714285714287,
-   "risk": 0.0031328571428571317,
-   "A": 0.0010442857142857118,
-   "qty": 348.8574917146346,
-   "t": 1798492558524,
-   "status": "expired",
-   "msgId": 1213
-  },
-  {
    "id": "omy7tnkczbz",
    "sym": "PENDLEUSDT",
    "base": "PENDLE",
@@ -694,7 +680,7 @@
  "lastBeat": 1798576299721,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T21:11:02.818Z",
+ "last": "2026-12-29T21:16:15.648Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -722,7 +708,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T21:11:02.818Z"
+  "updated": "2026-12-29T21:16:15.648Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
