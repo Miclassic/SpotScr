@@ -719,10 +719,10 @@
   "RUNEUSDT": 1798509948337
  },
  "tgOffset": 220602619,
- "lastBeat": 1798568759588,
+ "lastBeat": 1798572681627,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T19:25:56.673Z",
+ "last": "2026-12-29T19:31:22.200Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -750,7 +750,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T19:25:56.673Z"
+  "updated": "2026-12-29T19:31:22.200Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
