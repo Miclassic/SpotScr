@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy6r2juk66",
-   "sym": "EGLDUSDT",
-   "base": "EGLD",
-   "kind": "crypto",
-   "entry": 2.51,
-   "stop": 2.4219285714285714,
-   "risk": 0.08807142857142836,
-   "A": 0.02935714285714286,
-   "qty": 23.904382470119526,
-   "t": 1798430475260,
-   "status": "expired",
-   "msgId": 1176
-  },
-  {
    "id": "omy6t7rqi5m",
    "sym": "CATIUSDT",
    "base": "CATI",
@@ -506,6 +492,34 @@
    "t": 1798515955412,
    "status": "open",
    "msgId": 1271
+  },
+  {
+   "id": "omy86ig77a",
+   "sym": "ZECUSDT",
+   "base": "ZEC",
+   "kind": "crypto",
+   "entry": 828.1,
+   "stop": 792.4642857142858,
+   "risk": 35.63571428571424,
+   "A": 11.878571428571417,
+   "qty": 0.07245501750996257,
+   "t": 1798516877443,
+   "status": "open",
+   "msgId": 1276
+  },
+  {
+   "id": "omy86ig778w",
+   "sym": "UNIUSDT",
+   "base": "UNI",
+   "kind": "crypto",
+   "entry": 4.837,
+   "stop": 4.6047142857142855,
+   "risk": 0.2322857142857142,
+   "A": 0.07742857142857153,
+   "qty": 12.404382881951623,
+   "t": 1798516877443,
+   "status": "open",
+   "msgId": 1277
   }
  ],
  "cool": {
@@ -565,7 +579,7 @@
   "FRAXUSDT": 1798481146203,
   "TRUMPUSDT": 1798178474503,
   "FLOKIUSDT": 1797683139577,
-  "TAOUSDT": 1798401680966,
+  "TAOUSDT": 1798516877443,
   "NOTUSDT": 1798246891469,
   "PUMPUSDT": 1798502747411,
   "UNIUSDT": 1798509948337,
@@ -638,7 +652,7 @@
  "lastBeat": 1798515981475,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T03:55:57.139Z",
+ "last": "2026-12-29T04:01:32.138Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -666,7 +680,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T03:55:57.139Z"
+  "updated": "2026-12-29T04:01:32.138Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
