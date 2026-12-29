@@ -632,7 +632,7 @@
   "EGLDUSDT": 1798513293126,
   "BIGTIMEUSDT": 1797818149498,
   "CATIUSDT": 1798480876348,
-  "PHAUSDT": 1798563682030,
+  "PHAUSDT": 1798585282723,
   "JTOUSDT": 1798521354799,
   "ZECUSDT": 1798562144160,
   "ATOMUSDT": 1798185944213,
@@ -652,7 +652,7 @@
  "lastBeat": 1798584064296,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T22:56:06.497Z",
+ "last": "2026-12-29T23:01:36.701Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -680,7 +680,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T22:56:06.497Z"
+  "updated": "2026-12-29T23:01:36.701Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
