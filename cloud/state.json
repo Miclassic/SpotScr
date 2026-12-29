@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7rievgq8",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 811.7,
-   "stop": 777.6285714285715,
-   "risk": 34.071428571428555,
-   "A": 11.357142857142858,
-   "qty": 0.07391893556732783,
-   "t": 1798491681484,
-   "status": "expired",
-   "msgId": 1210
-  },
-  {
-   "id": "omy7rievg4d",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003377,
-   "stop": 0.0031922857142857143,
-   "risk": 0.00018471428571428545,
-   "A": 0.0000615714285714285,
-   "qty": 17767.249037607344,
-   "t": 1798491681484,
-   "status": "expired",
-   "msgId": 1211
-  },
-  {
    "id": "omy7s17loxp",
    "sym": "JSTUSDT",
    "base": "JST",
@@ -722,7 +694,7 @@
  "lastBeat": 1798576299721,
  "started": true,
  "src": "binance",
- "last": "2026-12-29T21:01:33.350Z",
+ "last": "2026-12-29T21:06:04.299Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -750,7 +722,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-29T21:01:33.350Z"
+  "updated": "2026-12-29T21:06:04.300Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
