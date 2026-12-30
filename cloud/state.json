@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy89ctwwe3",
-   "sym": "TAOUSDT",
-   "base": "TAO",
-   "kind": "crypto",
-   "entry": 180.6,
-   "stop": 173.63571428571427,
-   "risk": 6.964285714285722,
-   "A": 2.3214285714285716,
-   "qty": 0.33222591362126247,
-   "t": 1798521654128,
-   "status": "expired",
-   "msgId": 1285
-  },
-  {
    "id": "omy89vut47u",
    "sym": "EGLDUSDT",
    "base": "EGLD",
@@ -400,7 +386,7 @@
  "lastBeat": 1798606895933,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T05:21:05.583Z",
+ "last": "2026-12-30T05:25:57.414Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -428,7 +414,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T05:21:05.583Z"
+  "updated": "2026-12-30T05:25:57.414Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
