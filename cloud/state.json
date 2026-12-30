@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy85s9m2it",
-   "sym": "JTOUSDT",
-   "base": "JTO",
-   "kind": "crypto",
-   "entry": 0.1755,
-   "stop": 0.16622142857142855,
-   "risk": 0.009278571428571442,
-   "A": 0.003092857142857145,
-   "qty": 341.8803418803419,
-   "t": 1798515655850,
-   "status": "expired",
-   "msgId": 1270
-  },
-  {
    "id": "omy85yor82e",
    "sym": "ARUSDT",
    "base": "AR",
@@ -498,7 +484,7 @@
  "lastBeat": 1798599358731,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T03:35:57.688Z",
+ "last": "2026-12-30T03:41:18.190Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -526,7 +512,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T03:35:57.688Z"
+  "updated": "2026-12-30T03:41:18.191Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
