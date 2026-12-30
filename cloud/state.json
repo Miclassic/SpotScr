@@ -646,6 +646,34 @@
    "t": 1798668080320,
    "status": "open",
    "msgId": 1425
+  },
+  {
+   "id": "omyaovli47n",
+   "sym": "UNIUSDT",
+   "base": "UNI",
+   "kind": "crypto",
+   "entry": 4.865,
+   "stop": 4.631428571428573,
+   "risk": 0.23357142857142765,
+   "A": 0.07785714285714265,
+   "qty": 12.332990750256936,
+   "t": 1798668656284,
+   "status": "open",
+   "msgId": 1426
+  },
+  {
+   "id": "omyaovli4lb",
+   "sym": "TRXUSDT",
+   "base": "TRX",
+   "kind": "crypto",
+   "entry": 0.287,
+   "stop": 0.2852642857142857,
+   "risk": 0.0017357142857142849,
+   "A": 0.0005785714285714323,
+   "qty": 209.05923344947738,
+   "t": 1798668656284,
+   "status": "open",
+   "msgId": 1427
   }
  ],
  "cool": {
@@ -778,8 +806,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798667166076,
  "started": true,
- "src": "binance",
- "last": "2026-12-30T22:05:54.742Z",
+ "src": "bybit",
+ "last": "2026-12-30T22:11:27.828Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -807,7 +835,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T22:05:54.743Z"
+  "updated": "2026-12-30T22:11:27.828Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
