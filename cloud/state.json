@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy7y3lebuc",
-   "sym": "UNIUSDT",
-   "base": "UNI",
-   "kind": "crypto",
-   "entry": 4.637,
-   "stop": 4.463214285714285,
-   "risk": 0.17378571428571465,
-   "A": 0.05792857142857155,
-   "qty": 12.939400474444685,
-   "t": 1798502747411,
-   "status": "expired",
-   "msgId": 1231
-  },
-  {
    "id": "omy808qp5u7",
    "sym": "BCHUSDT",
    "base": "BCH",
@@ -582,7 +568,7 @@
  "lastBeat": 1798587967316,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T00:05:59.257Z",
+ "last": "2026-12-30T00:11:08.915Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -610,7 +596,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T00:05:59.257Z"
+  "updated": "2026-12-30T00:11:08.916Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
