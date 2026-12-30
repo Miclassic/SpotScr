@@ -324,6 +324,34 @@
    "t": 1798617689151,
    "status": "open",
    "msgId": 1354
+  },
+  {
+   "id": "omy9wo8kys8",
+   "sym": "SOLUSDT",
+   "base": "SOL",
+   "kind": "crypto",
+   "entry": 60.74,
+   "stop": 59.225,
+   "risk": 1.5150000000000006,
+   "A": 0.505000000000001,
+   "qty": 0.9878169245966414,
+   "t": 1798621283698,
+   "status": "open",
+   "msgId": 1359
+  },
+  {
+   "id": "omy9wo8kyvq",
+   "sym": "NEARUSDT",
+   "base": "NEAR",
+   "kind": "crypto",
+   "entry": 2.396,
+   "stop": 2.243642857142857,
+   "risk": 0.15235714285714286,
+   "A": 0.05078571428571431,
+   "qty": 25.041736227045075,
+   "t": 1798621283698,
+   "status": "open",
+   "msgId": 1360
   }
  ],
  "cool": {
@@ -426,14 +454,14 @@
   "WLFIUSDT": 1798387544913,
   "SOLUSDT": 1798530057808,
   "ARUSDT": 1798617689151,
-  "BNBUSDT": 1798535148670,
+  "BNBUSDT": 1798621283698,
   "ICPUSDT": 1797714072606,
-  "PENDLEUSDT": 1798491681484,
+  "PENDLEUSDT": 1798621283698,
   "STXUSDT": 1797714344654,
   "GRAMUSDT": 1797775275318,
   "BTCUSDT": 1798610485493,
   "CELOUSDT": 1797724880222,
-  "EGLDUSDT": 1798513293126,
+  "EGLDUSDT": 1798621283698,
   "BIGTIMEUSDT": 1797818149498,
   "CATIUSDT": 1798616147622,
   "PHAUSDT": 1798617689151,
@@ -456,7 +484,7 @@
  "lastBeat": 1798617959011,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T08:55:56.066Z",
+ "last": "2026-12-30T09:01:39.713Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -484,7 +512,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T08:55:56.066Z"
+  "updated": "2026-12-30T09:01:39.714Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
