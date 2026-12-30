@@ -299,7 +299,7 @@
   "MUBUSDT": 1796306476944,
   "SNDKBUSDT": 1796306479019,
   "SNXXBUSDT": 1796309141337,
-  "NEARUSDT": 1796335269741,
+  "NEARUSDT": 1798614086180,
   "SOXLBUSDT": 1796310068358,
   "ANTBUSDT": 1796310068358,
   "KORUBUSDT": 1796310068358,
@@ -414,7 +414,7 @@
  "lastBeat": 1798610506644,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T06:55:57.078Z",
+ "last": "2026-12-30T07:01:39.656Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -442,7 +442,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T06:55:57.078Z"
+  "updated": "2026-12-30T07:01:39.656Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
