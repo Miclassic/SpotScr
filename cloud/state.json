@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy896ey7is",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2861,
-   "stop": 0.28412857142857145,
-   "risk": 0.0019714285714285684,
-   "A": 0.0006571428571428602,
-   "qty": 209.7168822090178,
-   "t": 1798521354799,
-   "status": "expired",
-   "msgId": 1283
-  },
-  {
    "id": "omy89ctwwe3",
    "sym": "TAOUSDT",
    "base": "TAO",
@@ -414,7 +400,7 @@
  "lastBeat": 1798606895933,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T05:11:05.910Z",
+ "last": "2026-12-30T05:16:25.294Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -442,7 +428,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T05:11:05.910Z"
+  "updated": "2026-12-30T05:16:25.294Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
