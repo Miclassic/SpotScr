@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy86ig77a",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 828.1,
-   "stop": 792.4642857142858,
-   "risk": 35.63571428571424,
-   "A": 11.878571428571417,
-   "qty": 0.07245501750996257,
-   "t": 1798516877443,
-   "status": "expired",
-   "msgId": 1276
-  },
-  {
-   "id": "omy86ig778w",
-   "sym": "UNIUSDT",
-   "base": "UNI",
-   "kind": "crypto",
-   "entry": 4.837,
-   "stop": 4.6047142857142855,
-   "risk": 0.2322857142857142,
-   "A": 0.07742857142857153,
-   "qty": 12.404382881951623,
-   "t": 1798516877443,
-   "status": "expired",
-   "msgId": 1277
-  },
-  {
    "id": "omy871ak9d2",
    "sym": "AAVEUSDT",
    "base": "AAVE",
@@ -467,10 +439,10 @@
   "RUNEUSDT": 1798509948337
  },
  "tgOffset": 220602619,
- "lastBeat": 1798599358731,
+ "lastBeat": 1798603295643,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T03:55:56.981Z",
+ "last": "2026-12-30T04:01:36.100Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -498,7 +470,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T03:55:56.981Z"
+  "updated": "2026-12-30T04:01:36.100Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
