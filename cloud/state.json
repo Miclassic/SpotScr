@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy89vut47u",
-   "sym": "EGLDUSDT",
-   "base": "EGLD",
-   "kind": "crypto",
-   "entry": 2.472,
-   "stop": 2.387785714285714,
-   "risk": 0.0842142857142858,
-   "A": 0.028071428571428653,
-   "qty": 24.271844660194176,
-   "t": 1798522541752,
-   "status": "expired",
-   "msgId": 1286
-  },
-  {
    "id": "omy8asyawk8",
    "sym": "RUNEUSDT",
    "base": "RUNE",
@@ -386,7 +372,7 @@
  "lastBeat": 1798606895933,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T05:31:20.851Z",
+ "last": "2026-12-30T05:35:56.863Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -414,7 +400,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T05:31:20.851Z"
+  "updated": "2026-12-30T05:35:56.863Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
