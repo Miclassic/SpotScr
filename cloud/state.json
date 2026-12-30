@@ -548,6 +548,20 @@
    "t": 1798634757607,
    "status": "open",
    "msgId": 1387
+  },
+  {
+   "id": "omya7e0r4yi",
+   "sym": "UNIUSDT",
+   "base": "UNI",
+   "kind": "crypto",
+   "entry": 4.699,
+   "stop": 4.532071428571427,
+   "risk": 0.16692857142857243,
+   "A": 0.05564285714285733,
+   "qty": 12.768674185997021,
+   "t": 1798639282768,
+   "status": "open",
+   "msgId": 1393
   }
  ],
  "cool": {
@@ -680,7 +694,7 @@
  "lastBeat": 1798637481284,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T13:55:57.442Z",
+ "last": "2026-12-30T14:01:32.692Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -708,7 +722,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T13:55:57.442Z"
+  "updated": "2026-12-30T14:01:32.692Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
