@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy8nnwb080",
-   "sym": "TRXUSDT",
-   "base": "TRX",
-   "kind": "crypto",
-   "entry": 0.2868,
-   "stop": 0.2847,
-   "risk": 0.0020999999999999908,
-   "A": 0.0007000000000000022,
-   "qty": 209.20502092050208,
-   "t": 1798545685068,
-   "status": "expired",
-   "msgId": 1317
-  },
-  {
    "id": "omy8ry9rrd5",
    "sym": "JSTUSDT",
    "base": "JST",
@@ -554,7 +540,7 @@
   "TAOUSDT": 1798592488534,
   "NOTUSDT": 1798246891469,
   "PUMPUSDT": 1798610485493,
-  "UNIUSDT": 1798610485493,
+  "UNIUSDT": 1798632345399,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798394479097,
   "FILUSDT": 1798394479097,
@@ -599,7 +585,7 @@
   "PENDLEUSDT": 1798621283698,
   "STXUSDT": 1797714344654,
   "GRAMUSDT": 1797775275318,
-  "BTCUSDT": 1798610485493,
+  "BTCUSDT": 1798632345399,
   "CELOUSDT": 1797724880222,
   "EGLDUSDT": 1798621283698,
   "BIGTIMEUSDT": 1797818149498,
@@ -624,7 +610,7 @@
  "lastBeat": 1798629669997,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T12:01:32.958Z",
+ "last": "2026-12-30T12:05:57.585Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -652,7 +638,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T12:01:32.958Z"
+  "updated": "2026-12-30T12:05:57.585Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
