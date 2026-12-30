@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy85yor82e",
-   "sym": "ARUSDT",
-   "base": "AR",
-   "kind": "crypto",
-   "entry": 2.063,
-   "stop": 1.9914285714285715,
-   "risk": 0.07157142857142862,
-   "A": 0.02385714285714286,
-   "qty": 29.0838584585555,
-   "t": 1798515955412,
-   "status": "expired",
-   "msgId": 1271
-  },
-  {
    "id": "omy86ig77a",
    "sym": "ZECUSDT",
    "base": "ZEC",
@@ -484,7 +470,7 @@
  "lastBeat": 1798599358731,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T03:46:05.005Z",
+ "last": "2026-12-30T03:51:07.041Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -512,7 +498,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T03:46:05.006Z"
+  "updated": "2026-12-30T03:51:07.042Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
