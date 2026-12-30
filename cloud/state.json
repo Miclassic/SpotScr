@@ -462,7 +462,7 @@
    "A": 0.013785714285714299,
    "qty": 60,
    "t": 1798629067355,
-   "status": "open",
+   "status": "expired",
    "msgId": 1377
   },
   {
@@ -534,6 +534,20 @@
    "t": 1798634147470,
    "status": "open",
    "msgId": 1386
+  },
+  {
+   "id": "omya4p1475t",
+   "sym": "PENDLEUSDT",
+   "base": "PENDLE",
+   "kind": "crypto",
+   "entry": 1.003,
+   "stop": 0.9627142857142856,
+   "risk": 0.04028571428571426,
+   "A": 0.013428571428571432,
+   "qty": 59.82053838484547,
+   "t": 1798634757607,
+   "status": "open",
+   "msgId": 1387
   }
  ],
  "cool": {
@@ -666,7 +680,7 @@
  "lastBeat": 1798633564197,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T12:41:06.959Z",
+ "last": "2026-12-30T12:46:07.567Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -694,7 +708,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T12:41:06.959Z"
+  "updated": "2026-12-30T12:46:07.567Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
