@@ -642,7 +642,7 @@
   "ZROUSDT": 1797775275318,
   "FFUSDT": 1797692474897,
   "SUIUSDT": 1798394479097,
-  "DASHUSDT": 1798398346708,
+  "DASHUSDT": 1798635682727,
   "DOGEUSDT": 1798120880470,
   "HBARUSDT": 1798383944541,
   "XRPUSDT": 1798394479097,
@@ -680,7 +680,7 @@
  "lastBeat": 1798633564197,
  "started": true,
  "src": "binance",
- "last": "2026-12-30T12:55:55.861Z",
+ "last": "2026-12-30T13:01:32.788Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -708,7 +708,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-30T12:55:55.861Z"
+  "updated": "2026-12-30T13:01:32.789Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
