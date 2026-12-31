@@ -646,6 +646,48 @@
    "t": 1798718485408,
    "status": "open",
    "msgId": 1507
+  },
+  {
+   "id": "omybkohyol5",
+   "sym": "SOLUSDT",
+   "base": "SOL",
+   "kind": "crypto",
+   "entry": 62.5,
+   "stop": 60.440714285714286,
+   "risk": 2.059285714285714,
+   "A": 0.6864285714285714,
+   "qty": 0.96,
+   "t": 1798722072816,
+   "status": "open",
+   "msgId": 1511
+  },
+  {
+   "id": "omybkohyoxg",
+   "sym": "NEARUSDT",
+   "base": "NEAR",
+   "kind": "crypto",
+   "entry": 2.691,
+   "stop": 2.5675714285714286,
+   "risk": 0.12342857142857122,
+   "A": 0.04114285714285711,
+   "qty": 22.296544035674472,
+   "t": 1798722072816,
+   "status": "open",
+   "msgId": 1512
+  },
+  {
+   "id": "omybkohyoit",
+   "sym": "PUMPUSDT",
+   "base": "PUMP",
+   "kind": "crypto",
+   "entry": 0.003828,
+   "stop": 0.003492642857142857,
+   "risk": 0.0003353571428571429,
+   "A": 0.00011178571428571429,
+   "qty": 15673.98119122257,
+   "t": 1798722072816,
+   "status": "open",
+   "msgId": 1513
   }
  ],
  "cool": {
@@ -780,7 +822,7 @@
  "lastBeat": 1798719958220,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T12:56:00.562Z",
+ "last": "2026-12-31T13:01:26.529Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -808,7 +850,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T12:56:00.562Z"
+  "updated": "2026-12-31T13:01:26.529Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
