@@ -603,7 +603,7 @@
   "SKHYBUSDT": 1796310068358,
   "OPUSDT": 1798671684889,
   "INTCBUSDT": 1796310068358,
-  "HYPEUSDT": 1798725685361,
+  "HYPEUSDT": 1798750880714,
   "NBISBUSDT": 1796320860822,
   "ETHFIUSDT": 1797775275318,
   "BOMEUSDT": 1798616147622,
@@ -710,7 +710,7 @@
  "lastBeat": 1798749968610,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T20:55:49.953Z",
+ "last": "2026-12-31T21:01:31.690Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -738,7 +738,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T20:55:49.953Z"
+  "updated": "2026-12-31T21:01:31.690Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
