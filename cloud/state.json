@@ -130,62 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omya9j3c7y3",
-   "sym": "BTCUSDT",
-   "base": "BTC",
-   "kind": "crypto",
-   "entry": 49120.73,
-   "stop": 47894.95571428572,
-   "risk": 1225.7742857142803,
-   "A": 408.59142857142797,
-   "qty": 0.0012214802182296557,
-   "t": 1798642878631,
-   "status": "expired",
-   "msgId": 1401
-  },
-  {
-   "id": "omya9j3c7sb",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 33.96,
-   "stop": 31.064999999999998,
-   "risk": 2.895000000000003,
-   "A": 0.9650000000000004,
-   "qty": 1.7667844522968197,
-   "t": 1798642878631,
-   "status": "expired",
-   "msgId": 1402
-  },
-  {
-   "id": "omya9j3c7pb",
-   "sym": "TRUMPUSDT",
-   "base": "TRUMP",
-   "kind": "crypto",
-   "entry": 0.773,
-   "stop": 0.7500714285714286,
-   "risk": 0.02292857142857141,
-   "A": 0.00764285714285715,
-   "qty": 77.61966364812419,
-   "t": 1798642878631,
-   "status": "expired",
-   "msgId": 1403
-  },
-  {
-   "id": "omya9j3c78x",
-   "sym": "LDOUSDT",
-   "base": "LDO",
-   "kind": "crypto",
-   "entry": 0.2275,
-   "stop": 0.21841428571428573,
-   "risk": 0.00908571428571428,
-   "A": 0.00302857142857143,
-   "qty": 263.7362637362637,
-   "t": 1798642878631,
-   "status": "expired",
-   "msgId": 1404
-  },
-  {
    "id": "omyaardg4al",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -808,7 +752,7 @@
  "lastBeat": 1798727482078,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T15:01:27.709Z",
+ "last": "2026-12-31T15:05:50.999Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -836,7 +780,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T15:01:27.709Z"
+  "updated": "2026-12-31T15:05:50.999Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
