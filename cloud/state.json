@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyak8wq7hu",
-   "sym": "NEARUSDT",
-   "base": "NEAR",
-   "kind": "crypto",
-   "entry": 2.538,
-   "stop": 2.3573571428571425,
-   "risk": 0.18064285714285733,
-   "A": 0.06021428571428571,
-   "qty": 23.64066193853428,
-   "t": 1798660879279,
-   "status": "expired",
-   "msgId": 1415
-  },
-  {
-   "id": "omyak8wq79d",
-   "sym": "ENJUSDT",
-   "base": "ENJ",
-   "kind": "crypto",
-   "entry": 0.0197,
-   "stop": 0.01756142857142857,
-   "risk": 0.002138571428571427,
-   "A": 0.0007128571428571428,
-   "qty": 3045.6852791878173,
-   "t": 1798660879279,
-   "status": "expired",
-   "msgId": 1416
-  },
-  {
    "id": "omyaoj934ra",
    "sym": "ENJUSDT",
    "base": "ENJ",
@@ -738,7 +710,7 @@
  "lastBeat": 1798746067159,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T20:01:25.743Z",
+ "last": "2026-12-31T20:05:54.960Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -766,7 +738,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T20:01:25.743Z"
+  "updated": "2026-12-31T20:05:54.961Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
