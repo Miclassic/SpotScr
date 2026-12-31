@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omya33mpv9k",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003553,
-   "stop": 0.0033408571428571432,
-   "risk": 0.00021214285714285692,
-   "A": 0.00007071428571428559,
-   "qty": 16887.137630171685,
-   "t": 1798632079555,
-   "status": "expired",
-   "msgId": 1379
-  },
-  {
    "id": "omya3fxz0m3",
    "sym": "ARUSDT",
    "base": "AR",
@@ -716,6 +702,20 @@
    "t": 1798706158424,
    "status": "expired",
    "msgId": 1496
+  },
+  {
+   "id": "omybijlwg9m",
+   "sym": "TIAUSDT",
+   "base": "TIA",
+   "kind": "crypto",
+   "entry": 0.2566,
+   "stop": 0.24605714285714286,
+   "risk": 0.010542857142857132,
+   "A": 0.003514285714285708,
+   "qty": 233.8269680436477,
+   "t": 1798718485408,
+   "status": "open",
+   "msgId": 1507
   }
  ],
  "cool": {
@@ -777,7 +777,7 @@
   "FLOKIUSDT": 1797683139577,
   "TAOUSDT": 1798592488534,
   "NOTUSDT": 1798246891469,
-  "PUMPUSDT": 1798682484424,
+  "PUMPUSDT": 1798718485408,
   "UNIUSDT": 1798714892274,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798394479097,
@@ -810,14 +810,14 @@
   "ZROUSDT": 1797775275318,
   "FFUSDT": 1797692474897,
   "SUIUSDT": 1798394479097,
-  "DASHUSDT": 1798695346331,
+  "DASHUSDT": 1798718485408,
   "DOGEUSDT": 1798120880470,
   "HBARUSDT": 1798383944541,
   "XRPUSDT": 1798394479097,
   "ONDOUSDT": 1797775275318,
   "WLFIUSDT": 1798693281315,
   "SOLUSDT": 1798675287835,
-  "ARUSDT": 1798678881171,
+  "ARUSDT": 1798718485408,
   "BNBUSDT": 1798695346331,
   "ICPUSDT": 1797714072606,
   "PENDLEUSDT": 1798682484424,
@@ -850,7 +850,7 @@
  "lastBeat": 1798716070224,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T11:56:01.635Z",
+ "last": "2026-12-31T12:01:38.497Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -878,7 +878,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T11:56:01.635Z"
+  "updated": "2026-12-31T12:01:38.497Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
