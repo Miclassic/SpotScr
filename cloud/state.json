@@ -1014,10 +1014,10 @@
   "ENJUSDT": 1798696875969
  },
  "tgOffset": 220602619,
- "lastBeat": 1798693557650,
+ "lastBeat": 1798697465820,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T06:05:54.986Z",
+ "last": "2026-12-31T06:11:06.417Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1045,7 +1045,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T06:05:54.986Z"
+  "updated": "2026-12-31T06:11:06.417Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
