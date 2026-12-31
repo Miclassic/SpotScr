@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omy9uj70ft7",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 947.6,
-   "stop": 886.0142857142857,
-   "risk": 61.58571428571429,
-   "A": 20.52857142857143,
-   "qty": 0.06331785563528915,
-   "t": 1798617689151,
-   "status": "expired",
-   "msgId": 1353
-  },
-  {
-   "id": "omy9uj70f76",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 32.31,
-   "stop": 30.561428571428575,
-   "risk": 1.7485714285714273,
-   "A": 0.5828571428571429,
-   "qty": 1.8570102135561743,
-   "t": 1798617689151,
-   "status": "expired",
-   "msgId": 1354
-  },
-  {
    "id": "omy9wo8kys8",
    "sym": "SOLUSDT",
    "base": "SOL",
@@ -958,7 +930,7 @@
   "EIGENUSDT": 1798104669327,
   "CRVUSDT": 1798290081550,
   "VIRTUALUSDT": 1798122056180,
-  "BCHUSDT": 1798682484424,
+  "BCHUSDT": 1798704344443,
   "SEIUSDT": 1798189275298,
   "PYTHUSDT": 1797721283310,
   "RAYUSDT": 1798513293126,
@@ -970,7 +942,7 @@
   "KAVAUSDT": 1798347688938,
   "ETHUSDT": 1798697145072,
   "QNTUSDT": 1798398080554,
-  "TIAUSDT": 1798682484424,
+  "TIAUSDT": 1798704344443,
   "WLDUSDT": 1798682484424,
   "RENDERUSDT": 1797717669416,
   "PENGUUSDT": 1798682484424,
@@ -1017,7 +989,7 @@
  "lastBeat": 1798701361906,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T08:01:26.456Z",
+ "last": "2026-12-31T08:05:56.366Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1045,7 +1017,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T08:01:26.456Z"
+  "updated": "2026-12-31T08:05:56.367Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
