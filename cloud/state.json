@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omya01ldkvj",
-   "sym": "ARUSDT",
-   "base": "AR",
-   "kind": "crypto",
-   "entry": 2.131,
-   "stop": 2.042928571428571,
-   "risk": 0.0880714285714288,
-   "A": 0.029357142857142922,
-   "qty": 28.155795401220086,
-   "t": 1798626945656,
-   "status": "expired",
-   "msgId": 1371
-  },
-  {
    "id": "omya0ynldkf",
    "sym": "NEARUSDT",
    "base": "NEAR",
@@ -920,7 +906,7 @@
  "lastBeat": 1798712468915,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T10:31:22.868Z",
+ "last": "2026-12-31T10:35:56.160Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -948,7 +934,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T10:31:22.868Z"
+  "updated": "2026-12-31T10:35:56.160Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
