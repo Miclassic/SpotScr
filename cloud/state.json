@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omya0ynldkf",
-   "sym": "NEARUSDT",
-   "base": "NEAR",
-   "kind": "crypto",
-   "entry": 2.422,
-   "stop": 2.262357142857143,
-   "risk": 0.15964285714285698,
-   "A": 0.05321428571428572,
-   "qty": 24.77291494632535,
-   "t": 1798628488177,
-   "status": "expired",
-   "msgId": 1373
-  },
-  {
-   "id": "omya0ynld34",
-   "sym": "JSTUSDT",
-   "base": "JST",
-   "kind": "crypto",
-   "entry": 0.19476,
-   "stop": 0.1879435714285714,
-   "risk": 0.006816428571428584,
-   "A": 0.0022721428571428576,
-   "qty": 308.07147258163894,
-   "t": 1798628488177,
-   "status": "expired",
-   "msgId": 1374
-  },
-  {
-   "id": "omya0ynld3k",
-   "sym": "MONUSDT",
-   "base": "MON",
-   "kind": "crypto",
-   "entry": 0.009261,
-   "stop": 0.008837785714285715,
-   "risk": 0.00042321428571428545,
-   "A": 0.00014107142857142877,
-   "qty": 6478.78198898607,
-   "t": 1798628488177,
-   "status": "expired",
-   "msgId": 1376
-  },
-  {
    "id": "omya1b2hn9m",
    "sym": "PENDLEUSDT",
    "base": "PENDLE",
@@ -834,7 +792,7 @@
   "TAOUSDT": 1798592488534,
   "NOTUSDT": 1798246891469,
   "PUMPUSDT": 1798682484424,
-  "UNIUSDT": 1798689687035,
+  "UNIUSDT": 1798714892274,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798394479097,
   "FILUSDT": 1798693544927,
@@ -906,7 +864,7 @@
  "lastBeat": 1798712468915,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T10:55:53.158Z",
+ "last": "2026-12-31T11:01:43.124Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -934,7 +892,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T10:55:53.158Z"
+  "updated": "2026-12-31T11:01:43.124Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
