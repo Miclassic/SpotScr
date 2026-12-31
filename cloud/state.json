@@ -898,6 +898,20 @@
    "t": 1798698944390,
    "status": "open",
    "msgId": 1488
+  },
+  {
+   "id": "omyb7tnwwpq",
+   "sym": "MINAUSDT",
+   "base": "MINA",
+   "kind": "crypto",
+   "entry": 0.04728,
+   "stop": 0.043155,
+   "risk": 0.004125000000000004,
+   "A": 0.0013750000000000017,
+   "qty": 1269.0355329949239,
+   "t": 1798700478800,
+   "status": "open",
+   "msgId": 1490
   }
  ],
  "cool": {
@@ -1031,7 +1045,7 @@
  "lastBeat": 1798697465820,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T06:55:56.289Z",
+ "last": "2026-12-31T07:01:32.721Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1059,7 +1073,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T06:55:56.289Z"
+  "updated": "2026-12-31T07:01:32.721Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
