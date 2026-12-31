@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omya8m9sr5j",
-   "sym": "BERAUSDT",
-   "base": "BERA",
-   "kind": "crypto",
-   "entry": 0.0717,
-   "stop": 0.06885000000000001,
-   "risk": 0.0028499999999999914,
-   "A": 0.0009499999999999975,
-   "qty": 836.8200836820083,
-   "t": 1798641347355,
-   "status": "expired",
-   "msgId": 1400
-  },
-  {
    "id": "omya9j3c7y3",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -822,7 +808,7 @@
  "lastBeat": 1798727482078,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T14:35:53.858Z",
+ "last": "2026-12-31T14:41:10.465Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -850,7 +836,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T14:35:53.858Z"
+  "updated": "2026-12-31T14:41:10.465Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
