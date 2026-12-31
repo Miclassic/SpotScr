@@ -991,7 +991,7 @@
   "UNIUSDT": 1798689687035,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798394479097,
-  "FILUSDT": 1798671684889,
+  "FILUSDT": 1798693544927,
   "BONKUSDT": 1798185674999,
   "LDOUSDT": 1798678881171,
   "LINKUSDT": 1798383678269,
@@ -1056,10 +1056,10 @@
   "ENJUSDT": 1798666546460
  },
  "tgOffset": 220602619,
- "lastBeat": 1798689701499,
+ "lastBeat": 1798693557650,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T05:01:36.925Z",
+ "last": "2026-12-31T05:05:58.232Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1087,7 +1087,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T05:01:36.925Z"
+  "updated": "2026-12-31T05:05:58.232Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
