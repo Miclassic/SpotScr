@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyaoj934ra",
-   "sym": "ENJUSDT",
-   "base": "ENJ",
-   "kind": "crypto",
-   "entry": 0.02266,
-   "stop": 0.018599285714285714,
-   "risk": 0.0040607142857142856,
-   "A": 0.0013535714285714282,
-   "qty": 2647.83759929391,
-   "t": 1798668080320,
-   "status": "expired",
-   "msgId": 1425
-  },
-  {
    "id": "omyaovli47n",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -710,7 +696,7 @@
  "lastBeat": 1798753877885,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T21:55:54.667Z",
+ "last": "2026-12-31T22:01:43.690Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -738,7 +724,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T21:55:54.667Z"
+  "updated": "2026-12-31T22:01:43.690Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
