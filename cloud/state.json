@@ -913,13 +913,14 @@
   "BERAUSDT": 1798369276681,
   "AEVOUSDT": 1798517756601,
   "RUNEUSDT": 1798637750272,
-  "ENJUSDT": 1798696875969
+  "ENJUSDT": 1798696875969,
+  "TURBOUSDT": 1798711285366
  },
  "tgOffset": 220602619,
  "lastBeat": 1798708867120,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T09:55:59.084Z",
+ "last": "2026-12-31T10:01:37.891Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -947,7 +948,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T09:55:59.085Z"
+  "updated": "2026-12-31T10:01:37.892Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
