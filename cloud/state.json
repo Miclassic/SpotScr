@@ -884,6 +884,34 @@
    "t": 1798686078971,
    "status": "open",
    "msgId": 1465
+  },
+  {
+   "id": "omyb1ecxnrb",
+   "sym": "BNBUSDT",
+   "base": "BNB",
+   "kind": "crypto",
+   "entry": 476.7,
+   "stop": 463.45714285714286,
+   "risk": 13.242857142857133,
+   "A": 4.414285714285719,
+   "qty": 0.12586532410320958,
+   "t": 1798689687035,
+   "status": "open",
+   "msgId": 1472
+  },
+  {
+   "id": "omyb1ecxnns",
+   "sym": "DASHUSDT",
+   "base": "DASH",
+   "kind": "crypto",
+   "entry": 36.16,
+   "stop": 33.40857142857142,
+   "risk": 2.751428571428576,
+   "A": 0.9171428571428584,
+   "qty": 1.6592920353982303,
+   "t": 1798689687035,
+   "status": "open",
+   "msgId": 1474
   }
  ],
  "cool": {
@@ -946,7 +974,7 @@
   "TAOUSDT": 1798592488534,
   "NOTUSDT": 1798246891469,
   "PUMPUSDT": 1798682484424,
-  "UNIUSDT": 1798668080320,
+  "UNIUSDT": 1798689687035,
   "AVAXUSDT": 1797660357071,
   "ASTERUSDT": 1798394479097,
   "FILUSDT": 1798671684889,
@@ -991,7 +1019,7 @@
   "PENDLEUSDT": 1798682484424,
   "STXUSDT": 1797714344654,
   "GRAMUSDT": 1797775275318,
-  "BTCUSDT": 1798668080320,
+  "BTCUSDT": 1798689687035,
   "CELOUSDT": 1797724880222,
   "EGLDUSDT": 1798654255020,
   "BIGTIMEUSDT": 1797818149498,
@@ -1014,10 +1042,10 @@
   "ENJUSDT": 1798666546460
  },
  "tgOffset": 220602619,
- "lastBeat": 1798685758619,
+ "lastBeat": 1798689701499,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T03:55:57.908Z",
+ "last": "2026-12-31T04:01:41.916Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -1045,7 +1073,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T03:55:57.908Z"
+  "updated": "2026-12-31T04:01:41.916Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
