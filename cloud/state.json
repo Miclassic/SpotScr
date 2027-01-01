@@ -427,10 +427,10 @@
   "TURBOUSDT": 1798711285366
  },
  "tgOffset": 220602619,
- "lastBeat": 1798773060848,
+ "lastBeat": 1798776660863,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T04:05:53.797Z",
+ "last": "2027-01-01T04:11:01.478Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -458,7 +458,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T04:05:53.797Z"
+  "updated": "2027-01-01T04:11:01.479Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
