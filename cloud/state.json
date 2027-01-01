@@ -482,7 +482,7 @@
   "EIGENUSDT": 1798104669327,
   "CRVUSDT": 1798290081550,
   "VIRTUALUSDT": 1798122056180,
-  "BCHUSDT": 1798808474048,
+  "BCHUSDT": 1798830075613,
   "SEIUSDT": 1798812095273,
   "PYTHUSDT": 1797721283310,
   "RAYUSDT": 1798513293126,
@@ -544,7 +544,7 @@
  "lastBeat": 1798829163475,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T18:55:50.080Z",
+ "last": "2027-01-01T19:01:25.259Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -572,7 +572,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T18:55:50.081Z"
+  "updated": "2027-01-01T19:01:25.259Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
