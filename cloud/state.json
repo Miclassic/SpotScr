@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyaw70bz3o",
-   "sym": "UNIUSDT",
-   "base": "UNI",
-   "kind": "crypto",
-   "entry": 5.008,
-   "stop": 4.737357142857143,
-   "risk": 0.27064285714285674,
-   "A": 0.0902142857142857,
-   "qty": 11.980830670926517,
-   "t": 1798680946031,
-   "status": "expired",
-   "msgId": 1452
-  },
-  {
    "id": "omyax9o949n",
    "sym": "NEARUSDT",
    "base": "NEAR",
@@ -542,7 +528,7 @@
  "lastBeat": 1798765553298,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T01:31:21.755Z",
+ "last": "2027-01-01T01:36:00.418Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -570,7 +556,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T01:31:21.755Z"
+  "updated": "2027-01-01T01:36:00.418Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
