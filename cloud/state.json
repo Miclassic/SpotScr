@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyayc6uoh1",
-   "sym": "ETHUSDT",
-   "base": "ETH",
-   "kind": "crypto",
-   "entry": 1641.48,
-   "stop": 1581.0942857142857,
-   "risk": 60.38571428571436,
-   "A": 20.12857142857146,
-   "qty": 0.03655237955990935,
-   "t": 1798684546992,
-   "status": "expired",
-   "msgId": 1461
-  },
-  {
-   "id": "omyayc6uo6m",
-   "sym": "FILUSDT",
-   "base": "FIL",
-   "kind": "crypto",
-   "entry": 0.4597,
-   "stop": 0.44155,
-   "risk": 0.01815,
-   "A": 0.00605,
-   "qty": 130.51990428540353,
-   "t": 1798684546992,
-   "status": "expired",
-   "msgId": 1462
-  },
-  {
-   "id": "omyayc6uokl",
-   "sym": "PHAUSDT",
-   "base": "PHA",
-   "kind": "crypto",
-   "entry": 0.0296,
-   "stop": 0.02822857142857143,
-   "risk": 0.001371428571428572,
-   "A": 0.00045714285714285735,
-   "qty": 2027.0270270270269,
-   "t": 1798684546992,
-   "status": "expired",
-   "msgId": 1463
-  },
-  {
    "id": "omyaz90xnwk",
    "sym": "PENGUUSDT",
    "base": "PENGU",
@@ -514,7 +472,7 @@
  "lastBeat": 1798769155250,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T02:31:40.508Z",
+ "last": "2027-01-01T02:36:05.508Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -542,7 +500,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T02:31:40.508Z"
+  "updated": "2027-01-01T02:36:05.508Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
