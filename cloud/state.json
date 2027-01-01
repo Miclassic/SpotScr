@@ -535,7 +535,7 @@
   "BERAUSDT": 1798369276681,
   "AEVOUSDT": 1798517756601,
   "RUNEUSDT": 1798637750272,
-  "ENJUSDT": 1798696875969,
+  "ENJUSDT": 1798837273580,
   "TURBOUSDT": 1798815680829,
   "WUSDT": 1798807250229,
   "MINAUSDT": 1798826478864
@@ -544,7 +544,7 @@
  "lastBeat": 1798836952278,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T20:55:52.931Z",
+ "last": "2027-01-01T21:01:26.677Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -572,7 +572,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T20:55:52.931Z"
+  "updated": "2027-01-01T21:01:26.677Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
