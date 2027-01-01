@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyaz90xnwk",
-   "sym": "PENGUUSDT",
-   "base": "PENGU",
-   "kind": "crypto",
-   "entry": 0.003841,
-   "stop": 0.0036410714285714284,
-   "risk": 0.00019992857142857139,
-   "A": 0.00006664285714285716,
-   "qty": 15620.932048945588,
-   "t": 1798686078971,
-   "status": "expired",
-   "msgId": 1465
-  },
-  {
    "id": "omyb1ecxnrb",
    "sym": "BNBUSDT",
    "base": "BNB",
@@ -472,7 +458,7 @@
  "lastBeat": 1798769155250,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T03:01:32.040Z",
+ "last": "2027-01-01T03:05:52.121Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -500,7 +486,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T03:01:32.040Z"
+  "updated": "2027-01-01T03:05:52.121Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
