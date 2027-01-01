@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyblwyqtuf",
-   "sym": "TIAUSDT",
-   "base": "TIA",
-   "kind": "crypto",
-   "entry": 0.2579,
-   "stop": 0.2484071428571429,
-   "risk": 0.009492857142857108,
-   "A": 0.0031642857142857067,
-   "qty": 232.64831329972856,
-   "t": 1798724147429,
-   "status": "expired",
-   "msgId": 1515
-  },
-  {
    "id": "omyctow5qlh",
    "sym": "BICOUSDT",
    "base": "BICO",
@@ -431,7 +417,7 @@
  "lastBeat": 1798810285932,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T13:35:52.045Z",
+ "last": "2027-01-01T13:41:00.749Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -459,7 +445,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T13:35:52.045Z"
+  "updated": "2027-01-01T13:41:00.749Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
