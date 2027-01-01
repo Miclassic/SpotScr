@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyastqfv7t",
-   "sym": "FILUSDT",
-   "base": "FIL",
-   "kind": "crypto",
-   "entry": 0.4528,
-   "stop": 0.43615,
-   "risk": 0.016649999999999998,
-   "A": 0.005549999999999999,
-   "qty": 132.5088339222615,
-   "t": 1798675287835,
-   "status": "expired",
-   "msgId": 1439
-  },
-  {
    "id": "omyau1u7ilu",
    "sym": "BTCUSDT",
    "base": "BTC",
@@ -623,10 +609,10 @@
   "TURBOUSDT": 1798711285366
  },
  "tgOffset": 220602619,
- "lastBeat": 1798757754779,
+ "lastBeat": 1798761701740,
  "started": true,
  "src": "binance",
- "last": "2026-12-31T23:55:52.706Z",
+ "last": "2027-01-01T00:01:42.217Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -654,7 +640,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2026-12-31T23:55:52.706Z"
+  "updated": "2027-01-01T00:01:42.217Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
