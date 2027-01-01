@@ -130,62 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyauyr2rrx",
-   "sym": "ETHUSDT",
-   "base": "ETH",
-   "kind": "crypto",
-   "entry": 1636.48,
-   "stop": 1578.7964285714286,
-   "risk": 57.68357142857144,
-   "A": 19.227857142857165,
-   "qty": 0.03666405944466171,
-   "t": 1798678881171,
-   "status": "expired",
-   "msgId": 1444
-  },
-  {
-   "id": "omyauyr2r34",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 1004,
-   "stop": 937.7214285714285,
-   "risk": 66.27857142857147,
-   "A": 22.092857142857138,
-   "qty": 0.05976095617529881,
-   "t": 1798678881171,
-   "status": "expired",
-   "msgId": 1445
-  },
-  {
-   "id": "omyauyr2re3",
-   "sym": "SOLUSDT",
-   "base": "SOL",
-   "kind": "crypto",
-   "entry": 61.5,
-   "stop": 59.52214285714286,
-   "risk": 1.9778571428571396,
-   "A": 0.659285714285714,
-   "qty": 0.975609756097561,
-   "t": 1798678881171,
-   "status": "expired",
-   "msgId": 1446
-  },
-  {
-   "id": "omyauyr2rb6",
-   "sym": "BNBUSDT",
-   "base": "BNB",
-   "kind": "crypto",
-   "entry": 471.6,
-   "stop": 460.82142857142856,
-   "risk": 10.778571428571468,
-   "A": 3.592857142857148,
-   "qty": 0.1272264631043257,
-   "t": 1798678881171,
-   "status": "expired",
-   "msgId": 1447
-  },
-  {
    "id": "omyaw70bz3o",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -595,10 +539,10 @@
   "TURBOUSDT": 1798711285366
  },
  "tgOffset": 220602619,
- "lastBeat": 1798761701740,
+ "lastBeat": 1798765553298,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T01:01:32.874Z",
+ "last": "2027-01-01T01:05:53.956Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -626,7 +570,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T01:01:32.875Z"
+  "updated": "2027-01-01T01:05:53.957Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
