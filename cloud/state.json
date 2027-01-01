@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyb1ecxnrb",
-   "sym": "BNBUSDT",
-   "base": "BNB",
-   "kind": "crypto",
-   "entry": 476.7,
-   "stop": 463.45714285714286,
-   "risk": 13.242857142857133,
-   "A": 4.414285714285719,
-   "qty": 0.12586532410320958,
-   "t": 1798689687035,
-   "status": "expired",
-   "msgId": 1472
-  },
-  {
-   "id": "omyb1ecxnns",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 36.16,
-   "stop": 33.40857142857142,
-   "risk": 2.751428571428576,
-   "A": 0.9171428571428584,
-   "qty": 1.6592920353982303,
-   "t": 1798689687035,
-   "status": "expired",
-   "msgId": 1474
-  },
-  {
    "id": "omyb3jearbu",
    "sym": "ZECUSDT",
    "base": "ZEC",
@@ -458,7 +430,7 @@
  "lastBeat": 1798773060848,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T04:01:27.501Z",
+ "last": "2027-01-01T04:05:53.797Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -486,7 +458,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T04:01:27.501Z"
+  "updated": "2027-01-01T04:05:53.797Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
