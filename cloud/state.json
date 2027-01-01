@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyb3jearbu",
-   "sym": "ZECUSDT",
-   "base": "ZEC",
-   "kind": "crypto",
-   "entry": 1036.7,
-   "stop": 957.9928571428571,
-   "risk": 78.70714285714291,
-   "A": 26.23571428571429,
-   "qty": 0.057875952541718914,
-   "t": 1798693281315,
-   "status": "expired",
-   "msgId": 1476
-  },
-  {
    "id": "omyb3vpya8v",
    "sym": "PHAUSDT",
    "base": "PHA",
@@ -430,7 +416,7 @@
  "lastBeat": 1798776660863,
  "started": true,
  "src": "binance",
- "last": "2027-01-01T04:56:10.688Z",
+ "last": "2027-01-01T05:01:34.940Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -458,7 +444,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-01T04:56:10.688Z"
+  "updated": "2027-01-01T05:01:34.940Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
