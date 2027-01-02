@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyctow5qlh",
-   "sym": "BICOUSDT",
-   "base": "BICO",
-   "kind": "crypto",
-   "entry": 0.0107,
-   "stop": 0.009174285714285715,
-   "risk": 0.0015257142857142848,
-   "A": 0.0005085714285714284,
-   "qty": 5607.476635514019,
-   "t": 1798797673934,
-   "status": "expired",
-   "msgId": 1543
-  },
-  {
    "id": "omycvu6703u",
    "sym": "NEARUSDT",
    "base": "NEAR",
@@ -543,8 +529,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798882275783,
  "started": true,
- "src": "bybit",
- "last": "2027-01-02T09:56:05.092Z",
+ "src": "binance",
+ "last": "2027-01-02T10:01:29.025Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -572,7 +558,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T09:56:05.092Z"
+  "updated": "2027-01-02T10:01:29.025Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
