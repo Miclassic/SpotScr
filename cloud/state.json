@@ -262,10 +262,10 @@
   "XTZUSDT": 1798917941614
  },
  "tgOffset": 220602619,
- "lastBeat": 1798916152173,
+ "lastBeat": 1798919752361,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T19:50:59.455Z",
+ "last": "2027-01-02T19:55:53.039Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -293,7 +293,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T19:50:59.455Z"
+  "updated": "2027-01-02T19:55:53.039Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
