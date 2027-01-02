@@ -130,76 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omycvu6703u",
-   "sym": "NEARUSDT",
-   "base": "NEAR",
-   "kind": "crypto",
-   "entry": 2.68,
-   "stop": 2.556785714285714,
-   "risk": 0.12321428571428594,
-   "A": 0.041071428571428585,
-   "qty": 22.388059701492537,
-   "t": 1798801279452,
-   "status": "expired",
-   "msgId": 1547
-  },
-  {
-   "id": "omycvu670d2",
-   "sym": "HYPEUSDT",
-   "base": "HYPE",
-   "kind": "crypto",
-   "entry": 71.72,
-   "stop": 69.89,
-   "risk": 1.8299999999999983,
-   "A": 0.6099999999999994,
-   "qty": 0.8365867261572784,
-   "t": 1798801279452,
-   "status": "expired",
-   "msgId": 1548
-  },
-  {
-   "id": "omycvu6703y",
-   "sym": "TIAUSDT",
-   "base": "TIA",
-   "kind": "crypto",
-   "entry": 0.2643,
-   "stop": 0.25311428571428574,
-   "risk": 0.011185714285714243,
-   "A": 0.0037285714285714205,
-   "qty": 227.01475595913737,
-   "t": 1798801279452,
-   "status": "expired",
-   "msgId": 1549
-  },
-  {
-   "id": "omycvu670un",
-   "sym": "LDOUSDT",
-   "base": "LDO",
-   "kind": "crypto",
-   "entry": 0.2278,
-   "stop": 0.22092142857142857,
-   "risk": 0.006878571428571428,
-   "A": 0.002292857142857142,
-   "qty": 263.3889376646181,
-   "t": 1798801279452,
-   "status": "expired",
-   "msgId": 1552
-  },
-  {
-   "id": "omycvu6702i",
-   "sym": "BIOUSDT",
-   "base": "BIO",
-   "kind": "crypto",
-   "entry": 0.01397,
-   "stop": 0.013417142857142857,
-   "risk": 0.0005528571428571431,
-   "A": 0.0001842857142857141,
-   "qty": 4294.917680744453,
-   "t": 1798801279452,
-   "status": "expired",
-   "msgId": 1554
-  },
-  {
    "id": "omycx2cxetr",
    "sym": "BICOUSDT",
    "base": "BICO",
@@ -530,7 +460,7 @@
  "lastBeat": 1798885886210,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T11:01:30.250Z",
+ "last": "2027-01-02T11:05:50.951Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -558,7 +488,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T11:01:30.251Z"
+  "updated": "2027-01-02T11:05:50.951Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
