@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyd29zqhgh",
-   "sym": "HYPEUSDT",
-   "base": "HYPE",
-   "kind": "crypto",
-   "entry": 72.58,
-   "stop": 70.73714285714286,
-   "risk": 1.8428571428571416,
-   "A": 0.6142857142857139,
-   "qty": 0.8266740148801323,
-   "t": 1798812095273,
-   "status": "expired",
-   "msgId": 1573
-  },
-  {
-   "id": "omyd29zqhx7",
-   "sym": "PUMPUSDT",
-   "base": "PUMP",
-   "kind": "crypto",
-   "entry": 0.003834,
-   "stop": 0.0036147857142857145,
-   "risk": 0.0002192142857142857,
-   "A": 0.00007307142857142864,
-   "qty": 15649.452269170579,
-   "t": 1798812095273,
-   "status": "expired",
-   "msgId": 1575
-  },
-  {
    "id": "omyd2lua5uf",
    "sym": "UNIUSDT",
    "base": "UNI",
@@ -389,8 +361,8 @@
  "tgOffset": 220602619,
  "lastBeat": 1798897272480,
  "started": true,
- "src": "bybit",
- "last": "2027-01-02T14:01:45.721Z",
+ "src": "binance",
+ "last": "2027-01-02T14:05:54.819Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -418,7 +390,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T14:01:45.721Z"
+  "updated": "2027-01-02T14:05:54.819Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
