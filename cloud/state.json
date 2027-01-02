@@ -130,34 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyd8pbqacu",
-   "sym": "TURBOUSDT",
-   "base": "TURBO",
-   "kind": "crypto",
-   "entry": 0.00064,
-   "stop": 0.0005268571428571429,
-   "risk": 0.00011314285714285712,
-   "A": 0.000037714285714285725,
-   "qty": 93749.99999999999,
-   "t": 1798822888354,
-   "status": "expired",
-   "msgId": 1587
-  },
-  {
-   "id": "omyd8pbqaya",
-   "sym": "AAVEUSDT",
-   "base": "AAVE",
-   "kind": "crypto",
-   "entry": 97.62,
-   "stop": 94.51285714285716,
-   "risk": 3.107142857142847,
-   "A": 1.0357142857142836,
-   "qty": 0.6146281499692685,
-   "t": 1798822888354,
-   "status": "expired",
-   "msgId": 1588
-  },
-  {
    "id": "omydaua6ore",
    "sym": "HYPEUSDT",
    "base": "HYPE",
@@ -334,7 +306,7 @@
  "lastBeat": 1798908663064,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T17:01:36.704Z",
+ "last": "2027-01-02T17:05:49.600Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -362,7 +334,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T17:01:36.705Z"
+  "updated": "2027-01-02T17:05:49.600Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
