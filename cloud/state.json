@@ -130,48 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyd04dkwvs",
-   "sym": "TIAUSDT",
-   "base": "TIA",
-   "kind": "crypto",
-   "entry": 0.2675,
-   "stop": 0.25496428571428575,
-   "risk": 0.012535714285714261,
-   "A": 0.004178571428571419,
-   "qty": 224.29906542056074,
-   "t": 1798808474048,
-   "status": "expired",
-   "msgId": 1567
-  },
-  {
-   "id": "omyd04dkwze",
-   "sym": "ATOMUSDT",
-   "base": "ATOM",
-   "kind": "crypto",
-   "entry": 0.967,
-   "stop": 0.9442857142857143,
-   "risk": 0.022714285714285687,
-   "A": 0.007571428571428578,
-   "qty": 62.04756980351603,
-   "t": 1798808474048,
-   "status": "expired",
-   "msgId": 1569
-  },
-  {
-   "id": "omyd04dkwiu",
-   "sym": "WUSDT",
-   "base": "W",
-   "kind": "crypto",
-   "entry": 0.00646,
-   "stop": 0.006198571428571428,
-   "risk": 0.0002614285714285713,
-   "A": 0.00008714285714285706,
-   "qty": 9287.925696594428,
-   "t": 1798808474048,
-   "status": "expired",
-   "msgId": 1570
-  },
-  {
    "id": "omyd29zqhgh",
    "sym": "HYPEUSDT",
    "base": "HYPE",
@@ -432,7 +390,7 @@
  "lastBeat": 1798893661726,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T13:01:26.723Z",
+ "last": "2027-01-02T13:05:52.683Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -460,7 +418,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T13:01:26.723Z"
+  "updated": "2027-01-02T13:05:52.683Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
