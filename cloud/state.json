@@ -261,10 +261,10 @@
   "BICOUSDT": 1798912889967
  },
  "tgOffset": 220602619,
- "lastBeat": 1798912551646,
+ "lastBeat": 1798916152173,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T18:51:00.875Z",
+ "last": "2027-01-02T18:55:52.627Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -292,7 +292,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T18:51:00.875Z"
+  "updated": "2027-01-02T18:55:52.627Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
