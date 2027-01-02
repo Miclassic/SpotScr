@@ -128,50 +128,7 @@
    "note": "v114 терминал"
   }
  ],
- "offers": [
-  {
-   "id": "omydaua6ore",
-   "sym": "HYPEUSDT",
-   "base": "HYPE",
-   "kind": "crypto",
-   "entry": 73.26,
-   "stop": 71.14285714285714,
-   "risk": 2.1171428571428663,
-   "A": 0.7057142857142864,
-   "qty": 0.8190008190008189,
-   "t": 1798826478864,
-   "status": "expired",
-   "msgId": 1594
-  },
-  {
-   "id": "omydaua6ovp",
-   "sym": "DASHUSDT",
-   "base": "DASH",
-   "kind": "crypto",
-   "entry": 34.75,
-   "stop": 33.357142857142854,
-   "risk": 1.392857142857146,
-   "A": 0.4642857142857148,
-   "qty": 1.7266187050359711,
-   "t": 1798826478864,
-   "status": "expired",
-   "msgId": 1596
-  },
-  {
-   "id": "omydaua6oct",
-   "sym": "MEMEUSDT",
-   "base": "MEME",
-   "kind": "crypto",
-   "entry": 0.000402,
-   "stop": 0.0003891428571428571,
-   "risk": 0.000012857142857142906,
-   "A": 0.000004285714285714293,
-   "qty": 149253.73134328358,
-   "t": 1798826478864,
-   "status": "expired",
-   "msgId": 1598
-  }
- ],
+ "offers": [],
  "cool": {
   "CKBUSDT": 1796310068358,
   "ZECUSDT": 1796310068358,
@@ -264,7 +221,7 @@
   "ZROUSDT": 1797775275318,
   "FFUSDT": 1797692474897,
   "SUIUSDT": 1798394479097,
-  "DASHUSDT": 1798822888354,
+  "DASHUSDT": 1798912889967,
   "DOGEUSDT": 1798120880470,
   "HBARUSDT": 1798383944541,
   "XRPUSDT": 1798394479097,
@@ -300,13 +257,14 @@
   "ENJUSDT": 1798880473947,
   "TURBOUSDT": 1798815680829,
   "WUSDT": 1798807250229,
-  "MINAUSDT": 1798826478864
+  "MINAUSDT": 1798826478864,
+  "BICOUSDT": 1798912889967
  },
  "tgOffset": 220602619,
  "lastBeat": 1798912551646,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T17:55:52.285Z",
+ "last": "2027-01-02T18:01:40.571Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -334,7 +292,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T17:55:52.286Z"
+  "updated": "2027-01-02T18:01:40.571Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
