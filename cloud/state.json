@@ -541,10 +541,10 @@
   "MINAUSDT": 1798826478864
  },
  "tgOffset": 220602619,
- "lastBeat": 1798859764724,
+ "lastBeat": 1798863659297,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T04:16:01.301Z",
+ "last": "2027-01-02T04:20:59.800Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -572,7 +572,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T04:16:01.301Z"
+  "updated": "2027-01-02T04:20:59.800Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
