@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omycz7jh43r",
-   "sym": "LDOUSDT",
-   "base": "LDO",
-   "kind": "crypto",
-   "entry": 0.2287,
-   "stop": 0.22188571428571427,
-   "risk": 0.006814285714285717,
-   "A": 0.002271428571428571,
-   "qty": 262.35242675994755,
-   "t": 1798806942040,
-   "status": "expired",
-   "msgId": 1561
-  },
-  {
    "id": "omyd04dkwvs",
    "sym": "TIAUSDT",
    "base": "TIA",
@@ -443,10 +429,10 @@
   "MINAUSDT": 1798826478864
  },
  "tgOffset": 220602619,
- "lastBeat": 1798889753622,
+ "lastBeat": 1798893661726,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T12:35:50.018Z",
+ "last": "2027-01-02T12:41:02.174Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -474,7 +460,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T12:35:50.018Z"
+  "updated": "2027-01-02T12:41:02.174Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
