@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyd4eud9vs",
-   "sym": "PENGUUSDT",
-   "base": "PENGU",
-   "kind": "crypto",
-   "entry": 0.003716,
-   "stop": 0.0035400714285714284,
-   "risk": 0.00017592857142857167,
-   "A": 0.00005864285714285721,
-   "qty": 16146.393972012916,
-   "t": 1798815680829,
-   "status": "expired",
-   "msgId": 1581
-  },
-  {
    "id": "omyd8pbqacu",
    "sym": "TURBOUSDT",
    "base": "TURBO",
@@ -348,7 +334,7 @@
  "lastBeat": 1798901164356,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T15:01:29.568Z",
+ "last": "2027-01-02T15:05:51.484Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -376,7 +362,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T15:01:29.568Z"
+  "updated": "2027-01-02T15:05:51.484Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
