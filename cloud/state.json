@@ -130,20 +130,6 @@
  ],
  "offers": [
   {
-   "id": "omyd2lua5uf",
-   "sym": "UNIUSDT",
-   "base": "UNI",
-   "kind": "crypto",
-   "entry": 4.906,
-   "stop": 4.7652142857142845,
-   "risk": 0.14078571428571518,
-   "A": 0.04692857142857162,
-   "qty": 12.22992254382389,
-   "t": 1798812648077,
-   "status": "expired",
-   "msgId": 1577
-  },
-  {
    "id": "omyd4eud9vs",
    "sym": "PENGUUSDT",
    "base": "PENGU",
@@ -362,7 +348,7 @@
  "lastBeat": 1798897272480,
  "started": true,
  "src": "binance",
- "last": "2027-01-02T14:05:54.819Z",
+ "last": "2027-01-02T14:11:13.538Z",
  "cfg": {
   "sizeUsd": 60,
   "maxPos": 6,
@@ -390,7 +376,7 @@
    "ALGOUSDT"
   ],
   "family": "пробой + гейт BTC>EMA200",
-  "updated": "2027-01-02T14:05:54.819Z"
+  "updated": "2027-01-02T14:11:13.538Z"
  },
  "_pushSig": "",
  "_cfgSig": "",
